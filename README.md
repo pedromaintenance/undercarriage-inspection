@@ -8,9 +8,9 @@ Open `index.html` in a modern browser. The course is self-contained, with no lib
 
 ## Course / Formation
 
-Eight modules, approximately five hours of theory and guided exercises, plus a proposed one-hour supervised field assessment. Includes a bilingual glossary, concept diagram, wear forecasting calculator, CSV field worksheet, local module progress and an eight-question assessment.
+Revision 2: eight expanded modules (8 hours 45 minutes of theory and guided exercises), plus a proposed three-hour supervised field assessment. Includes 11 advanced lessons, a 12-component inspection atlas, six fictional diagnostic cases, 34 bilingual glossary entries, conceptual diagrams, a wear forecasting calculator, a CSV field worksheet, local module progress and a 24-question assessment.
 
-Huit modules, environ cinq heures de théorie et d’exercices guidés, plus une heure proposée d’évaluation pratique supervisée. Comprend un glossaire bilingue, un schéma de principe, un calculateur de prévision de l’usure, une fiche CSV, le suivi local des modules et une évaluation de huit questions.
+Révision 2 : huit modules approfondis (8 heures 45 minutes de théorie et d’exercices guidés), plus trois heures proposées d’évaluation pratique supervisée. Comprend 11 leçons avancées, un atlas de 12 composants, six cas fictifs de diagnostic, 34 termes bilingues, des schémas de principe, un calculateur de prévision de l’usure, une fiche CSV, le suivi local des modules et une évaluation de 24 questions.
 
 ## Publish / Publier
 
