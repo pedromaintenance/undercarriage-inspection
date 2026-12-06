@@ -14,7 +14,7 @@ Huit modules, environ cinq heures de théorie et d’exercices guidés, plus une
 
 ## Publish / Publier
 
-In GitHub, go to **Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save**. Once Pages is deployed, the expected URL is https://pedromaintenance.github.io/undercarriage-inspection/.
+The repository uses **GitHub Actions** as its Pages deployment source. The workflow at `.github/workflows/deploy-pages.yml` publishes `index.html` automatically on pushes to `main`; it can also be run manually from the Actions tab. In Settings → Pages, keep the source set to GitHub Actions. Once deployed, open https://pedromaintenance.github.io/undercarriage-inspection/.
 
 ## Safety / Sécurité
 
