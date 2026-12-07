@@ -7360,6 +7360,566 @@
       "feedback": "Históricos são por instância do componente.",
       "critical": false,
       "level": 1
+    },
+    {
+      "id": "a8q0",
+      "topic": 0,
+      "prompt": "Antes de aproximar-se de uma articulação, a máquina está parada, mas a fonte elástica não foi avaliada. O que falta?",
+      "options": [
+        "Verificação dos controles específicos de energia",
+        "Somente foto do horímetro",
+        "Somente teste dimensional"
+      ],
+      "answer": 0,
+      "feedback": "Estado parado não prova energia zero.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q1",
+      "topic": 0,
+      "prompt": "O componente precisa de inspeção que envolve elevação. Qual requisito precede a execução?",
+      "options": [
+        "Motor em marcha lenta",
+        "Método autorizado e apoio verificado",
+        "Uso exclusivo do macaco sem apoio previsto"
+      ],
+      "answer": 1,
+      "feedback": "Sustentação e isolamento exigem controle específico.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q2",
+      "topic": 1,
+      "prompt": "O torque no comando final aumenta com raio efetivo constante. Qual consequência ideal?",
+      "options": [
+        "Pressão média no solo necessariamente dobra",
+        "Carga vertical desaparece",
+        "Força tangencial aumenta proporcionalmente"
+      ],
+      "answer": 2,
+      "feedback": "F=T/r no modelo ideal.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q3",
+      "topic": 1,
+      "prompt": "Qual interface transmite reação vertical do rolete para a corrente?",
+      "options": [
+        "Pista do elo",
+        "Vedação da cabine",
+        "Reservatório de ajuste"
+      ],
+      "answer": 0,
+      "feedback": "A pista constitui contato de rolamento.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q4",
+      "topic": 2,
+      "prompt": "Uma posição está inacessível na inspeção. Como registrar?",
+      "options": [
+        "Desgaste zero",
+        "Não inspecionada, com motivo",
+        "Sem anomalia observada"
+      ],
+      "answer": 1,
+      "feedback": "Cobertura de inspeção não deve ser inventada.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q5",
+      "topic": 2,
+      "prompt": "Uma foto da pista não identifica lado. Qual é o próximo passo?",
+      "options": [
+        "Concluir desalinhamento",
+        "Registrar causa raiz confirmada",
+        "Recuperar identificação e contexto"
+      ],
+      "answer": 2,
+      "feedback": "Localização sustenta comparação conjugada.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q6",
+      "topic": 3,
+      "prompt": "Uma medição de altura troca de datum entre inspeções. Como usar na tendência?",
+      "options": [
+        "Separar até demonstrar equivalência",
+        "Calcular média diretamente",
+        "Converter em % por uma tabela qualquer"
+      ],
+      "answer": 0,
+      "feedback": "A definição da grandeza precisa ser comparável.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q7",
+      "topic": 3,
+      "prompt": "O instrumento indica 0,01 mm de resolução. Isso define a incerteza total?",
+      "options": [
+        "Sim, se o instrumento é novo",
+        "Não, é apenas uma possível contribuição",
+        "Sim, sempre"
+      ],
+      "answer": 1,
+      "feedback": "Outras contribuições incluem método e calibração.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q8",
+      "topic": 4,
+      "prompt": "Sulcos aparecem após alteração da aplicação. O que constitui evidência complementar útil?",
+      "options": [
+        "Somente cor da tinta",
+        "Somente preço da peça",
+        "Padrão conjugado e condições do solo"
+      ],
+      "answer": 2,
+      "feedback": "A evidência precisa discriminar hipóteses.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q9",
+      "topic": 4,
+      "prompt": "Uma região plana de rolete confirma falha de vedação como causa inicial?",
+      "options": [
+        "Não; investigar restrição de rotação e outras causas",
+        "Sim, por definição",
+        "Sim, se existe óleo próximo"
+      ],
+      "answer": 0,
+      "feedback": "A assinatura não prova a sequência causal.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q10",
+      "topic": 5,
+      "prompt": "Uma pá de mineração possui sapatas fundidas. Qual tabela escolher?",
+      "options": [
+        "Tabela genérica de garras",
+        "A referência específica da série e arranjo",
+        "Tabela de trator de massa semelhante"
+      ],
+      "answer": 1,
+      "feedback": "Geometria e métodos não são intercambiáveis.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q11",
+      "topic": 5,
+      "prompt": "Dois equipamentos têm nomes de modelo iguais, mas grupos de rodante distintos. Como comparar?",
+      "options": [
+        "Assumir mesmas dimensões novas",
+        "Usar média de desgaste sem contexto",
+        "Confirmar grupos e referências antes da comparação"
+      ],
+      "answer": 2,
+      "feedback": "O modelo nominal não identifica toda configuração.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q12",
+      "topic": 6,
+      "prompt": "Após troca de corrente, uma regressão usa dados anteriores e posteriores. Qual problema?",
+      "options": [
+        "Mistura instâncias diferentes",
+        "Melhora necessariamente a previsão",
+        "Elimina toda incerteza"
+      ],
+      "answer": 0,
+      "feedback": "A série de cada instância deve ser preservada.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q13",
+      "topic": 6,
+      "prompt": "A taxa recente duplicou mantendo o mesmo limiar e condição inicial. O tempo linear projetado?",
+      "options": [
+        "Não muda",
+        "Reduz-se à metade",
+        "Duplica"
+      ],
+      "answer": 1,
+      "feedback": "Tempo é inversamente proporcional à taxa constante assumida.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q14",
+      "topic": 7,
+      "prompt": "Qual descrição é mais rastreável para uma nota?",
+      "options": [
+        "Rodante ruim",
+        "Vedação falhou, sem evidência",
+        "Rolete L04: região plana e sulco conjugado; rotação a confirmar"
+      ],
+      "answer": 2,
+      "feedback": "Descrição separa observação e hipótese.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q15",
+      "topic": 7,
+      "prompt": "A peça foi substituída. Qual informação fecha melhor a investigação?",
+      "options": [
+        "Verificação do resultado e evolução após reparo",
+        "Somente número da ordem",
+        "Somente custo de aquisição"
+      ],
+      "answer": 0,
+      "feedback": "Troca é ação, não prova de causa raiz.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q16",
+      "topic": 8,
+      "prompt": "Pista esquerda do elo com desgaste assimétrico: que comparação é útil?",
+      "options": [
+        "Somente massa da máquina",
+        "Flange e guia conjugadas, ambos os lados",
+        "Somente altura das garras"
+      ],
+      "answer": 1,
+      "feedback": "Marcas relacionadas orientam investigação geométrica.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q17",
+      "topic": 8,
+      "prompt": "A corrente é nova, os roletes foram mantidos. Qual risco avaliar?",
+      "options": [
+        "Zerar todas as horas",
+        "Ausência garantida de desgaste",
+        "Compatibilidade dos perfis conjugados"
+      ],
+      "answer": 2,
+      "feedback": "Componente novo não renova as interfaces antigas.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q18",
+      "topic": 9,
+      "prompt": "Passo aumentou e dimensão externa permanece estável. Qual hipótese se mantém?",
+      "options": [
+        "Folga interna acumulada",
+        "Desgaste externo obrigatoriamente elevado",
+        "Vedação necessariamente perfeita"
+      ],
+      "answer": 0,
+      "feedback": "Contatos internos e externos são distintos.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q19",
+      "topic": 9,
+      "prompt": "O vestígio de óleo aparece em duas articulações vizinhas. O que investigar?",
+      "options": [
+        "Ajustar pressão sem referência",
+        "Origem do fluido e condições comparáveis",
+        "Presumir duas vedações rompidas"
+      ],
+      "answer": 1,
+      "feedback": "Fluido pode vir de outra origem.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q20",
+      "topic": 10,
+      "prompt": "Carga concentrada na borda da sapata: qual efeito plausível?",
+      "options": [
+        "Eliminação da flexão",
+        "Pressão uniforme garantida",
+        "Aumento de momento fletor local"
+      ],
+      "answer": 2,
+      "feedback": "O braço de alavanca influencia momento.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q21",
+      "topic": 10,
+      "prompt": "Parafuso de sapata ausente com dano na junta. O que evitar?",
+      "options": [
+        "Reaperto por torque genérico sem avaliar junta",
+        "Identificar hardware",
+        "Avaliar integridade"
+      ],
+      "answer": 0,
+      "feedback": "Hardware e procedimento dependem do arranjo.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q22",
+      "topic": 11,
+      "prompt": "O passo da corrente altera-se. O que pode acontecer ao contato no dente?",
+      "options": [
+        "Força tangencial necessariamente zera",
+        "Deslocamento do ponto de contato",
+        "Perfil se adapta sem desgaste"
+      ],
+      "answer": 1,
+      "feedback": "Geometria conjugada influencia distribuição de carga.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q23",
+      "topic": 11,
+      "prompt": "Segmento novo com marca deslocada. Qual escopo inicial?",
+      "options": [
+        "Trocar só óleo do motor",
+        "Aplicar qualquer gabarito",
+        "Compatibilidade, passo, montagem e fixações"
+      ],
+      "answer": 2,
+      "feedback": "Avalie o conjunto conjugado.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q24",
+      "topic": 12,
+      "prompt": "Se a rotação do rolete for impedida, qual fenômeno pode predominar?",
+      "options": [
+        "Deslizamento relativo na pista",
+        "Rolamento perfeito",
+        "Eliminação de atrito"
+      ],
+      "answer": 0,
+      "feedback": "Deslizamento pode acelerar desgaste.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q25",
+      "topic": 12,
+      "prompt": "Seis roletes têm média de desgaste moderada, um tem dano estrutural suspeito. O que prevalece?",
+      "options": [
+        "Prazo de entrega de peças",
+        "Avaliação local de integridade",
+        "Média da frota"
+      ],
+      "answer": 1,
+      "feedback": "Média não descarta condição crítica local.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q26",
+      "topic": 13,
+      "prompt": "A flecha mudou após remoção de material aderido por método autorizado. Qual interpretação?",
+      "options": [
+        "Tensionador necessariamente rompido",
+        "Mola necessariamente descarregada",
+        "Condição de medição influencia geometria; reavaliar pelo método"
+      ],
+      "answer": 2,
+      "feedback": "Não confunda efeito do ambiente com falha confirmada.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q27",
+      "topic": 13,
+      "prompt": "O sistema possui acumulador hidráulico. O motor desligado prova ausência de pressão?",
+      "options": [
+        "Não; controles e verificação específicos são necessários",
+        "Sim, se a bomba parou",
+        "Sim, se não houver vazamento externo"
+      ],
+      "answer": 0,
+      "feedback": "Energia sob pressão pode persistir.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q28",
+      "topic": 14,
+      "prompt": "No modelo estático ideal, carga central entre dois apoios equivalentes. Reações?",
+      "options": [
+        "Ambas zero",
+        "Iguais à metade da carga cada",
+        "Uma recebe tudo"
+      ],
+      "answer": 1,
+      "feedback": "Equilíbrio simétrico ideal; não representa dinâmica real.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q29",
+      "topic": 14,
+      "prompt": "Desgaste lateral cresceu após mudança de terreno. Pode concluir falha do pivô?",
+      "options": [
+        "Sim, sempre",
+        "Sim, pela idade da máquina",
+        "Não; verificar aplicação, apoios e geometria"
+      ],
+      "answer": 2,
+      "feedback": "Hipóteses concorrentes precisam de evidência.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q30",
+      "topic": 15,
+      "prompt": "Qual diferença entre pista e ressalto de sapata fundida?",
+      "options": [
+        "Recebem contatos funcionais distintos",
+        "Possuem sempre a mesma dimensão",
+        "São critérios de desgaste intercambiáveis"
+      ],
+      "answer": 0,
+      "feedback": "Interfaces de rolamento e acionamento têm funções próprias.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q31",
+      "topic": 15,
+      "prompt": "Pino parece migrado em sapata fundida. Qual prioridade?",
+      "options": [
+        "Ajustar tensão para mover pino",
+        "Assegurar e solicitar avaliação de retenção",
+        "Liberar pelo desgaste do ressalto"
+      ],
+      "answer": 1,
+      "feedback": "Risco de separação independe da dimensão do ressalto.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q32",
+      "topic": 16,
+      "prompt": "Duas peças do mesmo lote têm dano e trabalharam na mesma aplicação. O que concluir?",
+      "options": [
+        "Defeito de fabricação confirmado",
+        "Impacto confirmado",
+        "Lote e aplicação são hipóteses confundidas; investigar"
+      ],
+      "answer": 2,
+      "feedback": "Compare exposições e preserve evidências.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q33",
+      "topic": 16,
+      "prompt": "Por que a soldagem não deve ser indicada por analogia de peça?",
+      "options": [
+        "Aporte térmico pode alterar propriedades; requer procedimento aprovado",
+        "Toda soldagem melhora tenacidade",
+        "Geometria nunca muda"
+      ],
+      "answer": 0,
+      "feedback": "Reparo depende de material e especificação.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q34",
+      "topic": 17,
+      "prompt": "No modelo de Archard, dureza aumenta 25% mantendo demais fatores. Razão de volume prevista?",
+      "options": [
+        "2",
+        "0,8",
+        "1,25"
+      ],
+      "answer": 1,
+      "feedback": "V é inversamente proporcional a H no modelo ideal.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q35",
+      "topic": 17,
+      "prompt": "Partícula solta pode se incrustar em superfície. Qual implicação?",
+      "options": [
+        "Mecanismo permanece fixo por definição",
+        "Desgaste cessa necessariamente",
+        "A configuração tribológica pode mudar"
+      ],
+      "answer": 2,
+      "feedback": "Dois e três corpos podem coexistir ou evoluir.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q36",
+      "topic": 18,
+      "prompt": "Duas contribuições independentes de 0,1 mm para diferença de medidas. Incerteza-padrão?",
+      "options": [
+        "Aproximadamente 0,141 mm",
+        "0 mm",
+        "0,01 mm"
+      ],
+      "answer": 0,
+      "feedback": "Raiz de 0,1²+0,1²; dependência mudaria cálculo.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q37",
+      "topic": 18,
+      "prompt": "Uma incerteza expandida de 0,2 mm com k=2 corresponde a qual u?",
+      "options": [
+        "0,2 mm",
+        "0,1 mm",
+        "0,4 mm"
+      ],
+      "answer": 1,
+      "feedback": "U=k·u; isso não garante cobertura específica.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q38",
+      "topic": 19,
+      "prompt": "Alternativa B custa 195.000 UM, A custa 26 UM/h. Quantas horas B precisa para igualar A?",
+      "options": [
+        "5.000 h",
+        "9.000 h",
+        "7.500 h"
+      ],
+      "answer": 2,
+      "feedback": "195000/26 = 7500; cenário hipotético.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q39",
+      "topic": 19,
+      "prompt": "Prazo de preparação supera janela projetada, mas a integridade está pendente. Qual ação?",
+      "options": [
+        "Antecipar avaliação e recursos; não liberar pela projeção",
+        "Autorizar até a chegada de peças",
+        "Alterar limiar para ganhar prazo"
+      ],
+      "answer": 0,
+      "feedback": "Planejamento não substitui disposição técnica.",
+      "critical": true,
+      "level": 1
     }
   ]
 }

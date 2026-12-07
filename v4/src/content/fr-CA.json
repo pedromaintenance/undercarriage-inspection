@@ -7360,6 +7360,566 @@
       "feedback": "Historiques par instance de composant.",
       "critical": false,
       "level": 1
+    },
+    {
+      "id": "a8q0",
+      "topic": 0,
+      "prompt": "Avant d’approcher une articulation, machine arrêtée mais énergie élastique non évaluée. Que manque-t-il?",
+      "options": [
+        "Vérification des contrôles spécifiques d’énergie",
+        "Seulement photo du compteur",
+        "Seulement essai dimensionnel"
+      ],
+      "answer": 0,
+      "feedback": "État arrêté ne prouve pas énergie nulle.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q1",
+      "topic": 0,
+      "prompt": "Inspection exige levage. Quel préalable?",
+      "options": [
+        "Moteur au ralenti",
+        "Méthode autorisée et appui vérifié",
+        "Cric seul sans appui prévu"
+      ],
+      "answer": 1,
+      "feedback": "Soutien et isolement exigent contrôles spécifiques.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q2",
+      "topic": 1,
+      "prompt": "Couple du réducteur augmente à rayon constant. Quel effet idéal?",
+      "options": [
+        "Pression moyenne double nécessairement",
+        "Charge verticale disparaît",
+        "Force tangentielle augmente proportionnellement"
+      ],
+      "answer": 2,
+      "feedback": "F=T/r en modèle idéal.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q3",
+      "topic": 1,
+      "prompt": "Quelle interface transmet réaction verticale du galet à la chaîne?",
+      "options": [
+        "Piste du maillon",
+        "Joint de cabine",
+        "Réservoir de réglage"
+      ],
+      "answer": 0,
+      "feedback": "La piste constitue le contact roulant.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q4",
+      "topic": 2,
+      "prompt": "Une position est inaccessible. Comment noter?",
+      "options": [
+        "Usure nulle",
+        "Non inspectée, avec motif",
+        "Aucune anomalie observée"
+      ],
+      "answer": 1,
+      "feedback": "Ne pas inventer la couverture.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q5",
+      "topic": 2,
+      "prompt": "Photo de piste sans côté. Étape suivante?",
+      "options": [
+        "Conclure désalignement",
+        "Noter cause racine confirmée",
+        "Récupérer identification et contexte"
+      ],
+      "answer": 2,
+      "feedback": "La localisation permet comparaison appariée.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q6",
+      "topic": 3,
+      "prompt": "La mesure de hauteur change de repère. Comment suivre?",
+      "options": [
+        "Séparer jusqu’à démontrer équivalence",
+        "Moyenner directement",
+        "Convertir en % avec tout tableau"
+      ],
+      "answer": 0,
+      "feedback": "Définition du mesurande comparable.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q7",
+      "topic": 3,
+      "prompt": "Résolution 0,01 mm. Est-ce l’incertitude totale?",
+      "options": [
+        "Oui si instrument neuf",
+        "Non, une contribution possible",
+        "Oui toujours"
+      ],
+      "answer": 1,
+      "feedback": "Autres contributions : méthode et étalonnage.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q8",
+      "topic": 4,
+      "prompt": "Rainures après changement d’usage. Preuve complémentaire utile?",
+      "options": [
+        "Couleur seule",
+        "Prix seul",
+        "Profil apparié et conditions du sol"
+      ],
+      "answer": 2,
+      "feedback": "La preuve doit distinguer hypothèses.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q9",
+      "topic": 4,
+      "prompt": "Un méplat prouve-t-il le joint comme cause initiale?",
+      "options": [
+        "Non; examiner restriction de rotation et autres causes",
+        "Oui par définition",
+        "Oui si huile proche"
+      ],
+      "answer": 0,
+      "feedback": "La signature ne prouve pas séquence causale.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q10",
+      "topic": 5,
+      "prompt": "Une pelle a des patins moulés. Quel tableau choisir?",
+      "options": [
+        "Tableau générique de crampons",
+        "Référence propre à série et montage",
+        "Tableau de bouteur de masse similaire"
+      ],
+      "answer": 1,
+      "feedback": "Géométrie et méthodes non interchangeables.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q11",
+      "topic": 5,
+      "prompt": "Deux machines même modèle, groupes de chenilles différents. Comment comparer?",
+      "options": [
+        "Supposer mêmes dimensions neuves",
+        "Utiliser moyenne sans contexte",
+        "Vérifier groupes et références avant comparaison"
+      ],
+      "answer": 2,
+      "feedback": "Nom de modèle n’identifie pas tout montage.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q12",
+      "topic": 6,
+      "prompt": "Après remplacement, régression sur données anciennes et nouvelles. Problème?",
+      "options": [
+        "Mélange instances différentes",
+        "Améliore nécessairement prévision",
+        "Élimine incertitude"
+      ],
+      "answer": 0,
+      "feedback": "Chaque série d’instance doit être conservée.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q13",
+      "topic": 6,
+      "prompt": "Taux récent double, même seuil et état initial. Temps linéaire prévu?",
+      "options": [
+        "Inchangé",
+        "Diminue de moitié",
+        "Double"
+      ],
+      "answer": 1,
+      "feedback": "Temps inversement proportionnel au taux constant supposé.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q14",
+      "topic": 7,
+      "prompt": "Quelle description de notification est plus traçable?",
+      "options": [
+        "Train mauvais",
+        "Joint défaillant, sans preuve",
+        "Galet G04 : méplat et rainure appariée; rotation à confirmer"
+      ],
+      "answer": 2,
+      "feedback": "Description sépare observation et hypothèse.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q15",
+      "topic": 7,
+      "prompt": "Pièce remplacée. Quel élément clôt mieux l’enquête?",
+      "options": [
+        "Vérification du résultat et évolution après réparation",
+        "Numéro d’ordre seul",
+        "Coût d’achat seul"
+      ],
+      "answer": 0,
+      "feedback": "Remplacement est action, non preuve de cause.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q16",
+      "topic": 8,
+      "prompt": "Asymétrie de piste gauche : comparaison utile?",
+      "options": [
+        "Masse seule",
+        "Rebord et guide appariés, deux côtés",
+        "Hauteur de crampons seule"
+      ],
+      "answer": 1,
+      "feedback": "Traces liées orientent enquête géométrique.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q17",
+      "topic": 8,
+      "prompt": "Chaîne neuve, galets conservés. Quel risque évaluer?",
+      "options": [
+        "Réinitialiser toutes heures",
+        "Absence garantie d’usure",
+        "Compatibilité des profils appariés"
+      ],
+      "answer": 2,
+      "feedback": "Pièce neuve ne renouvelle pas interfaces anciennes.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q18",
+      "topic": 9,
+      "prompt": "Pas augmente, dimension externe stable. Quelle hypothèse reste?",
+      "options": [
+        "Jeu interne cumulé",
+        "Usure externe obligatoirement forte",
+        "Étanchéité nécessairement parfaite"
+      ],
+      "answer": 0,
+      "feedback": "Contacts interne et externe distincts.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q19",
+      "topic": 9,
+      "prompt": "Trace d’huile sur deux articulations voisines. Qu’examiner?",
+      "options": [
+        "Régler pression sans référence",
+        "Origine du fluide et conditions comparables",
+        "Supposer deux joints rompus"
+      ],
+      "answer": 1,
+      "feedback": "Fluide peut venir d’ailleurs.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q20",
+      "topic": 10,
+      "prompt": "Charge concentrée au bord du patin : effet plausible?",
+      "options": [
+        "Élimination de flexion",
+        "Pression uniforme garantie",
+        "Moment fléchissant local accru"
+      ],
+      "answer": 2,
+      "feedback": "Bras de levier influence moment.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q21",
+      "topic": 10,
+      "prompt": "Boulon absent et liaison endommagée. Qu’éviter?",
+      "options": [
+        "Resserrage générique sans évaluer liaison",
+        "Identifier fixation",
+        "Évaluer intégrité"
+      ],
+      "answer": 0,
+      "feedback": "Fixation et procédure selon montage.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q22",
+      "topic": 11,
+      "prompt": "Pas change. Que peut-il arriver au contact de dent?",
+      "options": [
+        "Force tangentielle devient nulle",
+        "Déplacement du point de contact",
+        "Profil s’adapte sans usure"
+      ],
+      "answer": 1,
+      "feedback": "Géométrie appariée influence répartition.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q23",
+      "topic": 11,
+      "prompt": "Segment neuf avec trace décalée. Portée initiale?",
+      "options": [
+        "Changer huile moteur seule",
+        "Appliquer tout gabarit",
+        "Compatibilité, pas, montage et fixations"
+      ],
+      "answer": 2,
+      "feedback": "Évaluer ensemble apparié.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q24",
+      "topic": 12,
+      "prompt": "Si rotation du galet bloquée, quel phénomène peut dominer?",
+      "options": [
+        "Glissement relatif sur piste",
+        "Roulement parfait",
+        "Élimination du frottement"
+      ],
+      "answer": 0,
+      "feedback": "Glissement peut accélérer usure.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q25",
+      "topic": 12,
+      "prompt": "Six galets à usure moyenne modérée, un dommage structurel suspect. Priorité?",
+      "options": [
+        "Délai livraison",
+        "Évaluation locale d’intégrité",
+        "Moyenne parc"
+      ],
+      "answer": 1,
+      "feedback": "Moyenne n’écarte pas état critique local.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q26",
+      "topic": 13,
+      "prompt": "Flèche modifiée après nettoyage autorisé. Interprétation?",
+      "options": [
+        "Tendeur nécessairement rompu",
+        "Ressort nécessairement déchargé",
+        "Condition influence géométrie; réévaluer selon méthode"
+      ],
+      "answer": 2,
+      "feedback": "Ne pas confondre effet du milieu et panne confirmée.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q27",
+      "topic": 13,
+      "prompt": "Système avec accumulateur. Arrêt moteur prouve absence de pression?",
+      "options": [
+        "Non; contrôles et vérification spécifiques requis",
+        "Oui si pompe arrêtée",
+        "Oui sans fuite externe"
+      ],
+      "answer": 0,
+      "feedback": "Énergie sous pression peut persister.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q28",
+      "topic": 14,
+      "prompt": "En statique idéale, charge centrale entre deux appuis équivalents. Réactions?",
+      "options": [
+        "Deux nulles",
+        "Chacune moitié de charge",
+        "Une prend tout"
+      ],
+      "answer": 1,
+      "feedback": "Équilibre idéal symétrique; non dynamique réelle.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q29",
+      "topic": 14,
+      "prompt": "Usure latérale augmente après changement de terrain. Panne de pivot conclue?",
+      "options": [
+        "Oui toujours",
+        "Oui selon âge",
+        "Non; vérifier usage, appuis et géométrie"
+      ],
+      "answer": 2,
+      "feedback": "Hypothèses concurrentes exigent preuves.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q30",
+      "topic": 15,
+      "prompt": "Différence piste et tenon de patin moulé?",
+      "options": [
+        "Ils reçoivent contacts fonctionnels distincts",
+        "Toujours même dimension",
+        "Critères d’usure interchangeables"
+      ],
+      "answer": 0,
+      "feedback": "Interfaces roulantes et motrices distinctes.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q31",
+      "topic": 15,
+      "prompt": "Axe paraît migré sur patin moulé. Priorité?",
+      "options": [
+        "Régler tension pour déplacer axe",
+        "Sécuriser et demander évaluation de retenue",
+        "Libérer selon usure du tenon"
+      ],
+      "answer": 1,
+      "feedback": "Risque de séparation indépendant de dimension du tenon.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q32",
+      "topic": 16,
+      "prompt": "Deux pièces endommagées même lot et usage. Conclusion?",
+      "options": [
+        "Défaut fabrication confirmé",
+        "Choc confirmé",
+        "Lot et usage confondus; enquêter"
+      ],
+      "answer": 2,
+      "feedback": "Comparer expositions et préserver preuves.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q33",
+      "topic": 16,
+      "prompt": "Pourquoi ne pas prescrire soudage par analogie de pièce?",
+      "options": [
+        "Apport thermique peut modifier propriétés; procédure approuvée",
+        "Tout soudage améliore ténacité",
+        "Géométrie ne change jamais"
+      ],
+      "answer": 0,
+      "feedback": "Réparation selon matériau et spécification.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q34",
+      "topic": 17,
+      "prompt": "Archard : dureté +25 %, autres facteurs constants. Rapport volume prévu?",
+      "options": [
+        "2",
+        "0,8",
+        "1,25"
+      ],
+      "answer": 1,
+      "feedback": "V inversement proportionnel à H en modèle idéal.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q35",
+      "topic": 17,
+      "prompt": "Particule libre peut s’incruster. Implication?",
+      "options": [
+        "Mécanisme reste fixe par définition",
+        "Usure cesse nécessairement",
+        "Configuration tribologique peut changer"
+      ],
+      "answer": 2,
+      "feedback": "Deux et trois corps peuvent coexister ou évoluer.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q36",
+      "topic": 18,
+      "prompt": "Deux contributions indépendantes 0,1 mm à une différence. Incertitude-type?",
+      "options": [
+        "Environ 0,141 mm",
+        "0 mm",
+        "0,01 mm"
+      ],
+      "answer": 0,
+      "feedback": "Racine de 0,1²+0,1²; dépendance change calcul.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q37",
+      "topic": 18,
+      "prompt": "Incertitude élargie 0,2 mm avec k=2 : quel u?",
+      "options": [
+        "0,2 mm",
+        "0,1 mm",
+        "0,4 mm"
+      ],
+      "answer": 1,
+      "feedback": "U=k·u; ne garantit pas couverture spécifique.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q38",
+      "topic": 19,
+      "prompt": "Option B coûte 195 000 UM, A 26 UM/h. Heures B pour égaler A?",
+      "options": [
+        "5 000 h",
+        "9 000 h",
+        "7 500 h"
+      ],
+      "answer": 2,
+      "feedback": "195000/26=7500; scénario fictif.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q39",
+      "topic": 19,
+      "prompt": "Délai dépasse fenêtre prévue, intégrité en attente. Action?",
+      "options": [
+        "Anticiper évaluation et ressources; pas de remise en service selon projection",
+        "Autoriser jusqu’à arrivée des pièces",
+        "Changer seuil pour gagner délai"
+      ],
+      "answer": 0,
+      "feedback": "Planification ne remplace pas décision technique.",
+      "critical": true,
+      "level": 1
     }
   ]
 }

@@ -7360,6 +7360,566 @@
       "feedback": "Histories are per component instance.",
       "critical": false,
       "level": 1
+    },
+    {
+      "id": "a8q0",
+      "topic": 0,
+      "prompt": "Before approaching a joint, the machine is stopped but the elastic source is unassessed. What is missing?",
+      "options": [
+        "Verification of specific energy controls",
+        "Only a meter photo",
+        "Only dimensional test"
+      ],
+      "answer": 0,
+      "feedback": "Stopped condition does not prove zero energy.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q1",
+      "topic": 0,
+      "prompt": "A component inspection requires lifting. What precedes execution?",
+      "options": [
+        "Engine idling",
+        "Authorized method and verified support",
+        "Jack alone without specified support"
+      ],
+      "answer": 1,
+      "feedback": "Support and isolation need specific controls.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q2",
+      "topic": 1,
+      "prompt": "Final drive torque rises at constant effective radius. What ideal consequence?",
+      "options": [
+        "Mean ground pressure necessarily doubles",
+        "Vertical load disappears",
+        "Tangential force increases proportionally"
+      ],
+      "answer": 2,
+      "feedback": "F=T/r in ideal model.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q3",
+      "topic": 1,
+      "prompt": "Which interface transfers vertical roller reaction to the chain?",
+      "options": [
+        "Link rail",
+        "Cab seal",
+        "Adjustment reservoir"
+      ],
+      "answer": 0,
+      "feedback": "The rail is a rolling contact.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q4",
+      "topic": 2,
+      "prompt": "One position is inaccessible during inspection. How to record?",
+      "options": [
+        "Zero wear",
+        "Not inspected, with reason",
+        "No anomaly observed"
+      ],
+      "answer": 1,
+      "feedback": "Inspection coverage must not be invented.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q5",
+      "topic": 2,
+      "prompt": "A rail photo lacks side identification. Next step?",
+      "options": [
+        "Conclude misalignment",
+        "Record confirmed root cause",
+        "Recover identification and context"
+      ],
+      "answer": 2,
+      "feedback": "Location supports mating comparisons.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q6",
+      "topic": 3,
+      "prompt": "Height measurement changes datum between inspections. How to trend?",
+      "options": [
+        "Separate until equivalence is demonstrated",
+        "Average directly",
+        "Convert to % with any chart"
+      ],
+      "answer": 0,
+      "feedback": "Measurand definition must be comparable.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q7",
+      "topic": 3,
+      "prompt": "Instrument resolution is 0.01 mm. Is this total uncertainty?",
+      "options": [
+        "Yes if instrument is new",
+        "No, only one possible contribution",
+        "Yes always"
+      ],
+      "answer": 1,
+      "feedback": "Other contributions include method and calibration.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q8",
+      "topic": 4,
+      "prompt": "Grooves appear after duty change. Useful corroborating evidence?",
+      "options": [
+        "Paint colour only",
+        "Part price only",
+        "Mating pattern and ground conditions"
+      ],
+      "answer": 2,
+      "feedback": "Evidence should distinguish hypotheses.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q9",
+      "topic": 4,
+      "prompt": "Does a roller flat prove seal failure as initiating cause?",
+      "options": [
+        "No; investigate rotation restriction and other causes",
+        "Yes by definition",
+        "Yes if oil nearby"
+      ],
+      "answer": 0,
+      "feedback": "The signature does not prove causal sequence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q10",
+      "topic": 5,
+      "prompt": "A mining shovel has cast pads. Which chart to select?",
+      "options": [
+        "Generic grouser chart",
+        "Serial- and arrangement-specific reference",
+        "Chart of similar-mass dozer"
+      ],
+      "answer": 1,
+      "feedback": "Geometry and methods are not interchangeable.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q11",
+      "topic": 5,
+      "prompt": "Two machines share model name but different track groups. How to compare?",
+      "options": [
+        "Assume same new dimensions",
+        "Use mean wear without context",
+        "Verify groups and references before comparison"
+      ],
+      "answer": 2,
+      "feedback": "Model name does not identify every arrangement.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q12",
+      "topic": 6,
+      "prompt": "After chain replacement, a regression spans old and new data. What problem?",
+      "options": [
+        "Mixes different instances",
+        "Necessarily improves forecast",
+        "Eliminates uncertainty"
+      ],
+      "answer": 0,
+      "feedback": "Each instance series must be preserved.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q13",
+      "topic": 6,
+      "prompt": "Recent rate doubles at same threshold and initial condition. Projected linear time?",
+      "options": [
+        "Unchanged",
+        "Halves",
+        "Doubles"
+      ],
+      "answer": 1,
+      "feedback": "Time is inversely proportional to assumed constant rate.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q14",
+      "topic": 7,
+      "prompt": "Which notification description is most traceable?",
+      "options": [
+        "Bad undercarriage",
+        "Seal failed, no evidence",
+        "Roller L04: flat and mating groove; rotation to verify"
+      ],
+      "answer": 2,
+      "feedback": "Description separates observation and hypothesis.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q15",
+      "topic": 7,
+      "prompt": "Part was replaced. What best closes investigation?",
+      "options": [
+        "Outcome verification and post-repair evolution",
+        "Work order number only",
+        "Acquisition cost only"
+      ],
+      "answer": 0,
+      "feedback": "Replacement is action, not proof of root cause.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q16",
+      "topic": 8,
+      "prompt": "Left link rail asymmetry: useful comparison?",
+      "options": [
+        "Machine mass only",
+        "Mating flange and guide, both sides",
+        "Grouser height only"
+      ],
+      "answer": 1,
+      "feedback": "Related marks guide geometry investigation.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q17",
+      "topic": 8,
+      "prompt": "Chain new, rollers retained. Which risk to assess?",
+      "options": [
+        "Reset all hours",
+        "Guaranteed absence of wear",
+        "Mating profile compatibility"
+      ],
+      "answer": 2,
+      "feedback": "New part does not renew old interfaces.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q18",
+      "topic": 9,
+      "prompt": "Pitch increases while outside dimension stays stable. Which hypothesis remains?",
+      "options": [
+        "Accumulated internal clearance",
+        "Necessarily severe external wear",
+        "Necessarily perfect sealing"
+      ],
+      "answer": 0,
+      "feedback": "Internal and external contacts differ.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q19",
+      "topic": 9,
+      "prompt": "Oil trace appears at two neighbouring joints. What to investigate?",
+      "options": [
+        "Adjust pressure without reference",
+        "Fluid source and comparable conditions",
+        "Assume two failed seals"
+      ],
+      "answer": 1,
+      "feedback": "Fluid may come from elsewhere.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q20",
+      "topic": 10,
+      "prompt": "Concentrated shoe edge load: plausible effect?",
+      "options": [
+        "Elimination of bending",
+        "Guaranteed uniform pressure",
+        "Increased local bending moment"
+      ],
+      "answer": 2,
+      "feedback": "Lever arm influences moment.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q21",
+      "topic": 10,
+      "prompt": "Missing shoe bolt with joint damage. What to avoid?",
+      "options": [
+        "Generic retightening without joint assessment",
+        "Identify hardware",
+        "Assess integrity"
+      ],
+      "answer": 0,
+      "feedback": "Hardware and procedure depend on arrangement.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q22",
+      "topic": 11,
+      "prompt": "Chain pitch changes. What may happen at tooth contact?",
+      "options": [
+        "Tangential force necessarily becomes zero",
+        "Shift of contact point",
+        "Profile adjusts without wear"
+      ],
+      "answer": 1,
+      "feedback": "Mating geometry affects load distribution.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q23",
+      "topic": 11,
+      "prompt": "New segment with shifted mark. Initial scope?",
+      "options": [
+        "Replace only engine oil",
+        "Apply any gauge",
+        "Compatibility, pitch, installation and fasteners"
+      ],
+      "answer": 2,
+      "feedback": "Assess mating assembly.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q24",
+      "topic": 12,
+      "prompt": "If roller rotation is blocked, which phenomenon may dominate?",
+      "options": [
+        "Relative sliding on rail",
+        "Perfect rolling",
+        "Elimination of friction"
+      ],
+      "answer": 0,
+      "feedback": "Sliding can accelerate wear.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q25",
+      "topic": 12,
+      "prompt": "Six rollers have moderate average wear, one has suspected structural damage. What prevails?",
+      "options": [
+        "Parts delivery date",
+        "Local integrity assessment",
+        "Fleet mean"
+      ],
+      "answer": 1,
+      "feedback": "Mean does not dismiss local critical condition.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q26",
+      "topic": 13,
+      "prompt": "Sag changed after authorized removal of packed material. Interpretation?",
+      "options": [
+        "Adjuster necessarily failed",
+        "Spring necessarily unloaded",
+        "Measurement condition affects geometry; reassess by method"
+      ],
+      "answer": 2,
+      "feedback": "Do not confuse environmental effect with confirmed failure.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q27",
+      "topic": 13,
+      "prompt": "System has hydraulic accumulator. Does engine shutdown prove no pressure?",
+      "options": [
+        "No; specific controls and verification are required",
+        "Yes if pump stopped",
+        "Yes if no external leak"
+      ],
+      "answer": 0,
+      "feedback": "Pressurized energy may persist.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q28",
+      "topic": 14,
+      "prompt": "In ideal statics, central load between two equivalent supports. Reactions?",
+      "options": [
+        "Both zero",
+        "Each half the load",
+        "One takes all"
+      ],
+      "answer": 1,
+      "feedback": "Ideal symmetric equilibrium; not actual dynamics.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q29",
+      "topic": 14,
+      "prompt": "Side wear rises after terrain change. Can pivot failure be concluded?",
+      "options": [
+        "Yes always",
+        "Yes by machine age",
+        "No; verify duty, supports and geometry"
+      ],
+      "answer": 2,
+      "feedback": "Competing hypotheses need evidence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q30",
+      "topic": 15,
+      "prompt": "What distinguishes cast-pad rolling path and lug?",
+      "options": [
+        "They receive different functional contacts",
+        "Always have same dimension",
+        "Wear criteria interchangeable"
+      ],
+      "answer": 0,
+      "feedback": "Rolling and drive interfaces have distinct functions.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q31",
+      "topic": 15,
+      "prompt": "Pin appears migrated in cast pad. Priority?",
+      "options": [
+        "Adjust tension to move pin",
+        "Secure and request retention assessment",
+        "Release by lug wear"
+      ],
+      "answer": 1,
+      "feedback": "Separation risk is independent of lug dimension.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q32",
+      "topic": 16,
+      "prompt": "Two damaged parts share a batch and duty. What can be concluded?",
+      "options": [
+        "Confirmed manufacturing defect",
+        "Confirmed impact",
+        "Batch and duty are confounded; investigate"
+      ],
+      "answer": 2,
+      "feedback": "Compare exposures and preserve evidence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q33",
+      "topic": 16,
+      "prompt": "Why not prescribe welding by part analogy?",
+      "options": [
+        "Heat input may alter properties; approved procedure required",
+        "All welding improves toughness",
+        "Geometry never changes"
+      ],
+      "answer": 0,
+      "feedback": "Repair depends on material and specification.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "a8q34",
+      "topic": 17,
+      "prompt": "In Archard model hardness rises 25% with other factors fixed. Predicted volume ratio?",
+      "options": [
+        "2",
+        "0.8",
+        "1.25"
+      ],
+      "answer": 1,
+      "feedback": "V is inversely proportional to H in ideal model.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q35",
+      "topic": 17,
+      "prompt": "Loose particle may embed in a surface. Implication?",
+      "options": [
+        "Mechanism stays fixed by definition",
+        "Wear necessarily stops",
+        "Tribological arrangement may change"
+      ],
+      "answer": 2,
+      "feedback": "Two- and three-body modes can coexist or evolve.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q36",
+      "topic": 18,
+      "prompt": "Two independent 0.1 mm contributions to a measurement difference. Standard uncertainty?",
+      "options": [
+        "Approximately 0.141 mm",
+        "0 mm",
+        "0.01 mm"
+      ],
+      "answer": 0,
+      "feedback": "Square root of 0.1²+0.1²; dependence changes result.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q37",
+      "topic": 18,
+      "prompt": "Expanded uncertainty 0.2 mm with k=2 corresponds to what u?",
+      "options": [
+        "0.2 mm",
+        "0.1 mm",
+        "0.4 mm"
+      ],
+      "answer": 1,
+      "feedback": "U=k·u; this does not guarantee specific coverage.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q38",
+      "topic": 19,
+      "prompt": "Option B costs 195,000 MU, A costs 26 MU/h. B hours to match A?",
+      "options": [
+        "5,000 h",
+        "9,000 h",
+        "7,500 h"
+      ],
+      "answer": 2,
+      "feedback": "195000/26=7500; hypothetical scenario.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "a8q39",
+      "topic": 19,
+      "prompt": "Lead time exceeds projected window, integrity review pending. Action?",
+      "options": [
+        "Expedite assessment and resources; no clearance by forecast",
+        "Authorize until parts arrive",
+        "Change threshold to gain time"
+      ],
+      "answer": 0,
+      "feedback": "Planning does not replace technical disposition.",
+      "critical": true,
+      "level": 1
     }
   ]
 }
