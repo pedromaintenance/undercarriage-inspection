@@ -12,7 +12,7 @@ const part=computed(()=>model.value.parts.find(p=>p.id===selected.value))
 const tx=(x:Tri)=>tr(...x)
 const atlasIndex:Record<ModelId,number>={joint:2,sprocket:3,roller:5,recoil:7,bogie:9,pad:11}
 const fallback=computed(()=>course.value.atlas[atlasIndex[active.value]])
-function choose(id:ModelId){active.value=id;selected.value='';explode.value=0;isolate.value=false;playing.value=false;quiz.value=false;quizAnswer.value='';ready.value=false;resetKey.value++}
+function choose(id:ModelId){const changed=active.value!==id;active.value=id;selected.value='';explode.value=0;isolate.value=false;playing.value=false;quiz.value=false;quizAnswer.value='';if(changed)ready.value=false;resetKey.value++}
 function select(id:string){selected.value=id;if(quiz.value)quizAnswer.value=id}
 function toggleQuiz(){quiz.value=!quiz.value;quizAnswer.value='';selected.value='';isolate.value=false}
 function reset(){selected.value='';explode.value=0;playing.value=false;isolate.value=false;resetKey.value++}

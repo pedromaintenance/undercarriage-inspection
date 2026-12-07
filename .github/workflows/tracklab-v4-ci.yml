@@ -26,3 +26,9 @@ jobs:
           path: v4/dist
       - run: npx playwright install --with-deps chromium
       - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tracklab-v4-browser-evidence
+          path: v4/test-results/
+          if-no-files-found: ignore
