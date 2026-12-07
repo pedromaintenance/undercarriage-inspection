@@ -5,3 +5,10 @@ Development branch: v4.0.1-next. Stable checkpoint branch is not changed.
 - Add unit tests, browser recovery test and nested /preview/ service-worker scope test.
 - Version metadata synchronized, dependency graph unchanged.
 - New exact-head CI pending. Physical-device, independent technical and language validation still pending. This is not an operational inspection tool or certification.
+
+## 4.0.1-dev.2 — 2026-12-07
+Official 4.0.0 Pages deployment confirmed: run 47771319163. Dev.1 passed 33/33 (run 47766703973).
+- Resume last visited lesson and remembered slide, synchronize lesson query on selection. One new optional localStorage key; existing keys unchanged.
+- Learning-only JSON export/import, schema 1. Conservative merge: union completions, identical score/history records idempotent, divergent overlapping score/history records reject entire import, local slide positions and last lesson take priority. No attempt summation or overwrite. Validation before assignments, localStorage persistence is not transactional; no cloud sync or multi-tab conflict resolution. Local write failures surface a warning. Field database is separate.
+- Unit and browser tests for validation, resume/reload and backup conflict/export. No change to technical content, assessment criteria, field schema or dependency graph.
+- Public 4.0.0 remains pinned; new exact-head CI pending.

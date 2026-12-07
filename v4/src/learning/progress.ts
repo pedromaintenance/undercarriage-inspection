@@ -22,3 +22,28 @@ export function sanitizePositions(v:unknown,counts:number[]):Record<number,numbe
  }
  return out
 }
+
+export function sanitizeLastLesson(v:unknown,n:number):number|null{return integer(v)&&v>=0&&v<n?v:null}
+type History=import('./history').History
+export type ProgressBackup={schema:1;kind:'tracklab-learning';completed:number[];scores:Record<string,Score>;positions:Record<number,number>;lastLesson:number|null;history:History}
+export function parseProgressBackup(raw:unknown,counts:number[],sanitizeHistory:(v:unknown)=>History):ProgressBackup{
+ if(!obj(raw)||raw.schema!==1||raw.kind!=='tracklab-learning'||!Array.isArray(raw.completed)||!obj(raw.scores)||!obj(raw.positions)||!obj(raw.history))throw Error('invalid backup')
+ const completed=sanitizeCompleted(raw.completed,counts.length),scores=sanitizeScores(raw.scores,counts.length),positions=sanitizePositions(raw.positions,counts),history=sanitizeHistory(raw.history),lastLesson=sanitizeLastLesson(raw.lastLesson,counts.length)
+ if(completed.length!==raw.completed.length||Object.keys(scores).length!==Object.keys(raw.scores).length||Object.keys(positions).length!==Object.keys(raw.positions).length||Object.keys(history).length!==Object.keys(raw.history).length||raw.lastLesson!==lastLesson)throw Error('invalid backup record')
+ for(const [k,x] of Object.entries(raw.positions))if(positions[Number(k)]!==x)throw Error('invalid slide position')
+ return {schema:1,kind:'tracklab-learning',completed,scores,positions,lastLesson,history}
+}
+export function mergeProgressBackup(current:ProgressBackup,incoming:ProgressBackup):ProgressBackup{
+ const scores={...current.scores},history={...current.history}
+ for(const [id,x] of Object.entries(incoming.scores)){
+  const old=scores[id]
+  if(old&&(old.best!==x.best||old.total!==x.total||old.attempts!==x.attempts||old.passed!==x.passed))throw Error('score conflict')
+  scores[id]=x
+ }
+ for(const [id,x] of Object.entries(incoming.history)){
+  const old=history[id]
+  if(old&&(old.attempts!==x.attempts||old.correct!==x.correct||old.lastCorrect!==x.lastCorrect||old.lastAt!==x.lastAt))throw Error('history conflict')
+  history[id]=x
+ }
+ return {schema:1,kind:'tracklab-learning',completed:[...new Set([...current.completed,...incoming.completed])],scores,history,positions:{...incoming.positions,...current.positions},lastLesson:current.lastLesson??incoming.lastLesson}
+}

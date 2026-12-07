@@ -77,3 +77,6 @@ Release-preparation CI passed 31/31. Source version promoted to 4.0.0; final dep
 
 ## 4.0.1 development cycle 1
 Public preview is pinned to tested 4.0.0 checkpoint f1d85fe at https://pedromaintenance.github.io/undercarriage-inspection/preview/; no preview deployment from this maintenance branch. New schema validation for local learning progress preserves valid records and safely filters invalid ones; positions are clamped to existing slides. Nested preview scope and malformed storage regressions added. No curriculum, IndexedDB schema or storage key changes. The new CI must pass before promotion.
+
+## 4.0.1-dev.2
+Resume the last visited lesson, with its saved slide position and shareable lesson query. Learning-only backup supports conservative conflict-rejecting merge across browsers; field JSON remains separate. Storage is local and not transactional. See CHANGELOG-4.0.1.md. Public release unchanged.
