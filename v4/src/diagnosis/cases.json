@@ -36,7 +36,12 @@
             "Augmenter tension sans diagnostic."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Marcas conjugadas permitem testar hipóteses sem presumir causa interna.",
+          "Mating marks help test hypotheses without assuming an internal cause.",
+          "Les traces appariées permettent de tester les hypothèses sans présumer la cause interne."
+        ]
       },
       {
         "question": [
@@ -61,8 +66,18 @@
             "Ignorer dommage des maillons."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "A perda de rotação é um efeito confirmado, não a causa inicial. Avalie danos conjugados e verifique o resultado do reparo.",
+          "Rotation loss is a confirmed effect, not the initiating cause. Assess mating damage and verify repair outcome.",
+          "La perte de rotation est un effet confirmé, non la cause initiale. Évaluer les dommages appariés et vérifier le résultat."
+        ]
       }
+    ],
+    "outcome": [
+      "A perda de rotação é um efeito confirmado, não a causa inicial. Avalie danos conjugados e verifique o resultado do reparo.",
+      "Rotation loss is a confirmed effect, not the initiating cause. Assess mating damage and verify repair outcome.",
+      "La perte de rotation est un effet confirmé, non la cause initiale. Évaluer les dommages appariés et vérifier le résultat."
     ]
   },
   {
@@ -102,7 +117,12 @@
             "Libérer jusqu’à arrivée pièce."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Retenção e integridade têm prioridade sobre o percentual de desgaste.",
+          "Retention and integrity take priority over wear percentage.",
+          "La retenue et l’intégrité priment sur le pourcentage d’usure."
+        ]
       },
       {
         "question": [
@@ -127,8 +147,18 @@
             "Appliquer limite D8."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Não libere por desgaste médio baixo. Mantenha condição segura até avaliação da retenção por pessoal qualificado.",
+          "Do not release based on low mean wear. Maintain a safe state until qualified retention assessment.",
+          "Ne pas remettre en service sur faible usure moyenne. Maintenir l’état sûr jusqu’à évaluation qualifiée de la retenue."
+        ]
       }
+    ],
+    "outcome": [
+      "Não libere por desgaste médio baixo. Mantenha condição segura até avaliação da retenção por pessoal qualificado.",
+      "Do not release based on low mean wear. Maintain a safe state until qualified retention assessment.",
+      "Ne pas remettre en service sur faible usure moyenne. Maintenir l’état sûr jusqu’à évaluation qualifiée de la retenue."
     ]
   },
   {
@@ -168,7 +198,12 @@
             "Choisir plus grande lecture."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Referências incompatíveis não podem ser tratadas como repetições da mesma medida.",
+          "Incompatible datums cannot be treated as repeat readings of the same measurand.",
+          "Des repères incompatibles ne constituent pas des répétitions du même mesurande."
+        ]
       },
       {
         "question": [
@@ -193,8 +228,18 @@
             "Déclarer moyenne sans incertitude."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Preserve dados brutos, rastreabilidade e incerteza. Não utilize a leitura incompatível na tendência.",
+          "Preserve raw readings, traceability and uncertainty. Exclude the incompatible reading from the trend.",
+          "Conserver lectures brutes, traçabilité et incertitude. Exclure la lecture incompatible de la tendance."
+        ]
       }
+    ],
+    "outcome": [
+      "Preserve dados brutos, rastreabilidade e incerteza. Não utilize a leitura incompatível na tendência.",
+      "Preserve raw readings, traceability and uncertainty. Exclude the incompatible reading from the trend.",
+      "Conserver lectures brutes, traçabilité et incertitude. Exclure la lecture incompatible de la tendance."
     ]
   },
   {
@@ -234,7 +279,12 @@
             "Confirmer défaut métallurgique."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "A mudança de aplicação orienta a investigação; não confirma a causa raiz.",
+          "Duty change guides investigation; it does not prove root cause.",
+          "Le changement d’usage oriente l’enquête sans prouver la cause racine."
+        ]
       },
       {
         "question": [
@@ -259,8 +309,18 @@
             "Clore sans mesurer."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Registre condições de solo e limpeza, confirme a geometria pelo método aplicável e acompanhe novas medições comparáveis.",
+          "Record soil and cleaning conditions, verify geometry by applicable method and trend comparable readings.",
+          "Noter sol et nettoyage, vérifier géométrie selon méthode et suivre mesures comparables."
+        ]
       }
+    ],
+    "outcome": [
+      "Registre condições de solo e limpeza, confirme a geometria pelo método aplicável e acompanhe novas medições comparáveis.",
+      "Record soil and cleaning conditions, verify geometry by applicable method and trend comparable readings.",
+      "Noter sol et nettoyage, vérifier géométrie selon méthode et suivre mesures comparables."
     ]
   },
   {
@@ -300,7 +360,12 @@
             "Présumer compatibilité."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "O custo deve ser comparado somente entre alternativas tecnicamente admissíveis.",
+          "Compare costs only among technically admissible alternatives.",
+          "Comparer les coûts seulement entre options techniquement admissibles."
+        ]
       },
       {
         "question": [
@@ -325,8 +390,18 @@
             "Comparer nombre de pièces seul."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Compare custo por hora produtiva e teste sensibilidade à vida esperada e ao custo de parada; economia não autoriza reutilização.",
+          "Compare cost per productive hour and sensitivity to service life and downtime cost; savings do not authorize reuse.",
+          "Comparer coût par heure productive et sensibilité à durée de service et coût d’arrêt; l’économie n’autorise pas la réutilisation."
+        ]
       }
+    ],
+    "outcome": [
+      "Compare custo por hora produtiva e teste sensibilidade à vida esperada e ao custo de parada; economia não autoriza reutilização.",
+      "Compare cost per productive hour and sensitivity to service life and downtime cost; savings do not authorize reuse.",
+      "Comparer coût par heure productive et sensibilité à durée de service et coût d’arrêt; l’économie n’autorise pas la réutilisation."
     ]
   },
   {
@@ -366,7 +441,12 @@
             "Présumer ressort déchargé."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Vestígios de fluido não confirmam origem nem ausência de energia armazenada.",
+          "Fluid traces establish neither source nor absence of stored energy.",
+          "Les traces de fluide ne prouvent ni origine ni absence d’énergie stockée."
+        ]
       },
       {
         "question": [
@@ -391,8 +471,18 @@
             "Resserrer raccord sous pression."
           ]
         ],
-        "answer": 0
+        "answer": 0,
+        "feedback": [
+          "Inspeção externa não autoriza intervenção. Solicite confirmação qualificada da origem e controles específicos de energia.",
+          "External inspection does not authorize intervention. Request qualified source verification and specific energy controls.",
+          "L’inspection externe n’autorise pas l’intervention. Demander confirmation qualifiée de l’origine et contrôles spécifiques des énergies."
+        ]
       }
+    ],
+    "outcome": [
+      "Inspeção externa não autoriza intervenção. Solicite confirmação qualificada da origem e controles específicos de energia.",
+      "External inspection does not authorize intervention. Request qualified source verification and specific energy controls.",
+      "L’inspection externe n’autorise pas l’intervention. Demander confirmation qualifiée de l’origine et contrôles spécifiques des énergies."
     ]
   }
 ]
