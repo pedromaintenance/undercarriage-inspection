@@ -139,3 +139,38 @@ for(const lang of ['pt-BR','en-CA','fr-CA'])test('beta fullscreen and keyboard '
  await page.evaluate(()=>document.exitFullscreen());await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement)).toBeFalsy()
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
 })
+
+test('beta 2 field backup merge and atomic conflict rejection',async({page})=>{
+ await page.goto('/?lang=pt-BR#/field')
+ await expect(page.getByTestId('save-inspection')).toBeEnabled()
+ const inspection={id:'beta2-i',asset:'BETA2-DEMO',model:'Training',serial:'S01',arrangement:'A',date:'2026-12-07',meter:1000,inspector:'Student',document:'Training only',checks:{retention:'unchecked',structure:'unchecked',fasteners:'unchecked',rolling:'unchecked',guides:'unchecked',leakage:'unchecked'},disposition:'review',notes:''}
+ const reading={id:'beta2-r',inspectionId:inspection.id,asset:inspection.asset,serial:inspection.serial,arrangement:inspection.arrangement,component:'Elo',side:'L',position:'01',instance:'cycle1',measure:'Altura',method:'Datum A',reference:'Training only',unit:'mm',value:100,hours:500,date:inspection.date,notes:'',condition:'observed'}
+ const backup={schema:1,inspections:[inspection],readings:[reading]}
+ const input=page.locator('input[type=file]')
+ const upload=async(data:unknown)=>input.setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))})
+ await upload(backup);await expect(page.getByRole('status').filter({hasText:'Backup incorporado'})).toBeVisible()
+ await expect(page.locator('.field-page .stats strong').nth(0)).toHaveText('1')
+ await expect(page.locator('.field-page .stats strong').nth(1)).toHaveText('1')
+ await upload(backup);await expect(page.getByRole('status').filter({hasText:'Backup incorporado'})).toBeVisible()
+ await expect(page.locator('.field-page .stats strong').nth(1)).toHaveText('1')
+ // New inspection is inserted before the conflicting reading; transaction must roll it back.
+ await upload({schema:1,inspections:[inspection,{...inspection,id:'beta2-new',asset:'NEW'}],readings:[{...reading,value:99}]})
+ await expect(page.getByRole('alert')).toBeVisible()
+ await page.reload()
+ await expect(page.locator('.field-page .stats strong').nth(0)).toHaveText('1')
+ await expect(page.locator('.field-page .stats strong').nth(1)).toHaveText('1')
+ const download=page.waitForEvent('download');await page.getByRole('button',{name:'JSON — Backup'}).click()
+ expect((await download).suggestedFilename()).toBe('tracklab-field-v1.json')
+})
+test('beta 2 offline lazy routes and multilingual navigation',async({page,context})=>{
+ await page.goto('/?lang=pt-BR#/')
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready})
+ await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBeTruthy()
+ await context.setOffline(true)
+ for(const [route,selector] of [['/lessons','.deck-reveal'],['/labs','.lab-workbench'],['/diagnosis','.diagnosis-studio'],['/atlas','[data-testid=mechanical-viewport]'],['/library','.glossary'],['/practice','[data-testid=practice-select]'],['/field','[data-testid=save-inspection]']]){
+  await page.goto('/?lang=fr-CA#'+route)
+  await expect(page.locator(selector).first()).toBeVisible()
+  await expect(page.locator('html')).toHaveAttribute('lang','fr-CA')
+ }
+ await context.setOffline(false)
+})

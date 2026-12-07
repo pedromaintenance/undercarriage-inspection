@@ -1,4 +1,4 @@
-# TrackLab 4.0 Beta 1 — release checklist
+# TrackLab 4.0 Beta 2 — release checklist
 
 Status: development candidate on v4-next, not yet deployed to main.
 Scope: independent undercarriage training (steel tracks) in PT-BR, EN-CA, FR-CA.
@@ -6,7 +6,7 @@ Scope: independent undercarriage training (steel tracks) in PT-BR, EN-CA, FR-CA.
 - 24 worked + 6 sequential cases, 12 labs, 6 3D models, 3 motion illustrations, 12 qualitative FMEA rows.
 - Original schematic geometry and hypothetical examples; no OEM thresholds or repair instructions.
 - Confirm serial and arrangement-specific procedures in authorized documentation. Public references: https://www.cat.com/en_US/articles/for-owners/dozer-undercarriage-maintenance.html ; https://www.cat.com/en_US/articles/for-owners/how-to-check-dozer-track-tension.html ; https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty ; https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-6-expanded-uncertainty .
-- This cycle checks motion geometry, uncertainty examples, accessibility names, keyboard navigation, fullscreen containment and lazy loading. Not an independent audit of all content.
+- Beta 1 CI passed at f941be0. Beta 2 adds curriculum parity checks, numerical input/output guards, backup conflict and offline-route browser tests. See AUDIT-BETA2.md. Not an independent audit of all content.
 
 ## Preview and deployment
 1. Check latest v4-next CI and download tracklab-v4-preview and browser evidence artifacts.

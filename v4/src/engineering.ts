@@ -5,7 +5,21 @@ export type Result={metrics:number[]; series:{name:number;points:[number,number]
 const finite=(...xs:number[])=>xs.every(x=>typeof x==='number'&&Number.isFinite(x))
 const pct=(x:number)=>x>=0&&x<=100
 const range=(a:number,b:number,fn:(x:number)=>number):[number,number][]=>Array.from({length:25},(_,i)=>{const x=a+(b-a)*i/24;return [x,fn(x)]})
+const required:Record<LabId,string[]>={
+ pressure:['weight','area'],traction:['torque','radius'],pitch:['span','intervals','nominal'],
+ forecast:['h0','h1','w0','w1','target'],acceleration:['h0','h1','h2','w0','w1','w2'],
+ dimension:['initial','discard','measured'],planning:['remaining','utilization','lead'],
+ cost:['partsA','labourA','hoursA','partsB','labourB','hoursB'],reactions:['load','length','offset'],
+ uncertainty:['a','b','c','resolution','calibration'],elastic:['stiffness','deflection'],
+ replacement:['costA','stopA','lifeA','costB','stopB','lifeB','stopRate']
+}
 export function calculate(id:LabId,v:Values):Result|null{
+ if(!Object.hasOwn(required,id)||!v||!required[id].every(k=>Object.hasOwn(v,k)&&finite(v[k])))return null
+ const result=calculateModel(id,v)
+ if(!result||!finite(...result.metrics,...(result.bars??[]))||!result.series.every(s=>s.points.every(p=>finite(...p))))return null
+ return result
+}
+function calculateModel(id:LabId,v:Values):Result|null{
  if(!finite(...Object.values(v)))return null
  switch(id){
  case 'pressure':{const {weight,area}=v;if(weight<=0||area<=0)return null;return {metrics:[weight/area],series:[{name:0,points:range(area*.5,area*1.8,x=>weight/x)},{name:1,points:[[area,weight/area]]}]}}
