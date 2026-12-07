@@ -1,0 +1,470 @@
+[
+  {
+    "id": "abrasion",
+    "priority": 0,
+    "component": [
+      "Elos e sapatas",
+      "Links and shoes",
+      "Maillons et patins"
+    ],
+    "name": [
+      "Abrasão",
+      "Abrasion",
+      "Abrasion"
+    ],
+    "symptom": [
+      "Sulcos e perda progressiva de seção",
+      "Grooves and progressive section loss",
+      "Rainures et perte progressive de section"
+    ],
+    "causes": [
+      "Partículas duras e deslizamento relativo",
+      "Hard particles and relative sliding",
+      "Particules dures et glissement relatif"
+    ],
+    "effect": [
+      "Alteração de perfil e perda dimensional",
+      "Profile change and dimensional loss",
+      "Modification du profil et perte dimensionnelle"
+    ],
+    "evidence": [
+      "Comparar posição, solo, histórico e medidas equivalentes.",
+      "Compare location, soil, history and equivalent readings.",
+      "Comparer position, sol, historique et mesures équivalentes."
+    ],
+    "action": [
+      "Monitorar somente após avaliação de aceitabilidade; investigar aplicação.",
+      "Trend only after acceptability assessment; investigate duty.",
+      "Suivre seulement après évaluation d’acceptabilité; examiner l’usage."
+    ]
+  },
+  {
+    "id": "spall",
+    "priority": 1,
+    "component": [
+      "Roletes e pistas",
+      "Rollers and rails",
+      "Galets et pistes"
+    ],
+    "name": [
+      "Lascamento / possível fadiga de contato",
+      "Spalling / possible contact fatigue",
+      "Écaillage / fatigue de contact possible"
+    ],
+    "symptom": [
+      "Cavidades e fragmentos destacados",
+      "Pits and detached fragments",
+      "Cavités et fragments détachés"
+    ],
+    "causes": [
+      "Ciclos de contato, sobrecarga local, impacto ou dano prévio",
+      "Contact cycles, local overload, impact or prior damage",
+      "Cycles de contact, surcharge locale, choc ou dommage préalable"
+    ],
+    "effect": [
+      "Descontinuidade de perfil e dano conjugado",
+      "Profile discontinuity and mating damage",
+      "Discontinuité du profil et dommage apparié"
+    ],
+    "evidence": [
+      "Mapear extensão e interfaces conjugadas; avaliar integridade por método autorizado.",
+      "Map extent and mating interfaces; assess integrity by authorized method.",
+      "Cartographier étendue et interfaces; évaluer intégrité selon méthode autorisée."
+    ],
+    "action": [
+      "Avaliar integridade e reutilização; aparência não confirma fadiga.",
+      "Assess integrity and reuse; appearance does not confirm fatigue.",
+      "Évaluer intégrité et réutilisation; aspect seul ne confirme pas fatigue."
+    ]
+  },
+  {
+    "id": "adhesion",
+    "priority": 1,
+    "component": [
+      "Pinos e buchas",
+      "Pins and bushings",
+      "Axes et bagues"
+    ],
+    "name": [
+      "Possível desgaste adesivo",
+      "Possible adhesive wear",
+      "Usure adhésive possible"
+    ],
+    "symptom": [
+      "Riscos orientados e transferência aparente de material",
+      "Directional scoring and apparent material transfer",
+      "Rayures orientées et transfert apparent de matière"
+    ],
+    "causes": [
+      "Filme insuficiente, contato incompatível ou abrasão concomitante",
+      "Insufficient film, mismatched contact or concurrent abrasion",
+      "Film insuffisant, contact incompatible ou abrasion concomitante"
+    ],
+    "effect": [
+      "Atrito, desgaste e restrição potencial de movimento",
+      "Friction, wear and possible motion restriction",
+      "Frottement, usure et restriction possible du mouvement"
+    ],
+    "evidence": [
+      "Comparar vestígios, condições térmicas e histórico; confirmação interna qualificada.",
+      "Compare traces, thermal conditions and history; qualified internal confirmation.",
+      "Comparer traces, conditions thermiques et historique; confirmation interne qualifiée."
+    ],
+    "action": [
+      "Solicitar diagnóstico; não abrir articulação na inspeção de rotina.",
+      "Request diagnosis; do not open joint during routine inspection.",
+      "Demander diagnostic; ne pas ouvrir en inspection courante."
+    ]
+  },
+  {
+    "id": "flat",
+    "priority": 1,
+    "component": [
+      "Roletes inferiores",
+      "Lower rollers",
+      "Galets inférieurs"
+    ],
+    "name": [
+      "Região plana / possível perda de rotação",
+      "Flat spot / possible rotation loss",
+      "Méplat / perte de rotation possible"
+    ],
+    "symptom": [
+      "Região plana e sulcos conjugados",
+      "Flat spot and mating grooves",
+      "Méplat et rainures appariées"
+    ],
+    "causes": [
+      "Dano interno, vedação comprometida ou obstrução",
+      "Internal damage, seal compromise or obstruction",
+      "Dommage interne, joint compromis ou obstruction"
+    ],
+    "effect": [
+      "Deslizamento e desgaste acelerado",
+      "Sliding and accelerated wear",
+      "Glissement et usure accélérée"
+    ],
+    "evidence": [
+      "Avaliar vizinhos e rotação por método seguro autorizado; nunca tocar em movimento.",
+      "Assess neighbours and rotation by authorized safe method; never touch moving parts.",
+      "Évaluer voisins et rotation par méthode sûre autorisée; ne jamais toucher en mouvement."
+    ],
+    "action": [
+      "Avaliar rolete e corrente antes de definir escopo.",
+      "Assess roller and chain before defining scope.",
+      "Évaluer galet et chaîne avant de définir portée."
+    ]
+  },
+  {
+    "id": "lateral",
+    "priority": 1,
+    "component": [
+      "Guias, flanges e elos",
+      "Guides, flanges and links",
+      "Guides, rebords et maillons"
+    ],
+    "name": [
+      "Desgaste lateral assimétrico",
+      "Asymmetric side wear",
+      "Usure latérale asymétrique"
+    ],
+    "symptom": [
+      "Polimento unilateral e perda de seção",
+      "One-sided polish and section loss",
+      "Polissage unilatéral et perte de section"
+    ],
+    "causes": [
+      "Carga lateral, desalinhamento, suspensão ou aplicação",
+      "Side loading, misalignment, suspension or duty",
+      "Charge latérale, désalignement, suspension ou usage"
+    ],
+    "effect": [
+      "Guiamento degradado",
+      "Degraded guidance",
+      "Guidage dégradé"
+    ],
+    "evidence": [
+      "Mapear ambos os lados, guias, geometria e marcas conjugadas.",
+      "Map both sides, guides, geometry and mating marks.",
+      "Cartographier deux côtés, guides, géométrie et traces appariées."
+    ],
+    "action": [
+      "Investigar sistema antes de substituir peça isolada.",
+      "Investigate system before isolated replacement.",
+      "Investiguer système avant remplacement isolé."
+    ]
+  },
+  {
+    "id": "hook",
+    "priority": 1,
+    "component": [
+      "Roda motriz",
+      "Sprocket",
+      "Barbotin"
+    ],
+    "name": [
+      "Perfil em gancho",
+      "Hooked tooth profile",
+      "Profil en crochet"
+    ],
+    "symptom": [
+      "Perfil alterado e marcas deslocadas",
+      "Changed profile and shifted marks",
+      "Profil modifié et traces décalées"
+    ],
+    "causes": [
+      "Passo alterado, desgaste conjugado ou incompatibilidade",
+      "Changed pitch, mating wear or mismatch",
+      "Pas modifié, usure appariée ou incompatibilité"
+    ],
+    "effect": [
+      "Engrenamento degradado",
+      "Degraded engagement",
+      "Engrènement dégradé"
+    ],
+    "evidence": [
+      "Conferir grupo, passo, perfil e histórico de troca.",
+      "Check group, pitch, profile and replacement history.",
+      "Vérifier groupe, pas, profil et historique de remplacement."
+    ],
+    "action": [
+      "Avaliar compatibilidade e critérios OEM de reutilização.",
+      "Assess compatibility and OEM reuse criteria.",
+      "Évaluer compatibilité et critères OEM de réutilisation."
+    ]
+  },
+  {
+    "id": "leak",
+    "priority": 1,
+    "component": [
+      "Roletes e articulações",
+      "Rollers and joints",
+      "Galets et articulations"
+    ],
+    "name": [
+      "Vestígio de lubrificante",
+      "Lubricant trace",
+      "Trace de lubrifiant"
+    ],
+    "symptom": [
+      "Óleo ou graxa próximo à vedação",
+      "Oil or grease near seal",
+      "Huile ou graisse près du joint"
+    ],
+    "causes": [
+      "Perda de vedação ou fluido de outra origem",
+      "Seal leakage or fluid from elsewhere",
+      "Fuite de joint ou fluide d’autre origine"
+    ],
+    "effect": [
+      "Possível perda de lubrificação",
+      "Possible lubricant loss",
+      "Perte possible de lubrification"
+    ],
+    "evidence": [
+      "Localizar caminho aparente, comparar histórico e temperatura; sem abertura.",
+      "Locate apparent path, compare history and temperature; no opening.",
+      "Localiser trajet apparent, comparer historique et température; sans ouverture."
+    ],
+    "action": [
+      "Confirmar origem antes de registrar causa.",
+      "Confirm source before recording cause.",
+      "Confirmer origine avant de consigner cause."
+    ]
+  },
+  {
+    "id": "pin",
+    "priority": 2,
+    "component": [
+      "Pinos e retenções",
+      "Pins and retainers",
+      "Axes et retenues"
+    ],
+    "name": [
+      "Migração de pino",
+      "Pin migration",
+      "Migration d’axe"
+    ],
+    "symptom": [
+      "Deslocamento aparente em relação aos vizinhos",
+      "Apparent offset relative to neighbours",
+      "Décalage apparent par rapport aux voisins"
+    ],
+    "causes": [
+      "Retenção comprometida, alojamento danificado ou diferença construtiva",
+      "Retention compromise, bore damage or design difference",
+      "Retenue compromise, logement endommagé ou différence de conception"
+    ],
+    "effect": [
+      "Possível separação da esteira",
+      "Potential track separation",
+      "Séparation possible de chenille"
+    ],
+    "evidence": [
+      "Registrar em segurança; confirmar configuração sem movimentar se houver suspeita de separação.",
+      "Record safely; verify arrangement without moving if separation suspected.",
+      "Noter en sécurité; vérifier montage sans déplacement si séparation suspectée."
+    ],
+    "action": [
+      "Parar, assegurar e solicitar avaliação qualificada antes de liberar.",
+      "Stop, secure and request qualified assessment before release.",
+      "Arrêter, sécuriser et demander évaluation qualifiée avant remise en service."
+    ]
+  },
+  {
+    "id": "crack",
+    "priority": 2,
+    "component": [
+      "Elos, sapatas e estrutura",
+      "Links, pads and frame",
+      "Maillons, patins et châssis"
+    ],
+    "name": [
+      "Trinca ou deformação suspeita",
+      "Suspected crack or deformation",
+      "Fissure ou déformation suspectée"
+    ],
+    "symptom": [
+      "Linha suspeita ou mudança permanente de forma",
+      "Suspect line or permanent shape change",
+      "Ligne suspecte ou changement permanent de forme"
+    ],
+    "causes": [
+      "Impacto, fadiga, sobrecarga ou concentração de tensão",
+      "Impact, fatigue, overload or stress concentration",
+      "Choc, fatigue, surcharge ou concentration de contrainte"
+    ],
+    "effect": [
+      "Possível ruptura estrutural",
+      "Potential structural fracture",
+      "Rupture structurelle possible"
+    ],
+    "evidence": [
+      "Documentar em segurança; avaliação e END autorizados.",
+      "Document safely; authorized assessment and NDT.",
+      "Documenter en sécurité; évaluation et END autorisés."
+    ],
+    "action": [
+      "Assegurar e encaminhar avaliação de integridade; desgaste baixo não libera.",
+      "Secure and escalate integrity assessment; low wear does not clear.",
+      "Sécuriser et transmettre évaluation d’intégrité; faible usure ne valide pas."
+    ]
+  },
+  {
+    "id": "bolt",
+    "priority": 2,
+    "component": [
+      "Sapatas e segmentos",
+      "Shoes and segments",
+      "Patins et segments"
+    ],
+    "name": [
+      "Fixação comprometida",
+      "Compromised fastening",
+      "Fixation compromise"
+    ],
+    "symptom": [
+      "Parafuso ausente ou marcas de movimento",
+      "Missing bolt or movement marks",
+      "Boulon absent ou traces de mouvement"
+    ],
+    "causes": [
+      "Perda de pré-carga, dano de junta ou montagem inadequada",
+      "Preload loss, joint damage or unsuitable assembly",
+      "Perte de précharge, dommage d’assemblage ou montage inadéquat"
+    ],
+    "effect": [
+      "Possível desprendimento",
+      "Potential detachment",
+      "Détachement possible"
+    ],
+    "evidence": [
+      "Verificar junta, hardware e configuração; sem torque genérico.",
+      "Check joint, hardware and arrangement; no generic torque.",
+      "Vérifier assemblage, fixation et montage; aucun couple générique."
+    ],
+    "action": [
+      "Se suspeita de desprendimento, parar e assegurar; reparo autorizado.",
+      "If detachment suspected, stop and secure; authorized repair.",
+      "Si détachement suspecté, arrêter et sécuriser; réparation autorisée."
+    ]
+  },
+  {
+    "id": "packing",
+    "priority": 1,
+    "component": [
+      "Esteira e estrutura",
+      "Track and frame",
+      "Chenille et châssis"
+    ],
+    "name": [
+      "Material compactado",
+      "Material packing",
+      "Compactage de matériau"
+    ],
+    "symptom": [
+      "Acúmulo entre elos ou junto à roda motriz",
+      "Accumulation among links or near sprocket",
+      "Accumulation entre maillons ou près du barbotin"
+    ],
+    "causes": [
+      "Solo aderente e condição de aplicação",
+      "Sticky ground and duty condition",
+      "Sol adhérent et condition d’usage"
+    ],
+    "effect": [
+      "Possível alteração da tensão e obstrução de roletes",
+      "Possible tension change and roller obstruction",
+      "Variation possible de tension et obstruction de galets"
+    ],
+    "evidence": [
+      "Registrar condição; limpeza autorizada e nova avaliação comparável.",
+      "Record condition; authorized cleaning and comparable reassessment.",
+      "Noter état; nettoyage autorisé et réévaluation comparable."
+    ],
+    "action": [
+      "Não ajustar por aparência; usar método aplicável.",
+      "Do not adjust by appearance; use applicable method.",
+      "Ne pas régler à l’apparence; utiliser méthode applicable."
+    ]
+  },
+  {
+    "id": "sag",
+    "priority": 1,
+    "component": [
+      "Tensionador e roda-guia",
+      "Adjuster and idler",
+      "Tendeur et roue folle"
+    ],
+    "name": [
+      "Flecha variável",
+      "Variable sag",
+      "Flèche variable"
+    ],
+    "symptom": [
+      "Flecha crescente em registros",
+      "Increasing recorded sag",
+      "Flèche croissante dans relevés"
+    ],
+    "causes": [
+      "Vazamento, passo alterado, geometria ou método",
+      "Leakage, changed pitch, geometry or method",
+      "Fuite, pas modifié, géométrie ou méthode"
+    ],
+    "effect": [
+      "Possível perda de guiamento",
+      "Potential guidance loss",
+      "Perte de guidage possible"
+    ],
+    "evidence": [
+      "Confirmar comparabilidade e origem externa; não liberar pressão.",
+      "Verify comparability and external source; do not release pressure.",
+      "Vérifier comparabilité et origine externe; ne pas dépressuriser."
+    ],
+    "action": [
+      "Solicitar avaliação qualificada e controles de energia armazenada.",
+      "Request qualified assessment and stored-energy controls.",
+      "Demander évaluation qualifiée et contrôles d’énergie stockée."
+    ]
+  }
+]

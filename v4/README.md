@@ -34,3 +34,6 @@ Regression fix: reselecting the active model must not clear viewer readiness. Br
 
 ## Alpha 5 — engineering laboratories
 Four additional ECharts/KaTeX labs: ideal two-support reactions, simplified three-reading uncertainty, ideal linear elastic energy and replacement scenario costs including downtime. Twelve labs total. No OEM load rating, service limit, energy release or release authorization. Uncertainty example follows simplified independent components, with k=2 not a guaranteed coverage probability. Sources: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty and https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc521.htm. Unit tests include invalid and boundary inputs.
+
+### Alpha 5 diagnosis studio
+12 qualitative FMEA rows with search, triage filter, CSV export and conceptual SVG signatures. Six two-stage guided cases (12 additional decisions), separate from the 14 existing worked cases and 152 exam questions. Triage categories are teaching prompts, not calibrated severity/occurrence/detection or RPN; no operational approval. All three locales. CI validates content and decision navigation including incorrect answers. Sources: public Cat dozer maintenance and NIST TN 1297 linked in the library. Main unchanged.

@@ -13,3 +13,5 @@ for(const l of langs){
  const ids=d.questions.map(q=>[q.id,q.answer,q.critical]);if(baseline)assert.deepEqual(ids,baseline);else baseline=ids
  console.log(l,'validated')
 }
+
+const modes=JSON.parse(await readFile(new URL('../src/diagnosis/modes.json',import.meta.url),'utf8'));const scenarios=JSON.parse(await readFile(new URL('../src/diagnosis/cases.json',import.meta.url),'utf8'));assert.equal(modes.length,12);assert.equal(scenarios.length,6);assert.equal(new Set(modes.map(m=>m.id)).size,12);for(const m of modes)for(const k of ['component','name','symptom','causes','effect','evidence','action'])assert.ok(m[k].length===3&&m[k].every(Boolean));for(const c of scenarios){assert.ok(modes.some(m=>m.id===c.mode));assert.equal(c.steps.length,2);for(const s of c.steps){assert.equal(s.options.length,3);assert.ok(s.options.every(o=>o.length===3&&o.every(Boolean)))}}console.log('Diagnosis data validated')
