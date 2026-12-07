@@ -1,4 +1,4 @@
-# TrackLab 4.0 — alpha 4
+# TrackLab 4.0 — alpha 5
 Exclusively steel-track undercarriage engineering. Branch v4-next; no production deployment.
  
 ## Run
@@ -31,3 +31,6 @@ Six original procedural Three.js assemblies: conventional pin/bushing, illustrat
 Three added lessons on adjustment/recoil, suspension and hydraulic mining shovel undercarriage (6030 focus), 21 slides, 18 questions, three cases. Now 16 lessons, 177 slides, 152 questions, 14 cases and 8 labs, each in three locales. The 24-question mock exam covers all 16 topics. Component lessons link to relevant 3D models. Technical public sources: Cat dozer track tension, hydraulic mining shovel undercarriages and 6030 public product page, linked in library. No confidential dimensions or adjustment instructions. The alpha 3 CI passed all tests; alpha 4 still requires its own CI pass.
 
 Regression fix: reselecting the active model must not clear viewer readiness. Browser tests retain control-enabled assertions and capture model viewport PNGs for review; CI uploads the evidence whether tests pass or fail. No production switch.
+
+## Alpha 5 — engineering laboratories
+Four additional ECharts/KaTeX labs: ideal two-support reactions, simplified three-reading uncertainty, ideal linear elastic energy and replacement scenario costs including downtime. Twelve labs total. No OEM load rating, service limit, energy release or release authorization. Uncertainty example follows simplified independent components, with k=2 not a guaranteed coverage probability. Sources: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty and https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc521.htm. Unit tests include invalid and boundary inputs.

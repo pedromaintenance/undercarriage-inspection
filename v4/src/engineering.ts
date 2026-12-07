@@ -1,5 +1,5 @@
 
-export type LabId='pressure'|'traction'|'pitch'|'forecast'|'acceleration'|'dimension'|'planning'|'cost'
+export type LabId='pressure'|'traction'|'pitch'|'forecast'|'acceleration'|'dimension'|'planning'|'cost'|'reactions'|'uncertainty'|'elastic'|'replacement'
 export type Values=Record<string,number>
 export type Result={metrics:number[]; series:{name:number;points:[number,number][]}[]; bars?:number[]}
 const finite=(...xs:number[])=>xs.every(x=>typeof x==='number'&&Number.isFinite(x))
@@ -16,5 +16,10 @@ export function calculate(id:LabId,v:Values):Result|null{
  case 'dimension':{const {initial,discard,measured}=v;if(initial<=0||discard<=0||measured<=0||initial===discard)return null;const p=(measured-initial)/(discard-initial)*100;return {metrics:[p],series:[{name:0,points:range(Math.min(initial,discard,measured),Math.max(initial,discard,measured),x=>(x-initial)/(discard-initial)*100)},{name:1,points:[[measured,p]]}]}}
  case 'planning':{const {remaining,utilization,lead}=v;if(remaining<0||utilization<=0||utilization>24||lead<0)return null;const days=remaining/utilization;return {metrics:[days,days-lead],series:[],bars:[days,lead]}}
  case 'cost':{const {partsA,labourA,hoursA,partsB,labourB,hoursB}=v;if([partsA,labourA,partsB,labourB].some(x=>x<0)||hoursA<=0||hoursB<=0)return null;const a=(partsA+labourA)/hoursA,b=(partsB+labourB)/hoursB;return {metrics:[a,b,a-b],series:[],bars:[a,b]}}
+ case 'reactions':{const {load,length,offset}=v;if(load<=0||length<=0||offset<0||offset>length)return null;const b=load*offset/length,a=load-b;return {metrics:[a,b,Math.abs(a-b)],series:[{name:0,points:range(0,length,x=>load*(1-x/length))},{name:1,points:range(0,length,x=>load*x/length)}]}}
+ case 'uncertainty':{const {a,b,c,resolution,calibration}=v;if(Math.min(a,b,c)<=0||resolution<=0||calibration<0)return null;const mean=(a+b+c)/3,s=Math.sqrt(((a-mean)**2+(b-mean)**2+(c-mean)**2)/2),u=Math.hypot(s/Math.sqrt(3),resolution/Math.sqrt(12),calibration);return {metrics:[mean,s,u,2*u],series:[{name:0,points:[[1,a],[2,b],[3,c]]},{name:1,points:[[1,mean],[3,mean]]}]}}
+ case 'elastic':{const {stiffness,deflection}=v;if(stiffness<=0||deflection<0)return null;const x=deflection/1000;return {metrics:[stiffness*x,stiffness*x*x/2],series:[{name:0,points:range(0,Math.max(deflection*1.2,1),mm=>stiffness*mm/1000)},{name:1,points:[[deflection,stiffness*x]]}]}}
+ case 'replacement':{const {costA,stopA,lifeA,costB,stopB,lifeB,stopRate}=v;if([costA,stopA,costB,stopB,stopRate].some(x=>x<0)||lifeA<=0||lifeB<=0)return null;const a=(costA+stopA*stopRate)/lifeA,b=(costB+stopB*stopRate)/lifeB;return {metrics:[a,b,a-b],series:[],bars:[a,b]}}
+
  }
 }

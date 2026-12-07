@@ -33,7 +33,7 @@ test('quiz and mobile reading',async({page})=>{
 for(const lang of ['pt-BR','en-CA','fr-CA']) {
  test('engineering labs '+lang,async({page})=>{
   await page.setViewportSize({width:1280,height:800});await page.goto('/?lang='+lang+'#/labs')
-  for(const id of ['pressure','traction','pitch','forecast','acceleration','dimension','planning','cost']){
+  for(const id of ['pressure','traction','pitch','forecast','acceleration','dimension','planning','cost','reactions','uncertainty','elastic','replacement']){
    await page.getByTestId('lab-'+id).click()
    await expect(page.locator('.engineering-chart svg').first()).toBeVisible()
    await expect(page.locator('.math-formula .katex').first()).toBeVisible()
