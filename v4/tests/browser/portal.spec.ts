@@ -89,3 +89,20 @@ test('field record persistence, trend and offline reload',async({page,context})=
  await context.setOffline(true);await page.reload();await expect(page.getByTestId('field-report')).toContainText('DEMO-01');await expect(page.getByTestId('field-rate')).toContainText(/-2\s*mm\/100 h/);await context.setOffline(false)
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
 })
+
+for(const lang of ['pt-BR','en-CA','fr-CA'])test('applied exercises '+lang,async({page})=>{
+ await page.goto('/?lang='+lang+'#/practice')
+ await expect(page.getByTestId('practice-grade')).toBeDisabled()
+ await page.getByTestId('practice-number').fill('149')
+ await page.getByTestId('practice-grade').click()
+ await expect(page.getByTestId('practice-result')).toHaveAttribute('data-correct','false')
+ await page.getByTestId('practice-select').selectOption('n3')
+ await page.getByTestId('practice-number').fill('0,8');await page.getByTestId('practice-grade').click();await expect(page.getByTestId('practice-result')).toHaveAttribute('data-correct','true')
+ await page.getByTestId('practice-match').click()
+ for(let i=0;i<4;i++)await page.getByTestId('match-'+i).selectOption(String(i))
+ await page.getByTestId('practice-grade').click();await expect(page.getByTestId('practice-result')).toHaveAttribute('data-correct','true')
+ await page.getByTestId('practice-order').click()
+ for(let i=0;i<4;i++){const row=page.getByTestId('order-item-'+i);for(let j=0;j<4;j++){if(await row.locator('button').first().isDisabled())break;const indices=await page.locator('.practice-step').evaluateAll(es=>es.map(e=>e.getAttribute('data-testid')));if(indices[i]==='order-item-'+i)break;await row.locator('button').first().click()}}
+ await page.getByTestId('practice-grade').click();await expect(page.getByTestId('practice-result')).toHaveAttribute('data-correct','true')
+ await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+})

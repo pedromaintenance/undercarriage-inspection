@@ -45,3 +45,6 @@ PWA uses the existing Pedro Maintenance SVG icon and explicit user-confirmed upd
 
 ## Alpha 7 — advanced engineering
 Four trilingual lessons (335 min proposed): materials and metallurgy, tribology, metrology, and reliability/economic intervention. 20 lessons, 213 slides, 176 multiple-choice questions, 18 worked cases plus six sequential cases. Examples are original and hypothetical; no assumed OEM metallurgy, wear coefficients or limits. Public Cat mining undercarriage guidance and NIST TN 1297 linked. Alpha 6 CI passed including offline field test. Main unchanged.
+
+### Applied practice
+24 trilingual exercises: 12 numeric answers (absolute tolerances, signed input, decimal comma or point, no grouping), six matching sets and six logical ordering sets. Separate from the 176 MCQs; session-only feedback, no effect on exam scores. Total 200 assessment items/sets plus separate cases and visual exercises. No service sequences or authorization. Browser tests exercise each format in every locale. General tribology references: https://www.doitpoms.ac.uk/tlplib/tribology/printall.php and https://pmc.ncbi.nlm.nih.gov/articles/PMC5398515/. Next milestone: increase assessment diversity, develop richer diagrams, reach remaining slide/case targets, and validate release candidate.

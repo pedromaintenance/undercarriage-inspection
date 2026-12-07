@@ -1,0 +1,866 @@
+[
+  {
+    "id": "n0",
+    "type": "numeric",
+    "title": [
+      "Pressão média",
+      "Mean pressure",
+      "Pression moyenne"
+    ],
+    "prompt": [
+      "Peso sustentado hipotético de 900 kN e área efetiva de 6 m². Calcule a pressão média ideal em kPa.",
+      "Hypothetical supported weight 900 kN and effective area 6 m². Find ideal mean pressure in kPa.",
+      "Poids soutenu fictif de 900 kN et surface effective de 6 m². Calculer la pression moyenne idéale en kPa."
+    ],
+    "answer": 150,
+    "tolerance": 0.1,
+    "unit": "kPa",
+    "feedback": [
+      "900/6 = 150 kPa; não é pressão local.",
+      "900/6 = 150 kPa; not local pressure.",
+      "900/6 = 150 kPa; non pression locale."
+    ]
+  },
+  {
+    "id": "n1",
+    "type": "numeric",
+    "title": [
+      "Força tangencial",
+      "Tangential force",
+      "Force tangentielle"
+    ],
+    "prompt": [
+      "Torque de 72 kN·m e raio efetivo de 0,8 m. Calcule força ideal em kN.",
+      "Torque 72 kN·m and effective radius 0.8 m. Find ideal force in kN.",
+      "Couple 72 kN·m et rayon effectif 0,8 m. Calculer force idéale en kN."
+    ],
+    "answer": 90,
+    "tolerance": 0.1,
+    "unit": "kN",
+    "feedback": [
+      "72/0,8 = 90 kN; perdas e aderência não incluídas.",
+      "72/0.8 = 90 kN; losses and adhesion excluded.",
+      "72/0,8 = 90 kN; pertes et adhérence exclues."
+    ]
+  },
+  {
+    "id": "n2",
+    "type": "numeric",
+    "title": [
+      "Passo médio",
+      "Mean pitch",
+      "Pas moyen"
+    ],
+    "prompt": [
+      "Sete centros consecutivos abrangem 1.512 mm. Qual passo médio?",
+      "Seven consecutive centres span 1,512 mm. What is the mean pitch?",
+      "Sept centres consécutifs couvrent 1 512 mm. Quel pas moyen?"
+    ],
+    "answer": 252,
+    "tolerance": 0.1,
+    "unit": "mm",
+    "feedback": [
+      "Sete centros delimitam seis intervalos: 1512/6 = 252 mm.",
+      "Seven centres define six intervals: 1512/6 = 252 mm.",
+      "Sept centres délimitent six intervalles : 1512/6 = 252 mm."
+    ]
+  },
+  {
+    "id": "n3",
+    "type": "numeric",
+    "title": [
+      "Alongamento geométrico",
+      "Geometric elongation",
+      "Allongement géométrique"
+    ],
+    "prompt": [
+      "Passo médio 252 mm, nominal fictício 250 mm. Calcule alongamento em % (não vida consumida).",
+      "Mean pitch 252 mm, fictional nominal 250 mm. Calculate elongation in %, not consumed life.",
+      "Pas moyen 252 mm, nominal fictif 250 mm. Calculer allongement en %, non durée consommée."
+    ],
+    "answer": 0.8,
+    "tolerance": 0.01,
+    "unit": "%",
+    "feedback": [
+      "100×(252−250)/250 = 0,8%.",
+      "100×(252−250)/250 = 0.8%.",
+      "100×(252−250)/250 = 0,8 %."
+    ]
+  },
+  {
+    "id": "n4",
+    "type": "numeric",
+    "title": [
+      "Intervalo dimensional",
+      "Dimensional interval",
+      "Intervalle dimensionnel"
+    ],
+    "prompt": [
+      "Dimensões fictícias nova 120 mm, limite 100 mm, medida 112 mm. Calcule intervalo consumido por interpolação linear.",
+      "Fictional new 120 mm, limit 100 mm, reading 112 mm. Calculate consumed interval by linear interpolation.",
+      "Dimensions fictives : neuf 120 mm, limite 100 mm, mesure 112 mm. Calculer intervalle consommé par interpolation linéaire."
+    ],
+    "answer": 40,
+    "tolerance": 0.1,
+    "unit": "%",
+    "feedback": [
+      "100×(112−120)/(100−120) = 40%; não é curva OEM.",
+      "100×(112−120)/(100−120) = 40%; not OEM chart.",
+      "100×(112−120)/(100−120) = 40 %; non courbe OEM."
+    ]
+  },
+  {
+    "id": "n5",
+    "type": "numeric",
+    "title": [
+      "Taxa dimensional com sinal",
+      "Signed dimensional rate",
+      "Taux dimensionnel signé"
+    ],
+    "prompt": [
+      "Uma série comparável cai de 114 mm para 108 mm em 600 h. Calcule variação com sinal por 100 h.",
+      "A comparable series drops from 114 mm to 108 mm over 600 h. Find signed change per 100 h.",
+      "Une série comparable baisse de 114 mm à 108 mm en 600 h. Calculer variation signée par 100 h."
+    ],
+    "answer": -1,
+    "tolerance": 0.01,
+    "unit": "mm/100 h",
+    "feedback": [
+      "100×(108−114)/600 = −1 mm/100 h.",
+      "100×(108−114)/600 = −1 mm/100 h.",
+      "100×(108−114)/600 = −1 mm/100 h."
+    ]
+  },
+  {
+    "id": "n6",
+    "type": "numeric",
+    "title": [
+      "Incerteza combinada",
+      "Combined uncertainty",
+      "Incertitude composée"
+    ],
+    "prompt": [
+      "Duas contribuições-padrão independentes de 0,06 e 0,08 mm com sensibilidades unitárias. Calcule u_c.",
+      "Two independent standard contributions of 0.06 and 0.08 mm with unit sensitivities. Find u_c.",
+      "Deux contributions-types indépendantes de 0,06 et 0,08 mm à sensibilités unitaires. Calculer u_c."
+    ],
+    "answer": 0.1,
+    "tolerance": 0.001,
+    "unit": "mm",
+    "feedback": [
+      "√(0,06²+0,08²)=0,10 mm.",
+      "√(0.06²+0.08²)=0.10 mm.",
+      "√(0,06²+0,08²)=0,10 mm."
+    ]
+  },
+  {
+    "id": "n7",
+    "type": "numeric",
+    "title": [
+      "Reação no apoio B",
+      "Reaction at support B",
+      "Réaction à l’appui B"
+    ],
+    "prompt": [
+      "Carga vertical fictícia 300 kN aplicada a 0,8 m de A, distância A–B = 2 m. Calcule reação B ideal.",
+      "Fictional vertical load 300 kN at 0.8 m from A, span A–B=2 m. Find ideal reaction B.",
+      "Charge verticale fictive 300 kN à 0,8 m de A, portée A–B=2 m. Calculer réaction B idéale."
+    ],
+    "answer": 120,
+    "tolerance": 0.1,
+    "unit": "kN",
+    "feedback": [
+      "300×0,8/2 = 120 kN; modelo estático ideal.",
+      "300×0.8/2 = 120 kN; ideal static model.",
+      "300×0,8/2 = 120 kN; modèle statique idéal."
+    ]
+  },
+  {
+    "id": "n8",
+    "type": "numeric",
+    "title": [
+      "Modelo de Archard",
+      "Archard model",
+      "Modèle d’Archard"
+    ],
+    "prompt": [
+      "Mantidos K, distância e dureza, a carga normal passa a 1,5 vezes a original. Qual razão V_novo/V_original no modelo ideal?",
+      "With K, distance and hardness constant, normal load becomes 1.5 times original. Find ideal V_new/V_original.",
+      "K, distance et dureté constants, charge normale devient 1,5 fois initiale. Quel rapport V_nouveau/V_initial idéal?"
+    ],
+    "answer": 1.5,
+    "tolerance": 0.01,
+    "unit": "×",
+    "feedback": [
+      "V é proporcional à carga sob hipóteses constantes; não é previsão real.",
+      "V is proportional to load under fixed assumptions; not a real forecast.",
+      "V proportionnel à la charge sous hypothèses constantes; non prévision réelle."
+    ]
+  },
+  {
+    "id": "n9",
+    "type": "numeric",
+    "title": [
+      "Projeção linear hipotética",
+      "Hypothetical linear forecast",
+      "Prévision linéaire fictive"
+    ],
+    "prompt": [
+      "Desgaste atual 65%, limiar de planejamento fictício 80%, taxa constante de 3 pp/100 h. Calcule horas até o limiar.",
+      "Current wear 65%, fictional threshold 80%, constant rate 3 pp/100 h. Find hours to threshold.",
+      "Usure actuelle 65 %, seuil fictif 80 %, taux constant 3 points/100 h. Calculer heures jusqu’au seuil."
+    ],
+    "answer": 500,
+    "tolerance": 0.1,
+    "unit": "h",
+    "feedback": [
+      "(80−65)/3×100 = 500 h. Não autoriza operar.",
+      "(80−65)/3×100 = 500 h. Not authorization to operate.",
+      "(80−65)/3×100 = 500 h. N’autorise pas exploitation."
+    ]
+  },
+  {
+    "id": "n10",
+    "type": "numeric",
+    "title": [
+      "Margem de planejamento",
+      "Planning margin",
+      "Marge de planification"
+    ],
+    "prompt": [
+      "600 h projetadas, 20 h/dia de utilização e 45 dias de preparação. Calcule margem em dias com sinal.",
+      "600 projected h, 20 h/day utilization and 45 days preparation. Find signed margin in days.",
+      "600 h prévues, utilisation 20 h/j et préparation 45 jours. Calculer marge signée en jours."
+    ],
+    "answer": -15,
+    "tolerance": 0.1,
+    "unit": "d",
+    "feedback": [
+      "600/20−45=−15 dias; antecipar planejamento e avaliação.",
+      "600/20−45=−15 days; expedite planning and assessment.",
+      "600/20−45=−15 jours; anticiper planification et évaluation."
+    ]
+  },
+  {
+    "id": "n11",
+    "type": "numeric",
+    "title": [
+      "Custo por hora produtiva",
+      "Cost per productive hour",
+      "Coût par heure productive"
+    ],
+    "prompt": [
+      "Custo direto fictício 120.000 UM, parada 40 h a 1.000 UM/h, vida produtiva 8.000 h. Calcule custo por hora.",
+      "Fictional direct cost 120,000 MU, downtime 40 h at 1,000 MU/h, productive life 8,000 h. Find hourly cost.",
+      "Coût direct fictif 120 000 UM, arrêt 40 h à 1 000 UM/h, durée productive 8 000 h. Calculer coût horaire."
+    ],
+    "answer": 20,
+    "tolerance": 0.01,
+    "unit": "UM/h",
+    "feedback": [
+      "(120000+40×1000)/8000=20 UM/h; somente alternativas admissíveis.",
+      "(120000+40×1000)/8000=20 MU/h; admissible alternatives only.",
+      "(120000+40×1000)/8000=20 UM/h; options admissibles seulement."
+    ]
+  },
+  {
+    "id": "m0",
+    "type": "match",
+    "title": [
+      "Funções dos componentes",
+      "Component functions",
+      "Fonctions des composants"
+    ],
+    "pairs": [
+      [
+        [
+          "Roda motriz",
+          "Sprocket",
+          "Barbotin"
+        ],
+        [
+          "Transmitir esforço de acionamento",
+          "Transmit drive force",
+          "Transmettre effort moteur"
+        ]
+      ],
+      [
+        [
+          "Roda-guia",
+          "Idler",
+          "Roue folle"
+        ],
+        [
+          "Orientar a trajetória da esteira",
+          "Guide track path",
+          "Guider trajectoire de chenille"
+        ]
+      ],
+      [
+        [
+          "Rolete inferior",
+          "Lower roller",
+          "Galet inférieur"
+        ],
+        [
+          "Transferir reações à pista",
+          "Transfer reactions to rail",
+          "Transmettre réactions à piste"
+        ]
+      ],
+      [
+        [
+          "Sapata",
+          "Shoe",
+          "Patin"
+        ],
+        [
+          "Distribuir reação na interface com solo",
+          "Distribute reaction at ground interface",
+          "Répartir réaction à l’interface sol"
+        ]
+      ]
+    ],
+    "feedback": [
+      "Cada componente tem função própria dentro do caminho de carga.",
+      "Each part has its own function within the load path.",
+      "Chaque pièce a sa fonction dans le chemin de charge."
+    ]
+  },
+  {
+    "id": "m1",
+    "type": "match",
+    "title": [
+      "Propriedades dos materiais",
+      "Material properties",
+      "Propriétés des matériaux"
+    ],
+    "pairs": [
+      [
+        [
+          "Dureza",
+          "Hardness",
+          "Dureté"
+        ],
+        [
+          "Resistência à deformação localizada",
+          "Resistance to localized deformation",
+          "Résistance à déformation locale"
+        ]
+      ],
+      [
+        [
+          "Tenacidade",
+          "Toughness",
+          "Ténacité"
+        ],
+        [
+          "Absorção de energia antes de fratura",
+          "Energy absorption before fracture",
+          "Absorption d’énergie avant rupture"
+        ]
+      ],
+      [
+        [
+          "Fadiga",
+          "Fatigue",
+          "Fatigue"
+        ],
+        [
+          "Dano associado a carregamento repetido",
+          "Damage associated with repeated loading",
+          "Dommage associé aux charges répétées"
+        ]
+      ],
+      [
+        [
+          "Gradiente de dureza",
+          "Hardness gradient",
+          "Gradient de dureté"
+        ],
+        [
+          "Variação de dureza com profundidade",
+          "Hardness variation with depth",
+          "Variation de dureté en profondeur"
+        ]
+      ]
+    ],
+    "feedback": [
+      "Propriedades diferentes não são substitutas umas das outras.",
+      "Different properties are not interchangeable.",
+      "Les propriétés ne sont pas interchangeables."
+    ]
+  },
+  {
+    "id": "m2",
+    "type": "match",
+    "title": [
+      "Metrologia",
+      "Metrology",
+      "Métrologie"
+    ],
+    "pairs": [
+      [
+        [
+          "Datum",
+          "Datum",
+          "Repère"
+        ],
+        [
+          "Referência geométrica",
+          "Geometric reference",
+          "Référence géométrique"
+        ]
+      ],
+      [
+        [
+          "Resolução",
+          "Resolution",
+          "Résolution"
+        ],
+        [
+          "Menor incremento de indicação",
+          "Smallest indication increment",
+          "Plus petit incrément indiqué"
+        ]
+      ],
+      [
+        [
+          "Repetibilidade",
+          "Repeatability",
+          "Répétabilité"
+        ],
+        [
+          "Dispersão sob condições repetidas",
+          "Spread under repeat conditions",
+          "Dispersion sous conditions répétées"
+        ]
+      ],
+      [
+        [
+          "Viés",
+          "Bias",
+          "Biais"
+        ],
+        [
+          "Deslocamento sistemático da leitura",
+          "Systematic reading offset",
+          "Décalage systématique de lecture"
+        ]
+      ]
+    ],
+    "feedback": [
+      "Uma leitura repetível pode estar enviesada.",
+      "A repeatable reading may be biased.",
+      "Une lecture répétable peut être biaisée."
+    ]
+  },
+  {
+    "id": "m3",
+    "type": "match",
+    "title": [
+      "Assinaturas e hipóteses",
+      "Signatures and hypotheses",
+      "Signatures et hypothèses"
+    ],
+    "pairs": [
+      [
+        [
+          "Região plana em rolete",
+          "Roller flat spot",
+          "Méplat de galet"
+        ],
+        [
+          "Possível perda de rotação",
+          "Possible rotation loss",
+          "Perte de rotation possible"
+        ]
+      ],
+      [
+        [
+          "Dente em gancho",
+          "Hooked tooth",
+          "Dent en crochet"
+        ],
+        [
+          "Possível incompatibilidade de engrenamento",
+          "Possible engagement mismatch",
+          "Incompatibilité d’engrènement possible"
+        ]
+      ],
+      [
+        [
+          "Pino deslocado",
+          "Offset pin",
+          "Axe décalé"
+        ],
+        [
+          "Possível perda de retenção",
+          "Possible retention loss",
+          "Perte de retenue possible"
+        ]
+      ],
+      [
+        [
+          "Sulcos longitudinais",
+          "Longitudinal grooves",
+          "Rainures longitudinales"
+        ],
+        [
+          "Possível abrasão",
+          "Possible abrasion",
+          "Abrasion possible"
+        ]
+      ]
+    ],
+    "feedback": [
+      "Associações são hipóteses plausíveis, não confirmação de causa.",
+      "Associations are plausible hypotheses, not cause confirmation.",
+      "Associations : hypothèses plausibles, non confirmation de cause."
+    ]
+  },
+  {
+    "id": "m4",
+    "type": "match",
+    "title": [
+      "Funções de tensionamento",
+      "Tensioning functions",
+      "Fonctions de tensionnement"
+    ],
+    "pairs": [
+      [
+        [
+          "Flecha",
+          "Sag",
+          "Flèche"
+        ],
+        [
+          "Grandeza geométrica",
+          "Geometric quantity",
+          "Grandeur géométrique"
+        ]
+      ],
+      [
+        [
+          "Tensão",
+          "Tension",
+          "Tension"
+        ],
+        [
+          "Esforço interno",
+          "Internal force",
+          "Effort interne"
+        ]
+      ],
+      [
+        [
+          "Mola de recuo",
+          "Recoil spring",
+          "Ressort de recul"
+        ],
+        [
+          "Armazenamento de energia elástica",
+          "Elastic energy storage",
+          "Stockage d’énergie élastique"
+        ]
+      ],
+      [
+        [
+          "Acumulador hidráulico",
+          "Hydraulic accumulator",
+          "Accumulateur hydraulique"
+        ],
+        [
+          "Armazenamento de energia sob pressão",
+          "Pressurized energy storage",
+          "Stockage d’énergie sous pression"
+        ]
+      ]
+    ],
+    "feedback": [
+      "Diferencie grandezas, funções e fontes de energia; não constitui procedimento.",
+      "Distinguish quantities, functions and energy sources; not a procedure.",
+      "Distinguer grandeurs, fonctions et énergies; non procédure."
+    ]
+  },
+  {
+    "id": "m5",
+    "type": "match",
+    "title": [
+      "Planejamento e rastreabilidade",
+      "Planning and traceability",
+      "Planification et traçabilité"
+    ],
+    "pairs": [
+      [
+        [
+          "Instância",
+          "Instance",
+          "Instance"
+        ],
+        [
+          "Ciclo individual do componente",
+          "Individual component cycle",
+          "Cycle individuel du composant"
+        ]
+      ],
+      [
+        [
+          "Taxa de desgaste",
+          "Wear rate",
+          "Taux d’usure"
+        ],
+        [
+          "Variação por intervalo operacional",
+          "Change per operating interval",
+          "Variation par intervalle opérationnel"
+        ]
+      ],
+      [
+        [
+          "Prazo de preparação",
+          "Preparation lead time",
+          "Délai de préparation"
+        ],
+        [
+          "Tempo para disponibilizar recursos",
+          "Time to make resources available",
+          "Temps pour rendre ressources disponibles"
+        ]
+      ],
+      [
+        [
+          "Custo por hora produtiva",
+          "Cost per productive hour",
+          "Coût par heure productive"
+        ],
+        [
+          "Custo comparável dividido por horas produtivas",
+          "Comparable cost divided by productive hours",
+          "Coût comparable divisé par heures productives"
+        ]
+      ]
+    ],
+    "feedback": [
+      "Indicadores exigem escopo, unidade e base temporal explícitos.",
+      "Indicators need explicit scope, units and time basis.",
+      "Indicateurs exigent portée, unité et base temporelle explicites."
+    ]
+  },
+  {
+    "id": "o0",
+    "type": "order",
+    "title": [
+      "Investigação de anomalia",
+      "Anomaly investigation",
+      "Enquête sur anomalie"
+    ],
+    "items": [
+      [
+        "Registrar sintoma e localização em condição segura",
+        "Record symptom and location under safe conditions",
+        "Noter symptôme et localisation en sécurité"
+      ],
+      [
+        "Formular hipóteses concorrentes",
+        "Formulate competing hypotheses",
+        "Formuler hypothèses concurrentes"
+      ],
+      [
+        "Selecionar verificações autorizadas que testem hipóteses",
+        "Select authorized checks that test hypotheses",
+        "Choisir contrôles autorisés testant hypothèses"
+      ],
+      [
+        "Revisar hipótese conforme evidências obtidas",
+        "Revise hypothesis based on evidence obtained",
+        "Réviser hypothèse selon preuves obtenues"
+      ]
+    ],
+    "feedback": [
+      "Sequência lógica de análise, não procedimento de intervenção.",
+      "Logical analysis sequence, not a service procedure.",
+      "Séquence logique d’analyse, non procédure d’intervention."
+    ]
+  },
+  {
+    "id": "o1",
+    "type": "order",
+    "title": [
+      "Construção de série dimensional",
+      "Build a dimensional series",
+      "Construire une série dimensionnelle"
+    ],
+    "items": [
+      [
+        "Identificar componente e instância",
+        "Identify component and instance",
+        "Identifier composant et instance"
+      ],
+      [
+        "Definir grandeza, método e referência aplicáveis",
+        "Define applicable measurand, method and reference",
+        "Définir mesurande, méthode et référence"
+      ],
+      [
+        "Registrar dados brutos e horas comparáveis",
+        "Record raw data and comparable hours",
+        "Noter données brutes et heures comparables"
+      ],
+      [
+        "Calcular tendência após validar comparabilidade",
+        "Calculate trend after validating comparability",
+        "Calculer tendance après validation de comparabilité"
+      ]
+    ],
+    "feedback": [
+      "Não calcule tendência antes de validar a série.",
+      "Do not trend before validating the series.",
+      "Ne pas calculer tendance avant validation."
+    ]
+  },
+  {
+    "id": "o2",
+    "type": "order",
+    "title": [
+      "Orçamento de incerteza",
+      "Uncertainty budget",
+      "Budget d’incertitude"
+    ],
+    "items": [
+      [
+        "Definir resultado e modelo de medição",
+        "Define result and measurement model",
+        "Définir résultat et modèle de mesure"
+      ],
+      [
+        "Identificar contribuições e dependências",
+        "Identify contributions and dependencies",
+        "Identifier contributions et dépendances"
+      ],
+      [
+        "Combinar contribuições-padrão pelo modelo aplicável",
+        "Combine standard contributions by applicable model",
+        "Combiner contributions-types selon modèle"
+      ],
+      [
+        "Relatar resultado, hipóteses e abrangência",
+        "Report result, assumptions and coverage",
+        "Rapporter résultat, hypothèses et couverture"
+      ]
+    ],
+    "feedback": [
+      "As dependências e o modelo determinam a combinação.",
+      "Dependencies and model determine combination.",
+      "Dépendances et modèle déterminent combinaison."
+    ]
+  },
+  {
+    "id": "o3",
+    "type": "order",
+    "title": [
+      "Comparação econômica",
+      "Economic comparison",
+      "Comparaison économique"
+    ],
+    "items": [
+      [
+        "Confirmar admissibilidade técnica das alternativas",
+        "Confirm technical admissibility of alternatives",
+        "Confirmer admissibilité technique des options"
+      ],
+      [
+        "Definir custos e horas produtivas em base equivalente",
+        "Define equivalent cost and productive-hour basis",
+        "Définir base équivalente de coûts et heures productives"
+      ],
+      [
+        "Calcular custo por hora e sensibilidade",
+        "Calculate hourly cost and sensitivity",
+        "Calculer coût horaire et sensibilité"
+      ],
+      [
+        "Documentar escolha e condições de revisão",
+        "Document choice and review conditions",
+        "Documenter choix et conditions de revue"
+      ]
+    ],
+    "feedback": [
+      "Economia vem após admissibilidade técnica.",
+      "Economics follows technical admissibility.",
+      "L’économie suit l’admissibilité technique."
+    ]
+  },
+  {
+    "id": "o4",
+    "type": "order",
+    "title": [
+      "Planejamento por condição",
+      "Condition-based planning",
+      "Planification selon état"
+    ],
+    "items": [
+      [
+        "Validar medidas, instância e referência",
+        "Validate readings, instance and reference",
+        "Valider mesures, instance et référence"
+      ],
+      [
+        "Estimar janela condicional com limitações",
+        "Estimate conditional window with limitations",
+        "Estimer fenêtre conditionnelle avec limites"
+      ],
+      [
+        "Comparar prazo de recursos e janela",
+        "Compare resource lead time and window",
+        "Comparer délai ressources et fenêtre"
+      ],
+      [
+        "Definir encaminhamento e revisão qualificada",
+        "Define disposition and qualified review",
+        "Définir orientation et revue qualifiée"
+      ]
+    ],
+    "feedback": [
+      "A janela não substitui avaliação de integridade.",
+      "The window does not replace integrity assessment.",
+      "La fenêtre ne remplace pas évaluation d’intégrité."
+    ]
+  },
+  {
+    "id": "o5",
+    "type": "order",
+    "title": [
+      "Verificação pós-substituição",
+      "Post-replacement verification",
+      "Vérification après remplacement"
+    ],
+    "items": [
+      [
+        "Identificar escopo realizado e peças instaladas",
+        "Identify completed scope and installed parts",
+        "Identifier portée réalisée et pièces posées"
+      ],
+      [
+        "Registrar nova instância somente das peças renovadas",
+        "Record new instance only for renewed parts",
+        "Noter nouvelle instance des seules pièces renouvelées"
+      ],
+      [
+        "Registrar condições iniciais e verificações autorizadas",
+        "Record initial condition and authorized checks",
+        "Noter état initial et contrôles autorisés"
+      ],
+      [
+        "Comparar evolução posterior com hipóteses do diagnóstico",
+        "Compare subsequent evolution against diagnosis hypotheses",
+        "Comparer évolution ultérieure aux hypothèses"
+      ]
+    ],
+    "feedback": [
+      "Preserve histórico e verifique o efeito da ação.",
+      "Preserve history and verify action outcome.",
+      "Conserver historique et vérifier effet de l’action."
+    ]
+  }
+]
