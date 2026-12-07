@@ -3280,6 +3280,602 @@
           "id": "l15s6"
         }
       ]
+    },
+    {
+      "id": 16,
+      "title": "Undercarriage metallurgy and materials engineering",
+      "minutes": 80,
+      "reading": "Undercarriage material selection balances resistance to section loss with impact tolerance, repeated contacts and stress concentrations. Heat treatment changes microstructure and properties, but alloy, hardness and hardened depth cannot be inferred from appearance. Diagnosis requires part traceability, history and qualified testing.",
+      "exercise": "Prepare an investigation plan for early component damage, separating duty, installation, geometry and material evidence.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Undercarriage metallurgy and materials engineering",
+          "body": "Undercarriage material selection balances resistance to section loss with impact tolerance, repeated contacts and stress concentrations. Heat treatment changes microstructure and properties, but alloy, hardness and hardened depth cannot be inferred from appearance. Diagnosis requires part traceability, history and qualified testing.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"22\" y=\"52\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><rect x=\"22\" y=\"143\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><path d=\"M58 119L70 105L82 122L70 135Z\" fill=\"#ED5159\"/><path d=\"M121 119L133 105L145 122L133 135Z\" fill=\"#D4AF37\"/><path d=\"M183 119L195 105L207 122L195 135Z\" fill=\"#ED5159\"/><path d=\"M258 119L270 105L282 122L270 135Z\" fill=\"#D4AF37\"/><path d=\"M40 32L320 32\" stroke=\"#D4AF37\" stroke-width=\"3\" marker-end=\"url(#arrow-part1)\" fill=\"none\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Relative movement</text><text x=\"180\" y=\"223\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Trapped abrasive particles</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l16s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Hardness, toughness and strength",
+          "rows": [
+            [
+              "Hardness",
+              "Resistance to localized deformation; may favour abrasion resistance but is not a direct life measure."
+            ],
+            [
+              "Toughness",
+              "Ability to absorb energy before fracture, relevant to impact and notches."
+            ],
+            [
+              "Trade-off",
+              "Select parts by duty and specification, not isolated hardness maximization."
+            ]
+          ],
+          "take": "Harder does not automatically mean longer lasting.",
+          "id": "l16s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Heat treatment and microstructure",
+          "rows": [
+            [
+              "Transformation",
+              "Heating, cooling and tempering may change phases, residual stresses and properties."
+            ],
+            [
+              "Surface and core",
+              "Localized hardening can combine a wear-resistant surface and a core with different properties."
+            ],
+            [
+              "Evidence",
+              "Verify specification and tests; do not infer process from colour or photograph."
+            ]
+          ],
+          "take": "Do not assume OEM hardened depth or hardness.",
+          "id": "l16s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Property gradients and layer loss",
+          "rows": [
+            [
+              "Profile",
+              "Where a hardness gradient exists, properties vary with depth; residual geometry can affect behaviour."
+            ],
+            [
+              "Trend",
+              "A dimensional-rate change may result from duty, contact, geometry or surface properties."
+            ],
+            [
+              "Verification",
+              "A wear curve does not prove layer loss; metallurgical evidence and history are required."
+            ]
+          ],
+          "take": "Do not confuse a rate change with metallurgical diagnosis.",
+          "id": "l16s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Stress, notches and crack propagation",
+          "rows": [
+            [
+              "Concentration",
+              "Geometric transitions, grooves and defects can concentrate local stress."
+            ],
+            [
+              "Cycles",
+              "Repeated loading may propagate a crack without immediate fracture."
+            ],
+            [
+              "Integrity",
+              "Suspected cracking requires securing and qualified assessment independent of residual dimension."
+            ]
+          ],
+          "take": "Acceptable wear does not prove structural integrity.",
+          "id": "l16s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Metallurgical evidence: what to request",
+          "rows": [
+            [
+              "Traceability",
+              "Identify group, lot where available, hours, duty, installation history and mating parts."
+            ],
+            [
+              "Tests",
+              "Specialist assessment may include hardness, metallography, fracture analysis and NDT as authorized."
+            ],
+            [
+              "Preservation",
+              "Preserve damaged surface and location; avoid changes that destroy evidence before analysis."
+            ]
+          ],
+          "take": "Do not attribute manufacturing defect without comparative investigation.",
+          "id": "l16s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Reuse, repair and compatibility",
+          "rows": [
+            [
+              "Admissibility",
+              "Assess integrity, dimension and recovery criteria for the installed group."
+            ],
+            [
+              "Process",
+              "Heat input and material removal can change properties and geometry; repairs require approved procedures."
+            ],
+            [
+              "Economics",
+              "Compare costs only between technically admissible alternatives, considering mating parts."
+            ]
+          ],
+          "take": "Savings do not authorize welding, rebuilding or reuse.",
+          "id": "l16s6"
+        },
+        {
+          "kind": "case",
+          "title": "Early spalling after chain replacement",
+          "body": "A new chain shows localized rail spalling early relative to previous history; rollers were reused.",
+          "answer": "Investigate mating contact, impact, arrangement and history. Preserve evidence, request integrity assessment and possible metallurgical examination. Do not infer heat-treatment failure from appearance.",
+          "id": "l16s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Prepare an investigation plan for early component damage, separating duty, installation, geometry and material evidence.",
+          "id": "l16s8"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Advanced tribology and wear mechanisms",
+      "minutes": 85,
+      "reading": "Tribology studies friction, lubrication and wear. Abrasion, adhesion, surface fatigue, impact and corrosion may coexist in undercarriages. A visual signature supports hypotheses, not proof. Use duty, mating contact, history and comparable readings to separate immediate mechanism and initiating cause.",
+      "exercise": "Choose two damage signatures in the diagnosis centre and construct competing hypotheses with confirming or refuting evidence.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Advanced tribology and wear mechanisms",
+          "body": "Tribology studies friction, lubrication and wear. Abrasion, adhesion, surface fatigue, impact and corrosion may coexist in undercarriages. A visual signature supports hypotheses, not proof. Use duty, mating contact, history and comparable readings to separate immediate mechanism and initiating cause.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Pin</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bushing</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Outer contact</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Internal contact</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l17s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Two-body and three-body abrasion",
+          "rows": [
+            [
+              "Two bodies",
+              "An asperity or embedded particle can cut or groove the other surface during sliding."
+            ],
+            [
+              "Three bodies",
+              "Loose particles between surfaces may roll, slide or embed, changing contact."
+            ],
+            [
+              "Field",
+              "Soil, packing and geometry affect contact; mechanisms can coexist."
+            ]
+          ],
+          "take": "Grooves alone do not identify particle origin.",
+          "id": "l17s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Friction and joint lubrication",
+          "rows": [
+            [
+              "Film",
+              "Proper lubrication can reduce direct asperity contact in lubricated interfaces."
+            ],
+            [
+              "Adhesion",
+              "Local contact and shear may cause material transfer; abrasion can also score surfaces."
+            ],
+            [
+              "Sealing",
+              "In sealed groups, film loss and contamination are distinct, potentially related hypotheses."
+            ]
+          ],
+          "take": "Do not add lubricant outside the OEM procedure.",
+          "id": "l17s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Contact fatigue and spalling",
+          "rows": [
+            [
+              "Contact",
+              "Concentrated reactions introduce repeated stresses at and below the surface."
+            ],
+            [
+              "Damage",
+              "Cracks may progress to fragment detachment; impacts and existing defects can also create cavities."
+            ],
+            [
+              "Assessment",
+              "Map pattern, extent and mating marks; obtain integrity assessment where needed."
+            ]
+          ],
+          "take": "Spalling describes damage, not sole proof of fatigue.",
+          "id": "l17s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Impact, deformation and combined wear",
+          "rows": [
+            [
+              "Impact",
+              "Transient loads may deform grouser, shoe or contact profile and create localized damage."
+            ],
+            [
+              "Secondary effect",
+              "Changed geometry may redistribute loads, increase interference and accelerate mating wear."
+            ],
+            [
+              "Investigation",
+              "Relate local damage to duty and timeline without assuming an unobserved event."
+            ]
+          ],
+          "take": "Separate initiating damage and consequence.",
+          "id": "l17s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Ideal wear model and limits",
+          "rows": [
+            [
+              "Load and distance",
+              "In a simple Archard model, wear volume increases with normal load and sliding distance."
+            ],
+            [
+              "Hardness and coefficient",
+              "For constant conditions, V=K·W·s/H; K represents the tribological system, not a universal steel constant."
+            ],
+            [
+              "Limitation",
+              "Do not use this model as actual prediction without calibration; mechanisms, area, environment and properties may change."
+            ]
+          ],
+          "take": "Sensitivity model, not an OEM life curve.",
+          "id": "l17s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Evidence-based differential diagnosis",
+          "rows": [
+            [
+              "Hypotheses",
+              "List plausible mechanisms for the signature, including geometry and duty alternatives."
+            ],
+            [
+              "Prediction",
+              "For each hypothesis, specify expected marks, trend or mating evidence."
+            ],
+            [
+              "Refutation",
+              "Record contrary evidence and missing checks; do not discard inconvenient data."
+            ]
+          ],
+          "take": "Symptom, mechanism and root cause are different levels.",
+          "id": "l17s6"
+        },
+        {
+          "kind": "case",
+          "title": "Grooves and changed duty",
+          "body": "After a duty change, grooves and higher wear rate appear on links and rollers; packing is present.",
+          "answer": "Compare references, duty, packing and mating marks. Investigate abrasion, geometry change and possible rotation loss. Do not attribute a single cause by appearance.",
+          "id": "l17s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Choose two damage signatures in the diagnosis centre and construct competing hypotheses with confirming or refuting evidence.",
+          "id": "l17s8"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Advanced metrology and dimensional interpretation",
+      "minutes": 90,
+      "reading": "Measurement depends on measurand definition, method, datums and uncertainty. Repeatability does not eliminate bias. Combined uncertainty may include statistical and other sources, with covariance when relevant. OEM limits and curves must match part and method. Near a limit, decisions require an authorized decision rule, not convenient rounding.",
+      "exercise": "Use the uncertainty lab with three fictional readings; explain missing contributions and why the result does not determine discard.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Advanced metrology and dimensional interpretation",
+          "body": "Measurement depends on measurand definition, method, datums and uncertainty. Repeatability does not eliminate bias. Combined uncertainty may include statistical and other sources, with covariance when relevant. OEM limits and curves must match part and method. Near a limit, decisions require an authorized decision rule, not convenient rounding.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l18s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Define the measurand before measuring",
+          "rows": [
+            [
+              "Measurand",
+              "Rail height, thickness, diameter and pitch span are distinct quantities."
+            ],
+            [
+              "Datum",
+              "Position, support and datum must follow the applicable part-group method."
+            ],
+            [
+              "Traceability",
+              "Record instrument, identity, condition, unit and reference revision."
+            ]
+          ],
+          "take": "Incompatible measurements do not form a valid series.",
+          "id": "l18s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Repeatability, bias and resolution",
+          "rows": [
+            [
+              "Repeatability",
+              "Spread under repeat conditions does not measure all possible errors."
+            ],
+            [
+              "Bias",
+              "Systematic offset can remain even when readings are very close."
+            ],
+            [
+              "Resolution",
+              "Smallest display increment is not total result uncertainty."
+            ]
+          ],
+          "take": "Calibration and method control are complementary.",
+          "id": "l18s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Type A and Type B uncertainty",
+          "rows": [
+            [
+              "Type A",
+              "Statistical evaluation of observations; standard deviation of the mean may represent mean repeatability."
+            ],
+            [
+              "Type B",
+              "Other information, such as certificate, resolution and method knowledge, supports evaluation."
+            ],
+            [
+              "Combination",
+              "For independent contributions with unit sensitivities, combine by root sum of squares."
+            ]
+          ],
+          "take": "Do not combine expanded uncertainties as standard uncertainties.",
+          "id": "l18s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Simplified uncertainty budget",
+          "rows": [
+            [
+              "Contributions",
+              "Hypothetical: repeatability u=0.03 mm; resolution u=0.04 mm; calibration u=0.05 mm."
+            ],
+            [
+              "Result",
+              "Assuming independence, u_c≈0.0707 mm; with k=2, U≈0.1414 mm."
+            ],
+            [
+              "Limitation",
+              "Coverage depends on distribution, degrees of freedom and model; k=2 does not guarantee 95%."
+            ]
+          ],
+          "take": "Report assumptions and omitted contributions.",
+          "id": "l18s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Interpretation near a limit",
+          "rows": [
+            [
+              "Example",
+              "Fictional reading 100.1 ± 0.2 mm and lower limit 100.0 mm: interval crosses limit."
+            ],
+            [
+              "Decision",
+              "Proximity requires an authorized decision rule, method review and technical assessment."
+            ],
+            [
+              "Integrity",
+              "Suspected structural or retention condition is not cleared by dimensional uncertainty."
+            ]
+          ],
+          "take": "Do not turn an uncertainty interval into operating authorization.",
+          "id": "l18s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Ultrasound, geometry and trends",
+          "rows": [
+            [
+              "Ultrasound",
+              "Thickness measurement depends on applicable acoustic path, velocity, coupling and geometry."
+            ],
+            [
+              "Comparison",
+              "Do not mix ultrasonic and mechanical methods without demonstrating measurand and reference equivalence."
+            ],
+            [
+              "Trend",
+              "Change small relative to uncertainty requires caution; retain raw data, history and method."
+            ]
+          ],
+          "take": "Do not convert dimension to wear without applicable chart.",
+          "id": "l18s6"
+        },
+        {
+          "kind": "case",
+          "title": "Readings near a fictional limit",
+          "body": "Two instruments record 100.1 and 99.9 mm; calibration records and measurement locations have not been compared.",
+          "answer": "Verify measurand, datum, calibration, repeatability and uncertainty. Do not select the convenient reading; apply authorized decision rule and retain raw results.",
+          "id": "l18s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Use the uncertainty lab with three fictional readings; explain missing contributions and why the result does not determine discard.",
+          "id": "l18s8"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Reliability, economics and intervention strategy",
+      "minutes": 80,
+      "reading": "Undercarriage management sustains function and integrity while controlling cost and downtime. Wear forecasts are conditional, not guaranteed failure predictions. Mating components require system assessment. Planning needs resources, documentation, lead time, risk and post-work verification. Compare technically admissible alternatives by cost per productive hour and uncertainty exposure.",
+      "exercise": "Compare two admissible alternatives in the replacement lab, vary productive hours and downtime cost and document choice sensitivity.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Reliability, economics and intervention strategy",
+          "body": "Undercarriage management sustains function and integrity while controlling cost and downtime. Wear forecasts are conditional, not guaranteed failure predictions. Mating components require system assessment. Planning needs resources, documentation, lead time, risk and post-work verification. Compare technically admissible alternatives by cost per productive hour and uncertainty exposure.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l19s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Function, functional failure and limit",
+          "rows": [
+            [
+              "Function",
+              "Transmit forces, support loads, maintain guidance and enable travel to requirements."
+            ],
+            [
+              "Failure",
+              "Loss of function or integrity may occur before a predicted dimensional limit."
+            ],
+            [
+              "Monitoring",
+              "Wear trending tracks a measurable condition, not all failure modes."
+            ]
+          ],
+          "take": "Do not treat wear as the only reliability indicator.",
+          "id": "l19s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Rate, forecast and sensitivity",
+          "rows": [
+            [
+              "Baseline",
+              "Example: 60% wear, fictional 80% threshold, 2.5 pp/100 h rate: 800 h projection."
+            ],
+            [
+              "Scenario",
+              "If rate rises to 5 pp/100 h, projection drops to 400 h, other factors unchanged."
+            ],
+            [
+              "Review",
+              "Recalculate using comparable data and duty changes; do not extrapolate across replacement."
+            ]
+          ],
+          "take": "Forecast is a conditional hypothesis, not a guarantee.",
+          "id": "l19s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Planning window",
+          "rows": [
+            [
+              "Lead time",
+              "Consider parts, labour availability, tooling, support and procedure."
+            ],
+            [
+              "Conversion",
+              "800 h at 20 h/day gives 40 days; 50 days preparation leaves a −10 day margin."
+            ],
+            [
+              "Response",
+              "Expedite assessment, supply and scope definition; consider utilization and wear variability."
+            ]
+          ],
+          "take": "Positive margin does not establish safe condition.",
+          "id": "l19s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Cost per productive hour",
+          "rows": [
+            [
+              "Scope",
+              "Include comparable parts, service and downtime costs without double counting."
+            ],
+            [
+              "Denominator",
+              "Use equivalent productive hours; estimated life is a variable assumption."
+            ],
+            [
+              "Sensitivity",
+              "Compare conservative, base and favourable scenarios to identify when the choice changes."
+            ]
+          ],
+          "take": "Lowest initial price does not guarantee lowest hourly cost.",
+          "id": "l19s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Plan the assembly and retain history",
+          "rows": [
+            [
+              "Compatibility",
+              "Confirm reuse criteria, group and condition of mating parts."
+            ],
+            [
+              "Scope",
+              "Plan interfaces, resources, procedures and verification before work."
+            ],
+            [
+              "History",
+              "Reset only replaced instances; retain records for retained parts."
+            ]
+          ],
+          "take": "Part replacement does not renew the entire undercarriage.",
+          "id": "l19s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Close the maintenance loop",
+          "rows": [
+            [
+              "Before",
+              "Record symptom, function, risk, evidence and authorized scope."
+            ],
+            [
+              "After",
+              "Document installed parts, initial condition, applicable measurements and authorized verification results."
+            ],
+            [
+              "Learning",
+              "Compare subsequent performance and revise hypotheses, inspection interval and parts strategy."
+            ]
+          ],
+          "take": "Do not close root cause merely because the component was replaced.",
+          "id": "l19s6"
+        },
+        {
+          "kind": "case",
+          "title": "Urgent purchase or planned replacement",
+          "body": "Fictional forecast indicates 800 h to threshold, utilization 20 h/day and preparation 50 days; integrity still requires assessment.",
+          "answer": "Margin is −10 days. Expedite supplies and assessment, revise trend and admissible alternatives; calculated time is not authorization to operate. Obtain qualified disposition.",
+          "id": "l19s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Compare two admissible alternatives in the replacement lab, vary productive hours and downtime cost and document choice sensitivity.",
+          "id": "l19s8"
+        }
+      ]
     }
   ],
   "atlas": [
@@ -3476,6 +4072,30 @@
       "title": "Worn drive lug and apparently shifted pin",
       "observation": "On a 6030 shovel, one pad has drive-lug wear and an apparently shifted pin compared with neighbouring joints.",
       "answer": "Prioritize suspected retention loss: stop and secure under site controls and obtain qualified assessment before release. Record lug wear separately and investigate mating contact and geometry. Confirm arrangement and OEM criteria; do not correct a pin by tensioning."
+    },
+    {
+      "id": 14,
+      "title": "Early spalling after chain replacement",
+      "observation": "A new chain shows localized rail spalling early relative to previous history; rollers were reused.",
+      "answer": "Investigate mating contact, impact, arrangement and history. Preserve evidence, request integrity assessment and possible metallurgical examination. Do not infer heat-treatment failure from appearance."
+    },
+    {
+      "id": 15,
+      "title": "Grooves and changed duty",
+      "observation": "After a duty change, grooves and higher wear rate appear on links and rollers; packing is present.",
+      "answer": "Compare references, duty, packing and mating marks. Investigate abrasion, geometry change and possible rotation loss. Do not attribute a single cause by appearance."
+    },
+    {
+      "id": 16,
+      "title": "Readings near a fictional limit",
+      "observation": "Two instruments record 100.1 and 99.9 mm; calibration records and measurement locations have not been compared.",
+      "answer": "Verify measurand, datum, calibration, repeatability and uncertainty. Do not select the convenient reading; apply authorized decision rule and retain raw results."
+    },
+    {
+      "id": 17,
+      "title": "Urgent purchase or planned replacement",
+      "observation": "Fictional forecast indicates 800 h to threshold, utilization 20 h/day and preparation 50 days; integrity still requires assessment.",
+      "answer": "Margin is −10 days. Expedite supplies and assessment, revise trend and admissible alternatives; calculated time is not authorization to operate. Obtain qualified disposition."
     }
   ],
   "glossary": [
@@ -5808,6 +6428,342 @@
       ],
       "answer": 2,
       "feedback": "Wear is damage evidence, not sole proof of cause.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-0",
+      "topic": 16,
+      "prompt": "Which property describes resistance to localized deformation?",
+      "options": [
+        "Hardness",
+        "Density",
+        "Conductivity"
+      ],
+      "answer": 0,
+      "feedback": "Hardness is not directly toughness.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-1",
+      "topic": 16,
+      "prompt": "Why is maximum hardness not a universal choice?",
+      "options": [
+        "It eliminates all wear",
+        "Impact, toughness and duty also matter",
+        "Heat treatment does not exist"
+      ],
+      "answer": 1,
+      "feedback": "Design balances properties and loading.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-2",
+      "topic": 16,
+      "prompt": "Can a rail photo determine hardened depth?",
+      "options": [
+        "Yes by colour",
+        "Yes by dimension",
+        "No; specification or appropriate testing"
+      ],
+      "answer": 2,
+      "feedback": "Appearance does not measure metallurgical depth.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-3",
+      "topic": 16,
+      "prompt": "Suspected crack and low wear: decision?",
+      "options": [
+        "Secure and escalate integrity",
+        "Release by low wear",
+        "Wait for dimensional limit"
+      ],
+      "answer": 0,
+      "feedback": "Integrity is independent of dimension.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c16-4",
+      "topic": 16,
+      "prompt": "Does spalling after replacement prove metallurgical defect?",
+      "options": [
+        "Yes always",
+        "No; investigate contact, duty and material",
+        "Yes if new"
+      ],
+      "answer": 1,
+      "feedback": "Competing hypotheses require verification.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-5",
+      "topic": 16,
+      "prompt": "Which action preserves fracture evidence?",
+      "options": [
+        "Grind surface",
+        "Weld before analysis",
+        "Document and preserve area"
+      ],
+      "answer": 2,
+      "feedback": "Do not destroy surface before assessment.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-0",
+      "topic": 17,
+      "prompt": "Loose particles between two surfaces characterize which arrangement?",
+      "options": [
+        "Three-body abrasion",
+        "Proven fatigue",
+        "Proven corrosion"
+      ],
+      "answer": 0,
+      "feedback": "Intermediate particles may roll or slide.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-1",
+      "topic": 17,
+      "prompt": "Do grooves alone prove adhesive wear?",
+      "options": [
+        "Yes always",
+        "No; other mechanisms also score surfaces",
+        "Yes if deep"
+      ],
+      "answer": 1,
+      "feedback": "The signature needs corroborating evidence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-2",
+      "topic": 17,
+      "prompt": "In ideal Archard model, doubling load with other factors constant does what?",
+      "options": [
+        "Halves volume",
+        "No change",
+        "Doubles predicted volume"
+      ],
+      "answer": 2,
+      "feedback": "V is proportional to W in the ideal model.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-3",
+      "topic": 17,
+      "prompt": "Spalling with suspected fracture: action?",
+      "options": [
+        "Secure and assess integrity",
+        "Release by grouser height",
+        "Wait for next inspection without review"
+      ],
+      "answer": 0,
+      "feedback": "Structural risk is not decided by mean wear.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c17-4",
+      "topic": 17,
+      "prompt": "Can wear coefficient K be applied to any soil?",
+      "options": [
+        "Yes for steel",
+        "No; depends on tribological system",
+        "Yes if same mass"
+      ],
+      "answer": 1,
+      "feedback": "K depends on conditions and mechanism.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-5",
+      "topic": 17,
+      "prompt": "Which evidence strengthens side-contact hypothesis?",
+      "options": [
+        "Machine colour",
+        "Total hours only",
+        "Mating marks on flange and link"
+      ],
+      "answer": 2,
+      "feedback": "Mating interfaces test the hypothesis.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-0",
+      "topic": 18,
+      "prompt": "Do very close readings prove absence of bias?",
+      "options": [
+        "No",
+        "Yes always",
+        "Yes with three readings"
+      ],
+      "answer": 0,
+      "feedback": "Repeatability does not eliminate systematic error.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-1",
+      "topic": 18,
+      "prompt": "Which is an example of Type B evaluation?",
+      "options": [
+        "Mean of a series alone",
+        "Calibration certificate",
+        "Centre count"
+      ],
+      "answer": 1,
+      "feedback": "Type B uses information beyond series statistics.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-2",
+      "topic": 18,
+      "prompt": "Independent u1=0.03 mm and u2=0.04 mm: u_c?",
+      "options": [
+        "0.07 mm",
+        "0.01 mm",
+        "0.05 mm"
+      ],
+      "answer": 2,
+      "feedback": "Square root of 0.03²+0.04² = 0.05 mm.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-3",
+      "topic": 18,
+      "prompt": "Uncertainty interval crosses limit: release by rounding?",
+      "options": [
+        "No; apply authorized rule and assessment",
+        "Yes if favourable mean",
+        "Yes if digital instrument"
+      ],
+      "answer": 0,
+      "feedback": "Do not improvise a decision rule.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c18-4",
+      "topic": 18,
+      "prompt": "Does k=2 guarantee 95% coverage?",
+      "options": [
+        "Yes always",
+        "No; depends on model and degrees of freedom",
+        "Yes if mm"
+      ],
+      "answer": 1,
+      "feedback": "Coverage factor alone does not guarantee probability.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-5",
+      "topic": 18,
+      "prompt": "Which series is comparable?",
+      "options": [
+        "Same asset, different parts",
+        "Same side, nonequivalent methods",
+        "Same instance, method, location, reference and unit"
+      ],
+      "answer": 2,
+      "feedback": "Measurand definition and traceability are essential.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-0",
+      "topic": 19,
+      "prompt": "Does a dimensional forecast cover all failure modes?",
+      "options": [
+        "No",
+        "Yes always",
+        "Yes if low percentage"
+      ],
+      "answer": 0,
+      "feedback": "Integrity and retention are independent.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-1",
+      "topic": 19,
+      "prompt": "800 h at 20 h/day equals how many days?",
+      "options": [
+        "20",
+        "40",
+        "80"
+      ],
+      "answer": 1,
+      "feedback": "800/20 = 40 days.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-2",
+      "topic": 19,
+      "prompt": "40 available days and 50 preparation days: margin?",
+      "options": [
+        "+10 days",
+        "90 days",
+        "−10 days"
+      ],
+      "answer": 2,
+      "feedback": "Margin is available time minus lead time.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-3",
+      "topic": 19,
+      "prompt": "Suspected critical retention before threshold: what prevails?",
+      "options": [
+        "Secure and assess integrity",
+        "Life forecast",
+        "Purchasing lead time"
+      ],
+      "answer": 0,
+      "feedback": "Separation risk is independent of forecast timing.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c19-4",
+      "topic": 19,
+      "prompt": "Which denominator compares strategies?",
+      "options": [
+        "Bolt count",
+        "Equivalent productive hours",
+        "Calendar days only"
+      ],
+      "answer": 1,
+      "feedback": "Compare equivalent scope and basis.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-5",
+      "topic": 19,
+      "prompt": "After replacing only rollers, which history resets?",
+      "options": [
+        "Whole machine",
+        "Old chain",
+        "Replaced roller instances"
+      ],
+      "answer": 2,
+      "feedback": "Histories are per component instance.",
       "critical": false,
       "level": 1
     }

@@ -3280,6 +3280,602 @@
           "id": "l15s6"
         }
       ]
+    },
+    {
+      "id": 16,
+      "title": "Metalurgia e engenharia de materiais do rodante",
+      "minutes": 80,
+      "reading": "A seleção do material do rodante deve conciliar resistência à perda de seção e capacidade de suportar impactos, contatos repetidos e concentrações de tensão. Tratamentos térmicos alteram microestrutura e propriedades, mas não é possível identificar a liga, dureza ou profundidade endurecida pelo aspecto superficial. O diagnóstico exige rastreabilidade de peça, histórico e ensaios qualificados.",
+      "exercise": "Elabore um plano de investigação de uma peça com dano prematuro, separando evidências de aplicação, montagem, geometria e material.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Metalurgia e engenharia de materiais do rodante",
+          "body": "A seleção do material do rodante deve conciliar resistência à perda de seção e capacidade de suportar impactos, contatos repetidos e concentrações de tensão. Tratamentos térmicos alteram microestrutura e propriedades, mas não é possível identificar a liga, dureza ou profundidade endurecida pelo aspecto superficial. O diagnóstico exige rastreabilidade de peça, histórico e ensaios qualificados.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"22\" y=\"52\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><rect x=\"22\" y=\"143\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><path d=\"M58 119L70 105L82 122L70 135Z\" fill=\"#ED5159\"/><path d=\"M121 119L133 105L145 122L133 135Z\" fill=\"#D4AF37\"/><path d=\"M183 119L195 105L207 122L195 135Z\" fill=\"#ED5159\"/><path d=\"M258 119L270 105L282 122L270 135Z\" fill=\"#D4AF37\"/><path d=\"M40 32L320 32\" stroke=\"#D4AF37\" stroke-width=\"3\" marker-end=\"url(#arrow-part1)\" fill=\"none\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Movimento relativo</text><text x=\"180\" y=\"223\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Partículas abrasivas confinadas</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l16s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Dureza, tenacidade e resistência",
+          "rows": [
+            [
+              "Dureza",
+              "Resistência à deformação localizada; pode favorecer resistência à abrasão, mas não é medida direta de vida útil."
+            ],
+            [
+              "Tenacidade",
+              "Capacidade de absorver energia antes da fratura, relevante em impactos e entalhes."
+            ],
+            [
+              "Compromisso",
+              "Selecione a peça pela aplicação e especificação, não por maximização isolada da dureza."
+            ]
+          ],
+          "take": "Mais duro não significa automaticamente mais durável.",
+          "id": "l16s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tratamento térmico e microestrutura",
+          "rows": [
+            [
+              "Transformação",
+              "Aquecimento, resfriamento e revenimento podem modificar fases, tensões residuais e propriedades."
+            ],
+            [
+              "Superfície e núcleo",
+              "Endurecimento localizado pode combinar superfície resistente ao desgaste e núcleo com propriedades distintas."
+            ],
+            [
+              "Evidência",
+              "Confirme especificação e ensaios; não deduza processo por cor ou fotografia."
+            ]
+          ],
+          "take": "Não presuma profundidade endurecida ou dureza OEM.",
+          "id": "l16s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Gradiente de propriedades e perda de camada",
+          "rows": [
+            [
+              "Perfil",
+              "Quando há gradiente de dureza, propriedades variam com profundidade; a geometria residual pode influenciar o comportamento."
+            ],
+            [
+              "Tendência",
+              "Mudança na taxa dimensional pode resultar de aplicação, contato, geometria ou propriedade superficial."
+            ],
+            [
+              "Verificação",
+              "Uma curva de desgaste não comprova perda de camada; requer evidência metalúrgica e histórico."
+            ]
+          ],
+          "take": "Não confunda mudança de taxa com diagnóstico metalúrgico.",
+          "id": "l16s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tensões, entalhes e propagação de trinca",
+          "rows": [
+            [
+              "Concentração",
+              "Transições geométricas, sulcos e defeitos podem concentrar tensões localmente."
+            ],
+            [
+              "Ciclos",
+              "Carregamento repetido pode propagar uma trinca mesmo sem ruptura imediata."
+            ],
+            [
+              "Integridade",
+              "Suspeita de trinca exige condição segura e avaliação qualificada independente da dimensão residual."
+            ]
+          ],
+          "take": "Desgaste aceitável não comprova integridade estrutural.",
+          "id": "l16s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Evidência metalúrgica: o que pedir",
+          "rows": [
+            [
+              "Rastreabilidade",
+              "Identificar grupo, lote quando disponível, horas, aplicação, histórico de instalação e componentes conjugados."
+            ],
+            [
+              "Ensaios",
+              "Avaliação especializada pode incluir dureza, metalografia, análise de fratura e END conforme escopo autorizado."
+            ],
+            [
+              "Preservação",
+              "Preservar superfície e posição do dano; evitar alterações que destruam evidências antes da análise."
+            ]
+          ],
+          "take": "Não atribua defeito de fabricação sem investigação comparativa.",
+          "id": "l16s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Reutilização, reparo e compatibilidade",
+          "rows": [
+            [
+              "Admissibilidade",
+              "Avalie integridade, dimensão e critérios de recuperação específicos do grupo instalado."
+            ],
+            [
+              "Processo",
+              "Aporte térmico e remoção de material podem alterar propriedades e geometria; reparos exigem procedimento aprovado."
+            ],
+            [
+              "Economia",
+              "Compare custos somente entre alternativas tecnicamente admissíveis, considerando conjunto conjugado."
+            ]
+          ],
+          "take": "Economia não autoriza soldagem, recuperação ou reutilização.",
+          "id": "l16s6"
+        },
+        {
+          "kind": "case",
+          "title": "Lascamento prematuro após troca de corrente",
+          "body": "Uma corrente nova apresenta lascamento localizado em pistas após poucas horas relativas ao histórico anterior; roletes foram reutilizados.",
+          "answer": "Investigue contato conjugado, impacto, configuração e histórico. Preserve evidências, solicite avaliação de integridade e eventual análise metalúrgica. Não conclua falha de tratamento térmico pelo aspecto.",
+          "id": "l16s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercício supervisionado",
+          "body": "Elabore um plano de investigação de uma peça com dano prematuro, separando evidências de aplicação, montagem, geometria e material.",
+          "id": "l16s8"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Tribologia avançada e mecanismos de desgaste",
+      "minutes": 85,
+      "reading": "A tribologia estuda atrito, lubrificação e desgaste. Em material rodante, desgaste abrasivo, adesivo, fadiga superficial, impacto e corrosão podem coexistir. Uma assinatura visual sustenta hipóteses, não prova isoladamente a causa. Use informações de aplicação, contato conjugado, histórico e medidas comparáveis para separar mecanismo imediato e causa iniciadora.",
+      "exercise": "Escolha duas assinaturas de dano na central de diagnóstico e construa hipóteses concorrentes com evidências capazes de confirmá-las ou refutá-las.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Tribologia avançada e mecanismos de desgaste",
+          "body": "A tribologia estuda atrito, lubrificação e desgaste. Em material rodante, desgaste abrasivo, adesivo, fadiga superficial, impacto e corrosão podem coexistir. Uma assinatura visual sustenta hipóteses, não prova isoladamente a causa. Use informações de aplicação, contato conjugado, histórico e medidas comparáveis para separar mecanismo imediato e causa iniciadora.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Pino</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bucha</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Contato externo</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Contato interno</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l17s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Abrasão a dois e três corpos",
+          "rows": [
+            [
+              "Dois corpos",
+              "Aspereza ou partícula presa em uma superfície pode cortar ou sulcar a outra durante deslizamento."
+            ],
+            [
+              "Três corpos",
+              "Partículas soltas entre superfícies podem rolar, deslizar ou se incrustar, modificando o contato."
+            ],
+            [
+              "Campo",
+              "Solo, compactação e geometria influenciam o contato; mecanismos podem coexistir."
+            ]
+          ],
+          "take": "Sulcos não identificam sozinhos a origem das partículas.",
+          "id": "l17s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Atrito e lubrificação nas articulações",
+          "rows": [
+            [
+              "Filme",
+              "Lubrificação adequada pode reduzir contato direto de asperezas em interfaces projetadas para receber lubrificante."
+            ],
+            [
+              "Adesão",
+              "Contato e cisalhamento local podem produzir transferência de material; abrasão também pode gerar riscos."
+            ],
+            [
+              "Vedação",
+              "Em conjuntos selados, perda de filme e contaminação são hipóteses distintas e possivelmente relacionadas."
+            ]
+          ],
+          "take": "Não adicione lubrificante fora do procedimento OEM.",
+          "id": "l17s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Fadiga de contato e lascamento",
+          "rows": [
+            [
+              "Contato",
+              "Reações concentradas introduzem tensões repetidas na pista e abaixo da superfície."
+            ],
+            [
+              "Dano",
+              "Trincas podem evoluir para destacamento de fragmentos; impacto e defeitos preexistentes também podem produzir cavidades."
+            ],
+            [
+              "Avaliação",
+              "Mapear padrão, extensão e marcas conjugadas; obter avaliação de integridade quando necessário."
+            ]
+          ],
+          "take": "Lascamento é descrição do dano, não prova única de fadiga.",
+          "id": "l17s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Impacto, deformação e desgaste combinado",
+          "rows": [
+            [
+              "Impacto",
+              "Carga transitória pode deformar garra, sapata ou perfil de contato e produzir dano localizado."
+            ],
+            [
+              "Efeito secundário",
+              "Geometria alterada pode redistribuir cargas, aumentar interferência e acelerar desgaste conjugado."
+            ],
+            [
+              "Investigação",
+              "Relacionar dano localizado à aplicação e à sequência temporal, sem presumir evento não observado."
+            ]
+          ],
+          "take": "Dano inicial e consequência precisam ser separados.",
+          "id": "l17s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Modelo ideal de desgaste e seus limites",
+          "rows": [
+            [
+              "Carga e distância",
+              "Em uma forma simples do modelo de Archard, volume de desgaste cresce com carga normal e distância de deslizamento."
+            ],
+            [
+              "Dureza e coeficiente",
+              "Para condições constantes, V=K·W·s/H; K representa o sistema tribológico, não uma constante universal do aço."
+            ],
+            [
+              "Limitação",
+              "Não use esse modelo como previsão real sem calibração; mecanismos, área, ambiente e propriedades podem mudar."
+            ]
+          ],
+          "take": "É modelo de sensibilidade, não curva OEM de vida útil.",
+          "id": "l17s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Diagnóstico diferencial por evidências",
+          "rows": [
+            [
+              "Hipóteses",
+              "Liste mecanismos plausíveis para a assinatura observada, incluindo alternativas de geometria e aplicação."
+            ],
+            [
+              "Predição",
+              "Para cada hipótese, indique qual marca, tendência ou evidência conjugada seria esperada."
+            ],
+            [
+              "Refutação",
+              "Registre o que contraria a hipótese e quais verificações faltam; não descarte dados inconvenientes."
+            ]
+          ],
+          "take": "Sintoma, mecanismo e causa raiz são níveis diferentes.",
+          "id": "l17s6"
+        },
+        {
+          "kind": "case",
+          "title": "Sulcos e mudança de aplicação",
+          "body": "Após mudança de frente, surgem sulcos e aumento de taxa de desgaste nos elos e roletes; há material compactado.",
+          "answer": "Compare referências, aplicação, material aderido e marcas conjugadas. Investigue abrasão, alteração de geometria e possível perda de rotação. Não atribua causa única pela aparência.",
+          "id": "l17s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercício supervisionado",
+          "body": "Escolha duas assinaturas de dano na central de diagnóstico e construa hipóteses concorrentes com evidências capazes de confirmá-las ou refutá-las.",
+          "id": "l17s8"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Metrologia avançada e interpretação dimensional",
+      "minutes": 90,
+      "reading": "O resultado de medição depende da definição da grandeza, do método, das referências e da incerteza. Repetibilidade não elimina viés. A incerteza combinada pode incluir contribuições estatísticas e outras fontes, com covariâncias quando relevantes. Limites e curvas OEM devem corresponder à peça e ao método. Próximo a um limite, decisão exige regra de decisão autorizada, não arredondamento conveniente.",
+      "exercise": "Utilize o laboratório de incerteza com três leituras fictícias; explique quais contribuições estão ausentes e por que o resultado não define descarte.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Metrologia avançada e interpretação dimensional",
+          "body": "O resultado de medição depende da definição da grandeza, do método, das referências e da incerteza. Repetibilidade não elimina viés. A incerteza combinada pode incluir contribuições estatísticas e outras fontes, com covariâncias quando relevantes. Limites e curvas OEM devem corresponder à peça e ao método. Próximo a um limite, decisão exige regra de decisão autorizada, não arredondamento conveniente.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Área de inspeção destacada</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l18s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Definir a grandeza antes de medir",
+          "rows": [
+            [
+              "Grandeza",
+              "Altura de pista, espessura, diâmetro e comprimento de passo são grandezas diferentes."
+            ],
+            [
+              "Referência",
+              "Posição, apoio e datum devem seguir o método aplicável ao grupo de peça."
+            ],
+            [
+              "Rastreabilidade",
+              "Registre instrumento, identificação, condição, unidade e revisão da referência."
+            ]
+          ],
+          "take": "Medições incompatíveis não formam uma série válida.",
+          "id": "l18s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Repetibilidade, viés e resolução",
+          "rows": [
+            [
+              "Repetibilidade",
+              "Dispersão sob condições repetidas não mede todos os erros possíveis."
+            ],
+            [
+              "Viés",
+              "Deslocamento sistemático pode permanecer mesmo quando leituras são muito próximas."
+            ],
+            [
+              "Resolução",
+              "O menor incremento de indicação não é a incerteza total do resultado."
+            ]
+          ],
+          "take": "Calibração e controle do método são complementares.",
+          "id": "l18s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Incerteza tipo A e tipo B",
+          "rows": [
+            [
+              "Tipo A",
+              "Avaliação estatística de uma série de observações; desvio-padrão da média pode representar repetibilidade da média."
+            ],
+            [
+              "Tipo B",
+              "Outras informações, como certificado, resolução e conhecimento do método, sustentam avaliação."
+            ],
+            [
+              "Combinação",
+              "Para contribuições independentes com coeficientes unitários, combine por raiz da soma dos quadrados."
+            ]
+          ],
+          "take": "Não some incertezas expandidas como se fossem incertezas-padrão.",
+          "id": "l18s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Exemplo de orçamento simplificado",
+          "rows": [
+            [
+              "Contribuições",
+              "Exemplo hipotético: u de repetibilidade = 0,03 mm; u de resolução = 0,04 mm; u de calibração = 0,05 mm."
+            ],
+            [
+              "Resultado",
+              "Assumindo independência, u_c≈0,0707 mm; com k=2, U≈0,1414 mm."
+            ],
+            [
+              "Limitação",
+              "Cobertura depende de distribuição, graus de liberdade e modelo; k=2 não garante 95%."
+            ]
+          ],
+          "take": "Informe as hipóteses e as contribuições omitidas.",
+          "id": "l18s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Interpretação perto de um limite",
+          "rows": [
+            [
+              "Exemplo",
+              "Medida fictícia 100,1 ± 0,2 mm e limite inferior fictício 100,0 mm: o intervalo cruza o limite."
+            ],
+            [
+              "Decisão",
+              "A proximidade exige regra de decisão autorizada, revisão de método e avaliação técnica."
+            ],
+            [
+              "Integridade",
+              "Condição estrutural ou retenção suspeita não é liberada pela incerteza dimensional."
+            ]
+          ],
+          "take": "Não transforme a faixa de incerteza em autorização de operação.",
+          "id": "l18s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Ultrassom, geometria e tendências",
+          "rows": [
+            [
+              "Ultrassom",
+              "Medição de espessura depende do percurso acústico, velocidade, acoplamento e geometria aplicáveis."
+            ],
+            [
+              "Comparação",
+              "Não misture método ultrassônico e mecânico sem demonstrar equivalência de grandeza e referência."
+            ],
+            [
+              "Tendência",
+              "Variação pequena em relação à incerteza exige cautela; mantenha dados brutos, histórico e método."
+            ]
+          ],
+          "take": "Não converta dimensão em desgaste sem a curva aplicável.",
+          "id": "l18s6"
+        },
+        {
+          "kind": "case",
+          "title": "Leituras próximas de um limite fictício",
+          "body": "Dois instrumentos registram 100,1 e 99,9 mm; a documentação de calibração e os pontos de medição ainda não foram comparados.",
+          "answer": "Verifique grandeza, datum, calibração, repetibilidade e incerteza. Não selecione a leitura mais conveniente; aplique a regra de decisão autorizada e preserve resultados brutos.",
+          "id": "l18s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercício supervisionado",
+          "body": "Utilize o laboratório de incerteza com três leituras fictícias; explique quais contribuições estão ausentes e por que o resultado não define descarte.",
+          "id": "l18s8"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Confiabilidade, economia e estratégia de intervenção",
+      "minutes": 80,
+      "reading": "O objetivo da gestão de rodante é sustentar função e integridade com custo e indisponibilidade controlados. Projeções de desgaste são condicionais; não são previsão garantida de falha. Componentes conjugados devem ser avaliados como sistema. Planejamento requer recursos, documentação, prazo, risco e verificação pós-intervenção. Compare alternativas tecnicamente admissíveis por custo por hora produtiva e exposição a incerteza.",
+      "exercise": "Compare duas alternativas admissíveis no laboratório de substituição, varie as horas produtivas e o custo de parada e documente a sensibilidade da escolha.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Confiabilidade, economia e estratégia de intervenção",
+          "body": "O objetivo da gestão de rodante é sustentar função e integridade com custo e indisponibilidade controlados. Projeções de desgaste são condicionais; não são previsão garantida de falha. Componentes conjugados devem ser avaliados como sistema. Planejamento requer recursos, documentação, prazo, risco e verificação pós-intervenção. Compare alternativas tecnicamente admissíveis por custo por hora produtiva e exposição a incerteza.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Área de inspeção destacada</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l19s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Função, falha funcional e limite",
+          "rows": [
+            [
+              "Função",
+              "Transmitir esforços, sustentar cargas, manter guiamento e permitir deslocamento conforme requisitos."
+            ],
+            [
+              "Falha",
+              "Perda de função ou integridade pode ocorrer antes do limite dimensional previsto."
+            ],
+            [
+              "Monitoramento",
+              "Tendência de desgaste acompanha uma condição mensurável, não todos os modos de falha."
+            ]
+          ],
+          "take": "Não trate desgaste como único indicador de confiabilidade.",
+          "id": "l19s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Taxa, projeção e sensibilidade",
+          "rows": [
+            [
+              "Base",
+              "Exemplo: desgaste 60%, limiar fictício 80%, taxa 2,5 pp/100 h: projeção 800 h."
+            ],
+            [
+              "Cenário",
+              "Se a taxa subir para 5 pp/100 h, a projeção cai a 400 h, mantidos os demais fatores."
+            ],
+            [
+              "Revisão",
+              "Recalcule com dados comparáveis e mudanças de aplicação; não extrapole após troca de instância."
+            ]
+          ],
+          "take": "Projeção é uma hipótese condicional, não garantia.",
+          "id": "l19s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Janela de planejamento",
+          "rows": [
+            [
+              "Prazo",
+              "Considere peças, disponibilidade de mão de obra, ferramental, sustentação e procedimento."
+            ],
+            [
+              "Conversão",
+              "800 h a 20 h/dia correspondem a 40 dias; preparação de 50 dias deixa margem de −10 dias."
+            ],
+            [
+              "Resposta",
+              "Antecipar avaliação, suprimentos e definição de escopo; considerar variabilidade de utilização e desgaste."
+            ]
+          ],
+          "take": "Margem positiva não comprova condição segura.",
+          "id": "l19s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Custo por hora produtiva",
+          "rows": [
+            [
+              "Escopo",
+              "Inclua custos comparáveis de peças, serviço e parada sem dupla contagem."
+            ],
+            [
+              "Denominador",
+              "Use horas produtivas equivalentes; vida estimada é hipótese sujeita a variação."
+            ],
+            [
+              "Sensibilidade",
+              "Compare cenário conservador, referência e favorável para identificar quando a escolha muda."
+            ]
+          ],
+          "take": "Menor preço inicial não garante menor custo por hora.",
+          "id": "l19s4"
+        },
+        {
+          "kind": "advanced",
+          "title": "Planejar conjunto e preservar histórico",
+          "rows": [
+            [
+              "Compatibilidade",
+              "Confirme critérios de reutilização, grupo e condição dos componentes conjugados."
+            ],
+            [
+              "Escopo",
+              "Planeje interfaces, recursos, procedimentos e verificações antes da intervenção."
+            ],
+            [
+              "Histórico",
+              "Reinicie somente instâncias substituídas; preserve registros de peças mantidas."
+            ]
+          ],
+          "take": "Troca de peça não equivale a renovação de todo o rodante.",
+          "id": "l19s5"
+        },
+        {
+          "kind": "advanced",
+          "title": "Fechar o ciclo de manutenção",
+          "rows": [
+            [
+              "Antes",
+              "Registre sintoma, função, risco, evidência e escopo autorizado."
+            ],
+            [
+              "Depois",
+              "Documente peças instaladas, condição inicial, medições aplicáveis e resultado das verificações autorizadas."
+            ],
+            [
+              "Aprendizado",
+              "Compare desempenho posterior e revise hipóteses, intervalo de inspeção e estratégia de peças."
+            ]
+          ],
+          "take": "Não encerre causa raiz apenas porque o componente foi trocado.",
+          "id": "l19s6"
+        },
+        {
+          "kind": "case",
+          "title": "Compra urgente ou substituição programada",
+          "body": "Projeção fictícia indica 800 h até limiar, utilização 20 h/dia e preparação 50 dias; integridade ainda precisa de avaliação.",
+          "answer": "A margem é −10 dias. Antecipe suprimentos e avaliação técnica, revise tendência e alternativas admissíveis; não confunda prazo calculado com autorização para operar. Defina a disposição com pessoal qualificado.",
+          "id": "l19s7"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercício supervisionado",
+          "body": "Compare duas alternativas admissíveis no laboratório de substituição, varie as horas produtivas e o custo de parada e documente a sensibilidade da escolha.",
+          "id": "l19s8"
+        }
+      ]
     }
   ],
   "atlas": [
@@ -3476,6 +4072,30 @@
       "title": "Ressalto desgastado e pino aparentemente deslocado",
       "observation": "Em uma pá 6030, uma sapata apresenta desgaste do ressalto e um pino parece deslocado em comparação com as articulações próximas.",
       "answer": "Priorize a suspeita de perda de retenção: interrompa e assegure conforme os controles locais, encaminhando avaliação qualificada antes da liberação. Registre o desgaste do ressalto separadamente e investigue contato conjugado e geometria. Confirme a configuração instalada e critérios OEM aplicáveis; não corrija pino por tensionamento."
+    },
+    {
+      "id": 14,
+      "title": "Lascamento prematuro após troca de corrente",
+      "observation": "Uma corrente nova apresenta lascamento localizado em pistas após poucas horas relativas ao histórico anterior; roletes foram reutilizados.",
+      "answer": "Investigue contato conjugado, impacto, configuração e histórico. Preserve evidências, solicite avaliação de integridade e eventual análise metalúrgica. Não conclua falha de tratamento térmico pelo aspecto."
+    },
+    {
+      "id": 15,
+      "title": "Sulcos e mudança de aplicação",
+      "observation": "Após mudança de frente, surgem sulcos e aumento de taxa de desgaste nos elos e roletes; há material compactado.",
+      "answer": "Compare referências, aplicação, material aderido e marcas conjugadas. Investigue abrasão, alteração de geometria e possível perda de rotação. Não atribua causa única pela aparência."
+    },
+    {
+      "id": 16,
+      "title": "Leituras próximas de um limite fictício",
+      "observation": "Dois instrumentos registram 100,1 e 99,9 mm; a documentação de calibração e os pontos de medição ainda não foram comparados.",
+      "answer": "Verifique grandeza, datum, calibração, repetibilidade e incerteza. Não selecione a leitura mais conveniente; aplique a regra de decisão autorizada e preserve resultados brutos."
+    },
+    {
+      "id": 17,
+      "title": "Compra urgente ou substituição programada",
+      "observation": "Projeção fictícia indica 800 h até limiar, utilização 20 h/dia e preparação 50 dias; integridade ainda precisa de avaliação.",
+      "answer": "A margem é −10 dias. Antecipe suprimentos e avaliação técnica, revise tendência e alternativas admissíveis; não confunda prazo calculado com autorização para operar. Defina a disposição com pessoal qualificado."
     }
   ],
   "glossary": [
@@ -5808,6 +6428,342 @@
       ],
       "answer": 2,
       "feedback": "Desgaste é evidência de dano, não prova única de causa.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-0",
+      "topic": 16,
+      "prompt": "Qual propriedade descreve resistência à deformação localizada?",
+      "options": [
+        "Dureza",
+        "Densidade",
+        "Condutividade"
+      ],
+      "answer": 0,
+      "feedback": "Dureza não equivale diretamente a tenacidade.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-1",
+      "topic": 16,
+      "prompt": "Por que a maior dureza não é escolha universal?",
+      "options": [
+        "Elimina todo desgaste",
+        "Impacto, tenacidade e aplicação também importam",
+        "Não existe tratamento térmico"
+      ],
+      "answer": 1,
+      "feedback": "O projeto concilia propriedades e carregamento.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-2",
+      "topic": 16,
+      "prompt": "Uma foto da pista permite determinar profundidade endurecida?",
+      "options": [
+        "Sim, pela cor",
+        "Sim, pela dimensão",
+        "Não; exige especificação ou ensaio apropriado"
+      ],
+      "answer": 2,
+      "feedback": "Aspecto não mede profundidade metalúrgica.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-3",
+      "topic": 16,
+      "prompt": "Trinca suspeita e desgaste baixo: decisão?",
+      "options": [
+        "Assegurar e encaminhar integridade",
+        "Liberar por desgaste baixo",
+        "Aguardar limite dimensional"
+      ],
+      "answer": 0,
+      "feedback": "Integridade é independente da dimensão.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c16-4",
+      "topic": 16,
+      "prompt": "Lascamento após troca demonstra defeito metalúrgico?",
+      "options": [
+        "Sim, sempre",
+        "Não; investigar contato, aplicação e material",
+        "Sim, se componente novo"
+      ],
+      "answer": 1,
+      "feedback": "Hipóteses concorrentes requerem confirmação.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c16-5",
+      "topic": 16,
+      "prompt": "Qual ação preserva evidência de fratura?",
+      "options": [
+        "Esmerilhar superfície",
+        "Soldar antes de analisar",
+        "Documentar e preservar a região"
+      ],
+      "answer": 2,
+      "feedback": "Não destrua a superfície antes da avaliação.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-0",
+      "topic": 17,
+      "prompt": "Partículas soltas entre duas superfícies caracterizam qual configuração?",
+      "options": [
+        "Abrasão a três corpos",
+        "Fadiga comprovada",
+        "Corrosão comprovada"
+      ],
+      "answer": 0,
+      "feedback": "Partículas intermediárias podem rolar ou deslizar.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-1",
+      "topic": 17,
+      "prompt": "Sulcos isolados comprovam desgaste adesivo?",
+      "options": [
+        "Sim, sempre",
+        "Não; outros mecanismos também produzem riscos",
+        "Sim, se profundos"
+      ],
+      "answer": 1,
+      "feedback": "A assinatura precisa de evidência complementar.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-2",
+      "topic": 17,
+      "prompt": "No modelo ideal de Archard, duplicar carga com outros fatores constantes faz o quê?",
+      "options": [
+        "Divide volume por dois",
+        "Não altera volume",
+        "Duplica volume previsto"
+      ],
+      "answer": 2,
+      "feedback": "V é proporcional a W no modelo ideal.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-3",
+      "topic": 17,
+      "prompt": "Lascamento com suspeita de ruptura: ação?",
+      "options": [
+        "Assegurar e avaliar integridade",
+        "Liberar pela altura da garra",
+        "Aguardar próxima inspeção sem avaliação"
+      ],
+      "answer": 0,
+      "feedback": "Risco estrutural não é decidido por desgaste médio.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c17-4",
+      "topic": 17,
+      "prompt": "Coeficiente de desgaste K pode ser aplicado a qualquer solo?",
+      "options": [
+        "Sim, para aço",
+        "Não; depende do sistema tribológico",
+        "Sim, se mesma massa"
+      ],
+      "answer": 1,
+      "feedback": "K depende de condições e mecanismo.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c17-5",
+      "topic": 17,
+      "prompt": "Qual evidência fortalece hipótese de contato lateral?",
+      "options": [
+        "Cor da máquina",
+        "Somente horas totais",
+        "Marcas conjugadas em flange e elo"
+      ],
+      "answer": 2,
+      "feedback": "Interfaces conjugadas permitem testar a hipótese.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-0",
+      "topic": 18,
+      "prompt": "Leituras muito próximas comprovam ausência de viés?",
+      "options": [
+        "Não",
+        "Sim, sempre",
+        "Sim, com três leituras"
+      ],
+      "answer": 0,
+      "feedback": "Repetibilidade não elimina erro sistemático.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-1",
+      "topic": 18,
+      "prompt": "Qual informação é exemplo de avaliação tipo B?",
+      "options": [
+        "Média de uma série apenas",
+        "Certificado de calibração",
+        "Contagem de centros"
+      ],
+      "answer": 1,
+      "feedback": "Tipo B usa informação não exclusivamente estatística da série.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-2",
+      "topic": 18,
+      "prompt": "u1=0,03 mm e u2=0,04 mm independentes: u_c?",
+      "options": [
+        "0,07 mm",
+        "0,01 mm",
+        "0,05 mm"
+      ],
+      "answer": 2,
+      "feedback": "Raiz de 0,03²+0,04² = 0,05 mm.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-3",
+      "topic": 18,
+      "prompt": "Intervalo de incerteza cruza limite: pode liberar por arredondamento?",
+      "options": [
+        "Não; aplicar regra autorizada e avaliação",
+        "Sim, se média favorável",
+        "Sim, se instrumento digital"
+      ],
+      "answer": 0,
+      "feedback": "Não improvise uma regra de decisão.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c18-4",
+      "topic": 18,
+      "prompt": "k=2 garante cobertura de 95%?",
+      "options": [
+        "Sim, sempre",
+        "Não; depende do modelo e graus de liberdade",
+        "Sim, se unidade mm"
+      ],
+      "answer": 1,
+      "feedback": "Fator de abrangência não garante probabilidade isoladamente.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c18-5",
+      "topic": 18,
+      "prompt": "Qual série é comparável?",
+      "options": [
+        "Mesmo TAG, peças diferentes",
+        "Mesmo lado, métodos sem equivalência",
+        "Mesma instância, método, posição, referência e unidade"
+      ],
+      "answer": 2,
+      "feedback": "A definição da grandeza e rastreabilidade são essenciais.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-0",
+      "topic": 19,
+      "prompt": "Uma projeção dimensional cobre todos os modos de falha?",
+      "options": [
+        "Não",
+        "Sim, sempre",
+        "Sim, se percentual baixo"
+      ],
+      "answer": 0,
+      "feedback": "Integridade e retenção são independentes.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-1",
+      "topic": 19,
+      "prompt": "800 h a 20 h/dia equivalem a quantos dias?",
+      "options": [
+        "20",
+        "40",
+        "80"
+      ],
+      "answer": 1,
+      "feedback": "800/20 = 40 dias.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-2",
+      "topic": 19,
+      "prompt": "40 dias disponíveis e 50 dias de preparação: margem?",
+      "options": [
+        "+10 dias",
+        "90 dias",
+        "−10 dias"
+      ],
+      "answer": 2,
+      "feedback": "A margem é tempo disponível menos prazo.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-3",
+      "topic": 19,
+      "prompt": "Suspeita de retenção crítica antes do limiar: o que prevalece?",
+      "options": [
+        "Assegurar e avaliar integridade",
+        "Projeção de vida",
+        "Prazo de compra"
+      ],
+      "answer": 0,
+      "feedback": "Risco de separação não depende do prazo previsto.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c19-4",
+      "topic": 19,
+      "prompt": "Qual denominador para comparar estratégias?",
+      "options": [
+        "Quantidade de parafusos",
+        "Horas produtivas equivalentes",
+        "Apenas dias de calendário"
+      ],
+      "answer": 1,
+      "feedback": "Compare escopos e bases equivalentes.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c19-5",
+      "topic": 19,
+      "prompt": "Após trocar somente roletes, qual histórico reiniciar?",
+      "options": [
+        "Toda máquina",
+        "Corrente antiga",
+        "Instâncias dos roletes substituídos"
+      ],
+      "answer": 2,
+      "feedback": "Históricos são por instância do componente.",
       "critical": false,
       "level": 1
     }

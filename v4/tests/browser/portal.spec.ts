@@ -4,7 +4,7 @@ test('deck layout '+lang,async({page})=>{
  await page.setViewportSize({width:1536,height:960})
  await page.goto('/?lang='+lang+'#/lessons')
  await expect(page.locator('.deck-reveal .slides section.present')).toBeVisible()
- for(let lesson=0;lesson<16;lesson++){
+ for(let lesson=0;lesson<20;lesson++){
   await page.getByTestId('lesson-'+lesson).click()
   const select=page.locator('.deck-toolbar select')
   await expect(select).toBeVisible()

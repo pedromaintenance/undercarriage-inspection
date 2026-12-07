@@ -9,4 +9,9 @@ l6s2:'r=100\\frac{60-45}{2600-2000}=2.5\\ \\mathrm{pp}/100\\mathrm{h}',
 l6s3:'r_1=2,\\quad r_2=5\\ \\mathrm{pp}/100\\mathrm{h}',
 l6s5:'h_{rest}=\\frac{80-70}{5}\\times100=200\\ \\mathrm{h}',
 l6s6:'m=200-300=-100\\ \\mathrm{h}'
+,
+l17s5:'V=\\frac{KWs}{H}',
+l18s4:'u_c=\\sqrt{0.03^2+0.04^2+0.05^2}\\approx0.0707\\ \\mathrm{mm}',
+l19s2:'h_{rest}=\\frac{80-60}{2.5}\\times100=800\\ \\mathrm{h}',
+l19s3:'m=\\frac{800}{20}-50=-10\\ \\mathrm{d}'
 }

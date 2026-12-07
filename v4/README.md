@@ -1,4 +1,4 @@
-# TrackLab 4.0 — alpha 6
+# TrackLab 4.0 — alpha 7
 Exclusively steel-track undercarriage engineering. Branch v4-next; no production deployment.
  
 ## Run
@@ -42,3 +42,6 @@ Four additional ECharts/KaTeX labs: ideal two-support reactions, simplified thre
 Native trilingual field module: inspection metadata, six observation checks, linked readings, location record map, printable report and CSV, local IndexedDB via Dexie, JSON backup/merge (conflicting IDs rejected transactionally), delete with confirmation. Raw dimensions or externally determined OEM percentages only. Series keys include asset, serial, arrangement, component, side, position, instance, measurand, method, reference and unit. Signed two-point rate per 100 h; no automatic service-life prediction or operational release. Duplicate hours and reversed dates suppress trend. Local-only storage, no accounts/sync, no confidential records; retain backups. PWA precaches built assets and legacy portal on first successful online visit; offline availability requires service-worker installation and browser storage. Print report is browser print/PDF, not certified report. Existing learner progress remains in localStorage. Docs: https://dexie.org/docs/Version/Version.stores%28%29 and https://vite-pwa-org.netlify.app/workbox/generate-sw. CI checks schema, comparability, CSV, browser persistence and offline reload. Main unchanged.
 
 PWA uses the existing Pedro Maintenance SVG icon and explicit user-confirmed updates instead of automatic reloads. Connectivity/cache indicator is informational, not a guarantee of persistent offline availability. Save drafts before updating.
+
+## Alpha 7 — advanced engineering
+Four trilingual lessons (335 min proposed): materials and metallurgy, tribology, metrology, and reliability/economic intervention. 20 lessons, 213 slides, 176 multiple-choice questions, 18 worked cases plus six sequential cases. Examples are original and hypothetical; no assumed OEM metallurgy, wear coefficients or limits. Public Cat mining undercarriage guidance and NIST TN 1297 linked. Alpha 6 CI passed including offline field test. Main unchanged.
