@@ -18,3 +18,5 @@ Scope: independent undercarriage training (steel tracks) in PT-BR, EN-CA, FR-CA.
 
 ## Known limitations
 Local records only, no accounts or server synchronization; browser storage may be erased. Student history is not certification. No calibrated RPN, machine-specific wear limits, or physical validation of models. Full-screen/keyboard tests are automated samples, not a complete manual visual/accessibility audit. Release gate: successful latest CI, manual technical and visual acceptance, owner approval.
+
+The Three.js viewport skips rendering while offscreen or in a hidden document; pausing retains the current illustrative pose, reset restores it. Slide arrow keys are handled once by the deck when it has focus. Verify user acceptance with keyboard, mouse and touch.
