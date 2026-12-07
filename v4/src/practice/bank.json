@@ -952,7 +952,7 @@
     "unit": "kN·m",
     "feedback": [
       "100×0,65=65 kN·m. Modelo didático; não é limite de serviço.",
-      "100×0.65=65 kN·m. Teaching model; not a service limit.",
+      "100×0,65=65 kN·m. Teaching model; not a service limit.",
       "100×0,65=65 kN·m. Modèle didactique; non limite de service."
     ]
   },
@@ -975,7 +975,7 @@
     "unit": "×",
     "feedback": [
       "0,6/0,75=0,8. Modelo didático; não é limite de serviço.",
-      "0.6/0.75=0.8. Teaching model; not a service limit.",
+      "0,6/0,75=0,8. Teaching model; not a service limit.",
       "0,6/0,75=0,8. Modèle didactique; non limite de service."
     ]
   },
@@ -1021,7 +1021,7 @@
     "unit": "%",
     "feedback": [
       "100×(254−250)/250=1,6%. Modelo didático; não é limite de serviço.",
-      "100×(254−250)/250=1.6%. Teaching model; not a service limit.",
+      "100×(254−250)/250=1,6%. Teaching model; not a service limit.",
       "100×(254−250)/250=1,6%. Modèle didactique; non limite de service."
     ]
   },
@@ -1113,7 +1113,7 @@
     "unit": "pp/100 h",
     "feedback": [
       "3,8−1,5=2,3. Modelo didático; não é limite de serviço.",
-      "3.8−1.5=2.3. Teaching model; not a service limit.",
+      "3,8−1,5=2,3. Teaching model; not a service limit.",
       "3,8−1,5=2,3. Modèle didactique; non limite de service."
     ]
   },
@@ -1136,7 +1136,7 @@
     "unit": "kN",
     "feedback": [
       "360×(1−0,5/2)=270 kN. Modelo didático; não é limite de serviço.",
-      "360×(1−0.5/2)=270 kN. Teaching model; not a service limit.",
+      "360×(1−0,5/2)=270 kN. Teaching model; not a service limit.",
       "360×(1−0,5/2)=270 kN. Modèle didactique; non limite de service."
     ]
   },
@@ -1159,7 +1159,7 @@
     "unit": "m",
     "feedback": [
       "160×2,5/400=1 m. Modelo didático; não é limite de serviço.",
-      "160×2.5/400=1 m. Teaching model; not a service limit.",
+      "160×2,5/400=1 m. Teaching model; not a service limit.",
       "160×2,5/400=1 m. Modèle didactique; non limite de service."
     ]
   },
@@ -1205,7 +1205,7 @@
     "unit": "mm",
     "feedback": [
       "0,12/√12≈0,0346 mm. Modelo didático; não é limite de serviço.",
-      "0.12/√12≈0.0346 mm. Teaching model; not a service limit.",
+      "0,12/√12≈0,0346 mm. Teaching model; not a service limit.",
       "0,12/√12≈0,0346 mm. Modèle didactique; non limite de service."
     ]
   },
@@ -1228,7 +1228,7 @@
     "unit": "mm",
     "feedback": [
       "2×0,085=0,17 mm. Modelo didático; não é limite de serviço.",
-      "2×0.085=0.17 mm. Teaching model; not a service limit.",
+      "2×0,085=0,17 mm. Teaching model; not a service limit.",
       "2×0,085=0,17 mm. Modèle didactique; non limite de service."
     ]
   },
@@ -1251,7 +1251,7 @@
     "unit": "×",
     "feedback": [
       "1/2=0,5. Modelo didático; não é limite de serviço.",
-      "1/2=0.5. Teaching model; not a service limit.",
+      "1/2=0,5. Teaching model; not a service limit.",
       "1/2=0,5. Modèle didactique; non limite de service."
     ]
   },
@@ -1274,7 +1274,7 @@
     "unit": "×",
     "feedback": [
       "1,2×1,5=1,8. Modelo didático; não é limite de serviço.",
-      "1.2×1.5=1.8. Teaching model; not a service limit.",
+      "1,2×1,5=1,8. Teaching model; not a service limit.",
       "1,2×1,5=1,8. Modèle didactique; non limite de service."
     ]
   },
@@ -1435,7 +1435,7 @@
     "unit": "mm/100 h",
     "feedback": [
       "100×(45−42)/750=0,4. Modelo didático; não é limite de serviço.",
-      "100×(45−42)/750=0.4. Teaching model; not a service limit.",
+      "100×(45−42)/750=0,4. Teaching model; not a service limit.",
       "100×(45−42)/750=0,4. Modèle didactique; non limite de service."
     ]
   }

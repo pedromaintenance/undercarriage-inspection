@@ -114,3 +114,14 @@ test('practice history persists and dashboard shows coverage',async({page})=>{
  await page.goto('/?lang=pt-BR#/');await expect(page.getByTestId('learning-attempted')).toHaveText('1 / 264')
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
 })
+
+test('qualitative motion studio controls and mobile layout',async({page})=>{
+ await page.goto('/?lang=pt-BR#/lessons?lesson=12')
+ await expect(page.getByTestId('motion-lab')).toBeVisible()
+ await page.getByTestId('motion-condition').click();await expect(page.getByTestId('motion-condition')).toHaveAttribute('aria-pressed','true')
+ await page.getByTestId('motion-phase').fill('50');await expect(page.getByTestId('motion-phase')).toHaveValue('50')
+ await page.getByTestId('motion-reaction').click();await page.getByTestId('motion-phase').fill('25');await expect(page.getByTestId('motion-lab')).toContainText('A: 180 kN');await expect(page.getByTestId('motion-lab')).toContainText('B: 60 kN')
+ await page.getByTestId('motion-play').click();await expect(page.getByTestId('motion-play')).toHaveAttribute('aria-pressed','true');await page.getByTestId('motion-reset').click();await expect(page.getByTestId('motion-phase')).toHaveValue('0')
+ await page.getByTestId('motion-abrasion').click();await expect(page.getByTestId('motion-lab')).toContainText('três corpos')
+ await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+})
