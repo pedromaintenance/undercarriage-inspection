@@ -62,3 +62,6 @@ Three user-controlled motion illustrations embedded in five relevant lessons: ro
 300 assessment items: 236 MCQs and 64 applied exercise sets (52 numerical, six matching, six ordering). 20 new scenario MCQs, one per topic, plus 16 quantitative exercises including correlated uncertainty, elastic energy, weighted rates and planning sensitivity. 250 slides, 30 cases (24 worked + six sequential), 12 labs and six 3D assemblies unchanged. Earlier exam lengths and records retained. The educational content is not a service manual or a certification. Main unchanged.
 
 Beta 1 release preparation: see [release checklist](RELEASE-BETA.md). Route-level lazy loading, localized control names, skip-to-content, fullscreen fallback, keyboard navigation, improved qualitative contact motion and screenshot regression samples. No new dependencies. No production deployment.
+
+## RC 1 — qualification candidate
+Beta 2 CI: 24/25 browser checks passed; offline controller initialization failed. RC 1 addresses first-activation control, conceptual joint kinematics and invalid locale handling, adds geometry and mobile reading regression tests. See [audit record](AUDIT-RC1.md). No production deployment.

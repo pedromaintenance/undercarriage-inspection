@@ -7,8 +7,8 @@ const sources={'pt-BR':pt,'en-CA':en,'fr-CA':fr} as unknown as Record<Locale,Cou
 function read<T>(key:string,fallback:T):T{try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch{return fallback}}
 function write(key:string,value:unknown){try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
 const requested=new URLSearchParams(location.search).get('lang')
-export const locale=ref<Locale>(requested&&requested in sources?requested as Locale:read('pm.tracklab.locale','pt-BR'))
-if(!(locale.value in sources))locale.value='pt-BR'
+export const locale=ref<Locale>(requested&&Object.hasOwn(sources,requested)?requested as Locale:read('pm.tracklab.locale','pt-BR'))
+if(!Object.hasOwn(sources,locale.value))locale.value='pt-BR'
 export const course=computed(()=>sources[locale.value])
 export function tr(p:string,e:string,f:string){return locale.value==='pt-BR'?p:locale.value==='en-CA'?e:f}
 watch(locale,l=>{write('pm.tracklab.locale',l);document.documentElement.lang=l;const u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u)},{immediate:true})

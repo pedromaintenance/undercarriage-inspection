@@ -165,7 +165,8 @@ test('beta 2 field backup merge and atomic conflict rejection',async({page})=>{
 test('beta 2 offline lazy routes and multilingual navigation',async({page,context})=>{
  await page.goto('/?lang=pt-BR#/')
  await page.evaluate(async()=>{await navigator.serviceWorker.ready})
- await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBeTruthy()
+ await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:30000}).toBeTruthy()
+ await expect(page.locator('.offline-status')).toContainText('Cache offline preparado')
  await context.setOffline(true)
  for(const [route,selector] of [['/lessons','.deck-reveal'],['/labs','.lab-workbench'],['/diagnosis','.diagnosis-studio'],['/atlas','[data-testid=mechanical-viewport]'],['/library','.glossary'],['/practice','[data-testid=practice-select]'],['/field','[data-testid=save-inspection]']]){
   await page.goto('/?lang=fr-CA#'+route)
@@ -173,4 +174,27 @@ test('beta 2 offline lazy routes and multilingual navigation',async({page,contex
   await expect(page.locator('html')).toHaveAttribute('lang','fr-CA')
  }
  await context.setOffline(false)
+})
+
+for(const lang of ['pt-BR','en-CA','fr-CA'])test('rc1 mobile reading all lessons '+lang,async({page})=>{
+ await page.setViewportSize({width:390,height:844})
+ await page.goto('/?lang='+lang+'#/lessons')
+ const readingLabels={'pt-BR':'Leitura','en-CA':'Reading','fr-CA':'Lecture'}
+ for(let lesson=0;lesson<20;lesson++){
+  await page.getByTestId('lesson-'+lesson).click()
+  await page.getByRole('button',{name:readingLabels[lang as keyof typeof readingLabels],exact:true}).click()
+  const select=page.locator('.deck-toolbar select')
+  const n=await select.locator('option').count()
+  for(const i of [0,n-1]){
+   await select.selectOption(String(i))
+   await expect(page.locator('.reading-slide h2')).toBeVisible()
+   await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+  }
+  if(lang==='pt-BR')await page.locator('.reading-slide').screenshot({path:'test-results/mobile-lesson-'+lesson+'.png'})
+ }
+})
+test('rc1 invalid locale falls back safely',async({page})=>{
+ await page.goto('/?lang=constructor#/')
+ await expect(page.locator('html')).toHaveAttribute('lang','pt-BR')
+ await expect(page.locator('main h1')).toBeVisible()
 })

@@ -15,11 +15,13 @@ export function createAssembly(model:Model):Assembly{
  function exp(id:string,x:number,y:number,z:number){entry(id).explode.set(x,y,z)}
  let motion=(phase:number)=>{void phase}
  if(model.id==='joint'){
-  shaft('pin',.38,4.6);box('pin',0,.39,0,.16,.05,2.8)
+  shaft('pin',.38,4.6)
   ring('bush',.73,.4,2.2);[-1.22,1.22].forEach(z=>ring('seal',.73,.41,.17,0,0,z))
-  for(const z of [-1.68,1.68]){ring('links',1.02,.75,.65,0,0,z);box('links',-.95,0,z,1.3,.76,.65)}
+  const outer=new T.Group();entry('links').group.add(outer)
+  for(const z of [-1.58,1.58]){outer.add(ring('links',1.02,.38,.52,0,0,z));outer.add(box('links',-.95,0,z,1.3,.76,.52))}
+  for(const z of [-.79,.79]){ring('links',1.02,.73,.52,0,0,z);box('links',.95,0,z,1.3,.76,.52)}
   exp('pin',0,0,2.5);exp('bush',0,1.5,0);exp('seal',1.35,0,0);exp('links',-1.7,0,0)
-  motion=p=>{entry('pin').group.rotation.z=.9*Math.sin(p)}
+  motion=p=>{const a=.9*Math.sin(p);entry('pin').group.rotation.z=a;outer.rotation.z=a}
  }else if(model.id==='sprocket'){
   const n=12,r=2.0;shaft('wheel',1.5,.85);ring('wheel',1.8,.5,.72)
   for(let i=0;i<n;i++){const a=(i+.5)*Math.PI*2/n;const tooth=box('wheel',Math.cos(a)*1.81,Math.sin(a)*1.81,0,.65,.46,.82);tooth.rotation.z=a}
