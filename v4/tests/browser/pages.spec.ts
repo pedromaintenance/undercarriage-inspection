@@ -1,0 +1,38 @@
+import {test,expect} from '@playwright/test'
+const base='http://127.0.0.1:4174/undercarriage-inspection/'
+test('RC2 Pages subpath online and offline',async({page,context})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message))
+ await page.goto(base+'?lang=fr-CA#/lessons?lesson=15')
+ await expect(page.getByTestId('lesson-15')).toHaveClass(/active/)
+ await expect(page.locator('html')).toHaveAttribute('lang','fr-CA')
+ await expect(page.locator('aside .eyebrow')).toHaveText('TRACKLAB 4.0.0')
+ await expect(page.locator('footer')).toContainText('ni certification professionnelle ni autorisation')
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready})
+ await expect.poll(()=>page.evaluate(()=>navigator.serviceWorker.controller?.scriptURL),{timeout:30000}).toBe(base+'sw.js')
+ expect(await page.evaluate(async()=> (await navigator.serviceWorker.ready).scope)).toBe(base)
+ const manifest=await page.evaluate(async()=>{const url=(document.querySelector('link[rel=manifest]') as HTMLLinkElement).href;const data=await (await fetch(url)).json();return {start:new URL(data.start_url,url).href,scope:new URL(data.scope,url).href}})
+ expect(manifest).toEqual({start:base,scope:base})
+ await page.locator('header select').selectOption('en-CA')
+ await expect(page.locator('html')).toHaveAttribute('lang','en-CA')
+ await page.getByRole('link',{name:'Practice',exact:true}).click()
+ await expect(page.getByTestId('practice-select')).toBeVisible()
+ await context.setOffline(true)
+ await page.goto(base+'?lang=pt-BR#/labs')
+ await expect(page.getByTestId('lab-pressure')).toBeVisible()
+ await page.goto(base+'?lang=pt-BR#/field')
+ await expect(page.getByTestId('save-inspection')).toBeEnabled()
+ await context.setOffline(false)
+ await page.locator('a.legacy').click()
+ await expect(page).toHaveURL(/\/undercarriage-inspection\/legacy\.html/)
+ expect(errors).toEqual([])
+})
+test('RC2 dashboard progress names and touch navigation',async({browser})=>{
+ const context=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
+ try{
+ const page=await context.newPage();await page.goto(base+'?lang=pt-BR#/')
+ await expect(page.locator('progress').first()).toHaveAccessibleName(/Cobertura/)
+ await page.getByRole('link',{name:'Exercícios',exact:true}).tap()
+ await expect(page.getByTestId('practice-select')).toBeVisible()
+ await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+ }finally{await context.close()}
+})

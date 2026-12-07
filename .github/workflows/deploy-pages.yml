@@ -19,11 +19,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout legacy production
+      - name: Checkout release source
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Retrieve tested preview artifact
+      - name: Retrieve tested 4.0.0 artifact
         id: preview
         continue-on-error: true
         uses: actions/download-artifact@v4
@@ -53,18 +53,21 @@ jobs:
           npm run prepare:pages
           rm -rf ../../_preview
           cp -a pages-candidate ../../_preview
-      - name: Stage unchanged legacy and isolated preview
+      - name: Stage official 4.0.0, preserved legacy and preview
         run: |
           mkdir -p _site/preview
-          cp index.html _site/index.html
+          cp -a _preview/. _site/
           cp -a _preview/. _site/preview/
+          cmp index.html _site/legacy.html
+          cmp index.html _site/preview/legacy.html
+          cmp _site/index.html _site/preview/index.html
           touch _site/.nojekyll
           test -f _site/preview/index.html
           test -f _site/preview/sw.js
           test -f _site/preview/manifest.webmanifest
           test -f _site/preview/legacy.html
-          cmp index.html _site/index.html
           printf '%s\n' '{"version":"4.0.0","status":"educational-preview","source":"f1d85fea7c05a9a52dffe18dc157f7c1b63f3304","validationRun":47765476872}' > _site/preview/release.json
+          printf '%s\n' '{"version":"4.0.0","status":"educational-release","source":"f1d85fea7c05a9a52dffe18dc157f7c1b63f3304","validationRun":47765476872}' > _site/release.json
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -72,7 +75,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Verify public preview and legacy
+      - name: Verify official release, preview and legacy
         env:
           SITE: ${{ steps.deployment.outputs.page_url }}
         run: |
@@ -81,6 +84,17 @@ jobs:
           grep -F 'f1d85fea7c05a9a52dffe18dc157f7c1b63f3304' /tmp/tracklab-release.json
           curl --fail --location --retry 4 --retry-all-errors "$base/preview/" -o /tmp/tracklab-preview.html
           grep -F 'assets/' /tmp/tracklab-preview.html
-          curl --fail --location --retry 4 --retry-all-errors "$base/" -o /tmp/tracklab-legacy.html
+          curl --fail --location --retry 8 --retry-delay 5 --retry-all-errors "$base/release.json" -o /tmp/tracklab-official.json
+          grep -F '"status":"educational-release"' /tmp/tracklab-official.json
+          grep -F 'f1d85fea7c05a9a52dffe18dc157f7c1b63f3304' /tmp/tracklab-official.json
+          curl --fail --location --retry 4 --retry-all-errors "$base/" -o /tmp/tracklab-official.html
+          cmp _site/index.html /tmp/tracklab-official.html
+          curl --fail --location --retry 4 --retry-all-errors "$base/legacy.html" -o /tmp/tracklab-legacy.html
           cmp index.html /tmp/tracklab-legacy.html
+          curl --fail --location --retry 4 --retry-all-errors "$base/sw.js" -o /tmp/tracklab-sw.js
+          cmp _site/sw.js /tmp/tracklab-sw.js
+          curl --fail --location --retry 4 --retry-all-errors "$base/manifest.webmanifest" -o /tmp/tracklab-manifest.json
+          cmp _site/manifest.webmanifest /tmp/tracklab-manifest.json
+          echo "Official: $base/" >> "$GITHUB_STEP_SUMMARY"
+          echo "Legacy: $base/legacy.html" >> "$GITHUB_STEP_SUMMARY"
           echo "Preview: $base/preview/" >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,45 @@
+name: TrackLab v4 preview validation
+on:
+  push:
+    branches: [v4-next]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: v4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tracklab-v4-resolved-dependencies
+          path: v4/package-lock.json
+          if-no-files-found: error
+      - run: npm run validate
+      - run: npm run build
+      - run: npm run prepare:pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tracklab-v4-pages-candidate
+          path: v4/pages-candidate/
+          include-hidden-files: true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tracklab-v4-preview
+          path: v4/dist
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tracklab-v4-browser-evidence
+          path: v4/test-results/
+          if-no-files-found: ignore

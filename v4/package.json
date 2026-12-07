@@ -1,0 +1,35 @@
+{
+  "name": "tracklab-v4",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "validate": "node tests/content.mjs && node --experimental-strip-types tests/engineering.mjs && node --experimental-strip-types tests/field.mjs && node --experimental-strip-types tests/practice.mjs && node --experimental-strip-types tests/learning.mjs && node --experimental-strip-types tests/geometry.mjs",
+    "test": "npm run prepare:pages && playwright test",
+    "prepare:pages": "node tests/prepare-pages.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.22",
+    "vue-router": "^4.5.1",
+    "reveal.js": "^5.2.1",
+    "lucide-vue-next": "^0.468.0",
+    "echarts": "^6.0.0",
+    "katex": "^0.16.22",
+    "three": "0.180.0",
+    "dexie": "^4.2.1"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "~5.9.3",
+    "vue-tsc": "^3.1.4",
+    "@playwright/test": "1.56.1",
+    "@types/node": "^22.0.0",
+    "@types/katex": "^0.16.7",
+    "@types/three": "0.180.0",
+    "vite-plugin-pwa": "^1.1.0"
+  }
+}

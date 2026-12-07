@@ -1,0 +1,488 @@
+[
+  {
+    "id": 0,
+    "mode": "flat",
+    "title": [
+      "Sulcos após troca de rolete",
+      "Grooves after roller replacement",
+      "Rainures après remplacement de galet"
+    ],
+    "observation": [
+      "Há sulcos e marcas laterais nos elos após a troca; rotação não avaliada.",
+      "Grooves and side marks after replacement; rotation not assessed.",
+      "Rainures et traces latérales après remplacement; rotation non évaluée."
+    ],
+    "steps": [
+      {
+        "question": [
+          "Qual é a primeira decisão defensável?",
+          "What is the first defensible decision?",
+          "Quelle première décision est défendable?"
+        ],
+        "options": [
+          [
+            "Confirmar padrão conjugado e rotação por método seguro.",
+            "Verify mating pattern and rotation by safe method.",
+            "Vérifier profil apparié et rotation par méthode sûre."
+          ],
+          [
+            "Concluir falha interna pelos sulcos.",
+            "Conclude internal failure from grooves.",
+            "Conclure défaillance interne selon rainures."
+          ],
+          [
+            "Aumentar tensão sem diagnóstico.",
+            "Increase tension without diagnosis.",
+            "Augmenter tension sans diagnostic."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Marcas conjugadas permitem testar hipóteses sem presumir causa interna.",
+          "Mating marks help test hypotheses without assuming an internal cause.",
+          "Les traces appariées permettent de tester les hypothèses sans présumer la cause interne."
+        ]
+      },
+      {
+        "question": [
+          "A perda de rotação foi confirmada, mas a causa interna não.",
+          "Rotation loss confirmed, internal cause unknown.",
+          "Perte de rotation confirmée, cause interne inconnue."
+        ],
+        "options": [
+          [
+            "Avaliar rolete e corrente; definir escopo e verificação do reparo.",
+            "Assess roller and chain; define scope and repair verification.",
+            "Évaluer galet et chaîne; définir portée et vérification."
+          ],
+          [
+            "Trocar rolete e encerrar causa raiz.",
+            "Replace roller and close root cause.",
+            "Remplacer galet et clore cause racine."
+          ],
+          [
+            "Ignorar dano dos elos.",
+            "Ignore link damage.",
+            "Ignorer dommage des maillons."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "A perda de rotação é um efeito confirmado, não a causa inicial. Avalie danos conjugados e verifique o resultado do reparo.",
+          "Rotation loss is a confirmed effect, not the initiating cause. Assess mating damage and verify repair outcome.",
+          "La perte de rotation est un effet confirmé, non la cause initiale. Évaluer les dommages appariés et vérifier le résultat."
+        ]
+      }
+    ],
+    "outcome": [
+      "A perda de rotação é um efeito confirmado, não a causa inicial. Avalie danos conjugados e verifique o resultado do reparo.",
+      "Rotation loss is a confirmed effect, not the initiating cause. Assess mating damage and verify repair outcome.",
+      "La perte de rotation est un effet confirmé, non la cause initiale. Évaluer les dommages appariés et vérifier le résultat."
+    ]
+  },
+  {
+    "id": 1,
+    "mode": "pin",
+    "title": [
+      "Retenção suspeita na 6030",
+      "Suspected retention on 6030",
+      "Retenue suspecte sur 6030"
+    ],
+    "observation": [
+      "Pino aparentemente deslocado, desgaste médio baixo e solicitação de liberação.",
+      "Apparently offset pin, low mean wear and release request.",
+      "Axe apparemment décalé, faible usure moyenne et demande de remise en service."
+    ],
+    "steps": [
+      {
+        "question": [
+          "Qual é a primeira decisão defensável?",
+          "What is the first defensible decision?",
+          "Quelle première décision est défendable?"
+        ],
+        "options": [
+          [
+            "Priorizar risco de separação e assegurar equipamento.",
+            "Prioritize separation risk and secure equipment.",
+            "Prioriser risque de séparation et sécuriser équipement."
+          ],
+          [
+            "Priorizar somente desgaste médio.",
+            "Prioritize mean wear only.",
+            "Prioriser usure moyenne seule."
+          ],
+          [
+            "Liberar até chegar peça.",
+            "Release until part arrives.",
+            "Libérer jusqu’à arrivée pièce."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Retenção e integridade têm prioridade sobre o percentual de desgaste.",
+          "Retention and integrity take priority over wear percentage.",
+          "La retenue et l’intégrité priment sur le pourcentage d’usure."
+        ]
+      },
+      {
+        "question": [
+          "Ainda não foi confirmada a configuração da retenção.",
+          "Retention arrangement has not been verified.",
+          "Montage de retenue non confirmé."
+        ],
+        "options": [
+          [
+            "Solicitar avaliação qualificada sem movimentar para confirmar suspeita.",
+            "Request qualified assessment without moving to verify suspected failure.",
+            "Demander évaluation qualifiée sans déplacement de confirmation."
+          ],
+          [
+            "Ajustar tensão para recolocar pino.",
+            "Adjust tension to reposition pin.",
+            "Régler tension pour replacer axe."
+          ],
+          [
+            "Aplicar limite de D8.",
+            "Apply D8 limit.",
+            "Appliquer limite D8."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Não libere por desgaste médio baixo. Mantenha condição segura até avaliação da retenção por pessoal qualificado.",
+          "Do not release based on low mean wear. Maintain a safe state until qualified retention assessment.",
+          "Ne pas remettre en service sur faible usure moyenne. Maintenir l’état sûr jusqu’à évaluation qualifiée de la retenue."
+        ]
+      }
+    ],
+    "outcome": [
+      "Não libere por desgaste médio baixo. Mantenha condição segura até avaliação da retenção por pessoal qualificado.",
+      "Do not release based on low mean wear. Maintain a safe state until qualified retention assessment.",
+      "Ne pas remettre en service sur faible usure moyenne. Maintenir l’état sûr jusqu’à évaluation qualifiée de la retenue."
+    ]
+  },
+  {
+    "id": 2,
+    "mode": "abrasion",
+    "title": [
+      "Medições divergentes",
+      "Measurement disagreement",
+      "Mesures divergentes"
+    ],
+    "observation": [
+      "Três leituras próximas de 108 mm e uma de 110 mm com datum diferente.",
+      "Three readings near 108 mm and one at 110 mm with different datum.",
+      "Trois lectures près de 108 mm et une de 110 mm avec repère différent."
+    ],
+    "steps": [
+      {
+        "question": [
+          "Qual é a primeira decisão defensável?",
+          "What is the first defensible decision?",
+          "Quelle première décision est défendable?"
+        ],
+        "options": [
+          [
+            "Verificar grandeza, datum, método e posição.",
+            "Verify measurand, datum, method and position.",
+            "Vérifier mesurande, repère, méthode et position."
+          ],
+          [
+            "Calcular média das quatro.",
+            "Average all four.",
+            "Moyenner les quatre."
+          ],
+          [
+            "Escolher maior leitura.",
+            "Choose largest reading.",
+            "Choisir plus grande lecture."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Referências incompatíveis não podem ser tratadas como repetições da mesma medida.",
+          "Incompatible datums cannot be treated as repeat readings of the same measurand.",
+          "Des repères incompatibles ne constituent pas des répétitions du même mesurande."
+        ]
+      },
+      {
+        "question": [
+          "As três primeiras usam o datum prescrito.",
+          "First three use prescribed datum.",
+          "Les trois premières utilisent le repère prescrit."
+        ],
+        "options": [
+          [
+            "Registrar dados brutos, método e incerteza; separar leitura incompatível.",
+            "Record raw data, method and uncertainty; separate incompatible reading.",
+            "Noter données brutes, méthode et incertitude; séparer lecture incompatible."
+          ],
+          [
+            "Registrar somente percentual arredondado.",
+            "Record rounded percentage only.",
+            "Noter pourcentage arrondi seul."
+          ],
+          [
+            "Declarar média sem incerteza.",
+            "Declare mean without uncertainty.",
+            "Déclarer moyenne sans incertitude."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Preserve dados brutos, rastreabilidade e incerteza. Não utilize a leitura incompatível na tendência.",
+          "Preserve raw readings, traceability and uncertainty. Exclude the incompatible reading from the trend.",
+          "Conserver lectures brutes, traçabilité et incertitude. Exclure la lecture incompatible de la tendance."
+        ]
+      }
+    ],
+    "outcome": [
+      "Preserve dados brutos, rastreabilidade e incerteza. Não utilize a leitura incompatível na tendência.",
+      "Preserve raw readings, traceability and uncertainty. Exclude the incompatible reading from the trend.",
+      "Conserver lectures brutes, traçabilité et incertitude. Exclure la lecture incompatible de la tendance."
+    ]
+  },
+  {
+    "id": 3,
+    "mode": "packing",
+    "title": [
+      "Desgaste acelerado após chuva",
+      "Accelerated wear after rain",
+      "Usure accélérée après pluie"
+    ],
+    "observation": [
+      "Mudança de solo e compactação próxima à roda motriz.",
+      "Soil change and packing near sprocket.",
+      "Changement de sol et compactage près du barbotin."
+    ],
+    "steps": [
+      {
+        "question": [
+          "Qual é a primeira decisão defensável?",
+          "What is the first defensible decision?",
+          "Quelle première décision est défendable?"
+        ],
+        "options": [
+          [
+            "Investigar abrasividade, compactação e comparabilidade.",
+            "Investigate abrasiveness, packing and comparability.",
+            "Investiguer abrasivité, compactage et comparabilité."
+          ],
+          [
+            "Confirmar culpa do operador.",
+            "Confirm operator fault.",
+            "Confirmer faute opérateur."
+          ],
+          [
+            "Confirmar defeito metalúrgico.",
+            "Confirm metallurgical defect.",
+            "Confirmer défaut métallurgique."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "A mudança de aplicação orienta a investigação; não confirma a causa raiz.",
+          "Duty change guides investigation; it does not prove root cause.",
+          "Le changement d’usage oriente l’enquête sans prouver la cause racine."
+        ]
+      },
+      {
+        "question": [
+          "Foi realizada limpeza autorizada.",
+          "Authorized cleaning completed.",
+          "Nettoyage autorisé effectué."
+        ],
+        "options": [
+          [
+            "Reavaliar condição e flecha pelo método aplicável; acompanhar tendência.",
+            "Reassess condition and sag by applicable method; trend.",
+            "Réévaluer état et flèche selon méthode; suivre tendance."
+          ],
+          [
+            "Ajustar por tabela de outro modelo.",
+            "Adjust using another model’s chart.",
+            "Régler selon tableau d’un autre modèle."
+          ],
+          [
+            "Encerrar investigação sem medir.",
+            "Close without measuring.",
+            "Clore sans mesurer."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Registre condições de solo e limpeza, confirme a geometria pelo método aplicável e acompanhe novas medições comparáveis.",
+          "Record soil and cleaning conditions, verify geometry by applicable method and trend comparable readings.",
+          "Noter sol et nettoyage, vérifier géométrie selon méthode et suivre mesures comparables."
+        ]
+      }
+    ],
+    "outcome": [
+      "Registre condições de solo e limpeza, confirme a geometria pelo método aplicável e acompanhe novas medições comparáveis.",
+      "Record soil and cleaning conditions, verify geometry by applicable method and trend comparable readings.",
+      "Noter sol et nettoyage, vérifier géométrie selon méthode et suivre mesures comparables."
+    ]
+  },
+  {
+    "id": 4,
+    "mode": "hook",
+    "title": [
+      "Troca parcial ou conjunto",
+      "Partial or matched replacement",
+      "Remplacement partiel ou ensemble"
+    ],
+    "observation": [
+      "Há duas alternativas e critérios de reutilização não confirmados.",
+      "Two alternatives, reuse criteria unverified.",
+      "Deux options, critères de réutilisation non confirmés."
+    ],
+    "steps": [
+      {
+        "question": [
+          "Qual é a primeira decisão defensável?",
+          "What is the first defensible decision?",
+          "Quelle première décision est défendable?"
+        ],
+        "options": [
+          [
+            "Avaliar integridade, compatibilidade e admissibilidade técnica primeiro.",
+            "Assess integrity, compatibility and technical admissibility first.",
+            "Évaluer intégrité, compatibilité et admissibilité technique d’abord."
+          ],
+          [
+            "Escolher menor preço.",
+            "Choose lowest price.",
+            "Choisir prix minimal."
+          ],
+          [
+            "Presumir compatibilidade.",
+            "Assume compatibility.",
+            "Présumer compatibilité."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "O custo deve ser comparado somente entre alternativas tecnicamente admissíveis.",
+          "Compare costs only among technically admissible alternatives.",
+          "Comparer les coûts seulement entre options techniquement admissibles."
+        ]
+      },
+      {
+        "question": [
+          "As duas alternativas foram consideradas admissíveis.",
+          "Both alternatives found admissible.",
+          "Deux options jugées admissibles."
+        ],
+        "options": [
+          [
+            "Comparar custo direto e parada por hora produtiva, com sensibilidade.",
+            "Compare direct and downtime cost per productive hour with sensitivity.",
+            "Comparer coûts directs et arrêt par heure productive avec sensibilité."
+          ],
+          [
+            "Comparar só preço de peças.",
+            "Compare parts price only.",
+            "Comparer prix des pièces seul."
+          ],
+          [
+            "Comparar só quantidade de peças.",
+            "Compare part count only.",
+            "Comparer nombre de pièces seul."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Compare custo por hora produtiva e teste sensibilidade à vida esperada e ao custo de parada; economia não autoriza reutilização.",
+          "Compare cost per productive hour and sensitivity to service life and downtime cost; savings do not authorize reuse.",
+          "Comparer coût par heure productive et sensibilité à durée de service et coût d’arrêt; l’économie n’autorise pas la réutilisation."
+        ]
+      }
+    ],
+    "outcome": [
+      "Compare custo por hora produtiva e teste sensibilidade à vida esperada e ao custo de parada; economia não autoriza reutilização.",
+      "Compare cost per productive hour and sensitivity to service life and downtime cost; savings do not authorize reuse.",
+      "Comparer coût par heure productive et sensibilité à durée de service et coût d’arrêt; l’économie n’autorise pas la réutilisation."
+    ]
+  },
+  {
+    "id": 5,
+    "mode": "sag",
+    "title": [
+      "Graxa junto à roda-guia",
+      "Grease near idler",
+      "Graisse près de roue folle"
+    ],
+    "observation": [
+      "Vestígio de graxa e registros de flecha não comparáveis.",
+      "Grease trace and non-comparable sag readings.",
+      "Trace de graisse et relevés de flèche non comparables."
+    ],
+    "steps": [
+      {
+        "question": [
+          "Qual é a primeira decisão defensável?",
+          "What is the first defensible decision?",
+          "Quelle première décision est défendable?"
+        ],
+        "options": [
+          [
+            "Investigar origem, arquitetura e método.",
+            "Investigate source, arrangement and method.",
+            "Investiguer origine, montage et méthode."
+          ],
+          [
+            "Declarar vedação rompida.",
+            "Declare seal failed.",
+            "Déclarer joint rompu."
+          ],
+          [
+            "Presumir mola descarregada.",
+            "Assume spring unloaded.",
+            "Présumer ressort déchargé."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Vestígios de fluido não confirmam origem nem ausência de energia armazenada.",
+          "Fluid traces establish neither source nor absence of stored energy.",
+          "Les traces de fluide ne prouvent ni origine ni absence d’énergie stockée."
+        ]
+      },
+      {
+        "question": [
+          "A origem do fluido permanece incerta.",
+          "Fluid source remains uncertain.",
+          "Origine du fluide incertaine."
+        ],
+        "options": [
+          [
+            "Documentar externamente e solicitar avaliação qualificada.",
+            "Document externally and request qualified assessment.",
+            "Documenter extérieurement et demander évaluation qualifiée."
+          ],
+          [
+            "Abrir conexão para testar pressão.",
+            "Open connection to test pressure.",
+            "Ouvrir raccord pour tester pression."
+          ],
+          [
+            "Reapertar conexão pressurizada.",
+            "Retighten pressurized connection.",
+            "Resserrer raccord sous pression."
+          ]
+        ],
+        "answer": 0,
+        "feedback": [
+          "Inspeção externa não autoriza intervenção. Solicite confirmação qualificada da origem e controles específicos de energia.",
+          "External inspection does not authorize intervention. Request qualified source verification and specific energy controls.",
+          "L’inspection externe n’autorise pas l’intervention. Demander confirmation qualifiée de l’origine et contrôles spécifiques des énergies."
+        ]
+      }
+    ],
+    "outcome": [
+      "Inspeção externa não autoriza intervenção. Solicite confirmação qualificada da origem e controles específicos de energia.",
+      "External inspection does not authorize intervention. Request qualified source verification and specific energy controls.",
+      "L’inspection externe n’autorise pas l’intervention. Demander confirmation qualifiée de l’origine et contrôles spécifiques des énergies."
+    ]
+  }
+]
