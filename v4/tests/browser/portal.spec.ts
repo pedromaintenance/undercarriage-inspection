@@ -26,8 +26,9 @@ test('quiz and mobile reading',async({page})=>{
  await page.locator('.option input').first().check()
  await expect(page.locator('.question-nav button').first()).toHaveClass(/answered/)
  await page.goto('/?lang=pt-BR#/lessons')
- await page.getByRole('button',{name:'Leitura',exact:true}).click()
  await expect(page.locator('.reading-slide')).toBeVisible()
+ await page.getByRole('button',{name:'Apresentação',exact:true}).click()
+ await expect(page.locator('.deck-reveal')).toBeVisible()
 })
 
 for(const lang of ['pt-BR','en-CA','fr-CA']) {
@@ -181,10 +182,9 @@ test('beta 2 offline lazy routes and multilingual navigation',async({page,contex
 for(const lang of ['pt-BR','en-CA','fr-CA'])test('rc1 mobile reading all lessons '+lang,async({page})=>{
  await page.setViewportSize({width:390,height:844})
  await page.goto('/?lang='+lang+'#/lessons')
- const readingLabels={'pt-BR':'Leitura','en-CA':'Reading','fr-CA':'Lecture'}
  for(let lesson=0;lesson<20;lesson++){
-  await page.getByTestId('lesson-'+lesson).click()
-  await page.getByRole('button',{name:readingLabels[lang as keyof typeof readingLabels],exact:true}).click()
+  await page.getByTestId('mobile-lesson').selectOption(String(lesson))
+  await expect(page.locator('.reading-slide')).toBeVisible()
   const select=page.locator('.deck-toolbar select')
   const n=await select.locator('option').count()
   for(const i of [0,Math.floor(n/2),n-1]){

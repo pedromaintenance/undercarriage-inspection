@@ -83,3 +83,6 @@ Resume the last visited lesson, with its saved slide position and shareable less
 
 ## 4.0.1-dev.3
 Technical search: 340 entries per locale (20 lessons, 250 slides, 12 atlas cards, 24 worked cases and 34 glossary terms), accent-insensitive keyword matching, category filters, local-only index, precise lesson/slide and library-item links. Glossary terms searchable in all three languages. Assessment answer keys and hidden case solutions excluded; no question bank or laboratory internals indexed. No technical content changes. See CHANGELOG-4.0.1.md.
+
+## 4.0.1-dev.4
+Mobile-first usability: expandable navigation, compact lesson picker, automatic portrait reading, full-width text and compact landscape fullscreen. User feedback from physical Android device motivated this change. Desktop layout remains available; see CHANGELOG-4.0.1.md. No new dependencies or production deployment.
