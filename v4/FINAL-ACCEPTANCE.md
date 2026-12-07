@@ -25,3 +25,6 @@ Version promoted to 4.0.0 in source on v4-next only. Production remains unchange
 For device acceptance: use fictional asset data; save a record, export JSON, close and reopen, import the same JSON, confirm no duplicate, disconnect network after cache confirmation, open an unvisited lesson, restore network and verify update prompt when a new build is available. Test touch and portrait/landscape. Never clear local records as part of normal acceptance.
 
 No curriculum expansion, new OEM limits, physical model certification or operational authorization. No production deployment in this cycle.
+
+## Reproducibility follow-up
+4.0.0 CI passed at 066b4bf (run 47764172085), 31/31 browser tests. Package ZIP verified; lock artifact 16035637542 contains a 236,225-byte npm v3 lock with 439 package entries, root version 4.0.0, registry.npmjs.org resolved URLs. SHA-256 7ac1453fe5a3dbbe0d8df55ab3a6c65e4e9d38181d74cbd58cdebdffd5105ba9. CI bootstrap recovers this exact lock with checksum verification, then runs npm ci. Production requires a tracked lock; do not dispatch until it is committed and CI passes. No claim of physical or independent technical acceptance.

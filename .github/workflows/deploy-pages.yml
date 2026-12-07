@@ -31,7 +31,7 @@ jobs:
         working-directory: v4
         run: |
           node -e "if (require('./package.json').version !== '4.0.0') throw Error('Expected release version 4.0.0')"
-          npm install --no-audit --no-fund
+          npm ci --no-audit --no-fund
           npm run validate
           npm run build
           npx playwright install --with-deps chromium
