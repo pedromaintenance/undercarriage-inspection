@@ -1,4 +1,4 @@
-# TrackLab 4.0 — alpha 3
+# TrackLab 4.0 — alpha 4
 Exclusively steel-track undercarriage engineering. Branch v4-next; no production deployment.
  
 ## Run
@@ -23,3 +23,6 @@ Eight didactic labs: ground pressure, tangential force, pitch, wear forecast, ch
 
 ## Alpha 3 — Component engineering
 Five additional trilingual lessons (35 slides, 30 questions and five fictional cases): chains and rails; pins, bushings and seals; shoes and fasteners; sprockets and engagement; rollers and idlers. Existing slides and questions retained; reused conceptual diagrams are illustrative, not OEM drawings. Original 24-question final kept; integrated exam samples 24 questions with at least one from each of 13 topics. New topic tests require 5/6 plus critical items. Previous v4 exam scores migrate from keys 8/9 to 100/101. Source guidance is public Caterpillar material linked in the technical library; exact limits and procedures remain serial-specific. Alpha 2 browser tests identified horizontal overflow at 390px; alpha 3 addresses intrinsic grid sizing and retains the mobile regression assertion. CI required before production deployment.
+
+## Alpha 4 mechanical studio
+Six original procedural Three.js assemblies: conventional pin/bushing, illustrative sprocket and arc, conceptual roller cutaway, mechanical recoil, two-roller bogie and cast track pad. Orbit/zoom, part selection, isolation, exploded views, qualitative motion (except cast pad) and one identification exercise per model. Colours encode functions, not metallurgy. No model depicts OEM geometry, fits, dimensions, torque, pressure or a service procedure. Three.js is loaded asynchronously when the atlas is opened; 2D/text fallback and explicit GPU resource disposal provided. CI uses Chromium software WebGL and tests model changes, fallback and mobile layout. Docs: https://threejs.org/docs/pages/OrbitControls.html and https://threejs.org/manual/pages/how-to-dispose-of-objects.html.

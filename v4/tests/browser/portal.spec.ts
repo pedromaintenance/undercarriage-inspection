@@ -53,3 +53,21 @@ for(const lang of ['pt-BR','en-CA','fr-CA']) {
 }
 
 test('component curriculum and full mock exam',async({page})=>{await page.goto('/?lang=pt-BR#/lessons?lesson=12');await expect(page.getByTestId('lesson-12')).toHaveClass(/active/);await expect(page.locator('.deck-toolbar select option')).toHaveCount(7);await page.goto('/?lang=pt-BR#/tests?topic=12');await expect(page.locator('.question-nav button')).toHaveCount(6);await page.locator('main select').first().selectOption('100');await expect(page.locator('.question-nav button')).toHaveCount(24);await page.locator('main select').first().selectOption('101');await expect(page.locator('.question-nav button')).toHaveCount(24)})
+
+test('interactive mechanical atlas and visual exercise',async({page})=>{
+ await page.setViewportSize({width:1280,height:900});await page.goto('/?lang=pt-BR#/atlas')
+ await expect(page.getByTestId('mechanical-viewport')).toHaveAttribute('data-status','ready',{timeout:20000})
+ for(const id of ['joint','sprocket','roller','recoil','bogie','pad']){
+  await page.getByTestId('model-'+id).click()
+  await expect(page.getByTestId('mechanical-viewport')).toHaveAttribute('data-status','ready',{timeout:20000})
+  await expect(page.getByTestId('mechanical-viewport').locator('canvas')).toBeVisible()
+  const p=page.locator('[data-testid^="part-"]').first();await p.click();await expect(page.getByTestId('part-detail')).toBeVisible()
+  await page.getByTestId('explode').fill('0.65')
+ }
+ await page.getByTestId('model-joint').click();await page.getByTestId('visual-quiz').click();await page.getByTestId('part-pin').click();await expect(page.getByTestId('visual-result')).toContainText('Revise');await page.getByTestId('part-bush').click();await expect(page.getByTestId('visual-result')).toHaveText('Correto.')
+ await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+})
+test('atlas fallback without WebGL',async({page})=>{
+ await page.addInitScript(()=>{const original=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(type:string,...args:any[]){if(type==='webgl2'||type==='webgl'||type==='experimental-webgl')return null;return (original as any).call(this,type,...args)} as typeof original})
+ await page.goto('/?lang=fr-CA#/atlas');await expect(page.getByTestId('mechanical-viewport')).toHaveAttribute('data-status','unavailable');await expect(page.getByTestId('part-pin')).toBeVisible();await page.getByTestId('part-pin').click();await expect(page.getByTestId('part-detail')).toBeVisible()
+})
