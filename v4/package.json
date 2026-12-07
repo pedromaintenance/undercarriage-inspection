@@ -1,13 +1,13 @@
 {
   "name": "tracklab-v4",
-  "version": "4.0.1-dev.2",
+  "version": "4.0.1-dev.3",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
-    "validate": "node tests/content.mjs && node --experimental-strip-types tests/engineering.mjs && node --experimental-strip-types tests/field.mjs && node --experimental-strip-types tests/practice.mjs && node --experimental-strip-types tests/learning.mjs && node --experimental-strip-types tests/geometry.mjs && node --experimental-strip-types tests/progress.mjs",
+    "validate": "node tests/content.mjs && node --experimental-strip-types tests/engineering.mjs && node --experimental-strip-types tests/field.mjs && node --experimental-strip-types tests/practice.mjs && node --experimental-strip-types tests/learning.mjs && node --experimental-strip-types tests/geometry.mjs && node --experimental-strip-types tests/progress.mjs && node --experimental-strip-types tests/search.mjs",
     "test": "npm run prepare:pages && playwright test",
     "prepare:pages": "node tests/prepare-pages.mjs"
   },

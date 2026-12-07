@@ -31,3 +31,14 @@
 /* RC2: keep the presentation surround in the same dark palette as the slide. */
 .deck-host:fullscreen,.reveal.deck-reveal{background:#0B0F14!important}
 .reveal.deck-reveal .backgrounds{background:transparent!important}
+
+/* Dev.3: technical search, responsive results and filters */
+.search-box input{width:100%;font-size:1.1rem}
+.search-filters{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}
+.search-filters button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.search-results{display:grid;gap:9px;margin:16px 0}
+.search-result{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:inherit;overflow-wrap:anywhere}
+.search-result h2{font-size:1.1rem;margin:7px 0;color:var(--gold)}
+.search-result p{margin:5px 0;font-size:.92rem}
+.search-result:hover{border-color:var(--gold)}
+.search-result .eyebrow{letter-spacing:.07em}
