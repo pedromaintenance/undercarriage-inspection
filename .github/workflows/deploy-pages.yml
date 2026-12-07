@@ -56,7 +56,7 @@ jobs:
       - name: Checkout exact mobile candidate
         uses: actions/checkout@v4
         with:
-          ref: '2faac108cd0d66dc9545ef7f3938088a45fb6fb5'
+          ref: '961452d75f600c81c01754e5c9fb7088cfa17ab3'
           path: _mobile
       - name: Setup Node for mobile candidate
         uses: actions/setup-node@v4
@@ -77,11 +77,14 @@ jobs:
           name: mobile-preview-evidence
           path: _mobile/v4/test-results/
           if-no-files-found: ignore
-      - name: Stage official 4.0.0 and separately qualified mobile preview
+      - name: Stage owner-authorized mobile version at official root and preview
         run: |
           mkdir -p _site/preview
-          cp -a _preview/. _site/
+          cp -a _mobile/v4/pages-candidate/. _site/
           cp -a _mobile/v4/pages-candidate/. _site/preview/
+          # Keep old hashed assets available during service-worker transition.
+          cp -an _preview/assets/. _site/assets/
+          cp -an _preview/assets/. _site/preview/assets/
           cmp index.html _site/legacy.html
           cmp index.html _site/preview/legacy.html
           touch _site/.nojekyll
@@ -89,8 +92,8 @@ jobs:
           test -f _site/preview/sw.js
           test -f _site/preview/manifest.webmanifest
           test -f _site/preview/legacy.html
-          printf '%s\n' '{"version":"4.0.1-dev.5","status":"mobile-preview","source":"2faac108cd0d66dc9545ef7f3938088a45fb6fb5"}' > _site/preview/release.json
-          printf '%s\n' '{"version":"4.0.0","status":"educational-release","source":"f1d85fea7c05a9a52dffe18dc157f7c1b63f3304","validationRun":47765476872}' > _site/release.json
+          printf '%s\n' '{"version":"4.0.1-dev.5","status":"mobile-preview","source":"961452d75f600c81c01754e5c9fb7088cfa17ab3"}' > _site/preview/release.json
+          printf '%s\n' '{"version":"4.0.1-dev.5","status":"mobile-test-release","source":"961452d75f600c81c01754e5c9fb7088cfa17ab3"}' > _site/release.json
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -104,15 +107,15 @@ jobs:
         run: |
           base="${SITE%/}"
           curl --fail --location --retry 8 --retry-delay 5 --retry-all-errors "$base/preview/release.json" -o /tmp/tracklab-release.json
-          grep -F '2faac108cd0d66dc9545ef7f3938088a45fb6fb5' /tmp/tracklab-release.json
+          grep -F '961452d75f600c81c01754e5c9fb7088cfa17ab3' /tmp/tracklab-release.json
           grep -F '"status":"mobile-preview"' /tmp/tracklab-release.json
           curl --fail --location --retry 4 --retry-all-errors "$base/preview/" -o /tmp/tracklab-preview.html
           cmp _site/preview/index.html /tmp/tracklab-preview.html
           curl --fail --location --retry 4 --retry-all-errors "$base/preview/sw.js" -o /tmp/tracklab-preview-sw.js
           cmp _site/preview/sw.js /tmp/tracklab-preview-sw.js
           curl --fail --location --retry 8 --retry-delay 5 --retry-all-errors "$base/release.json" -o /tmp/tracklab-official.json
-          grep -F '"status":"educational-release"' /tmp/tracklab-official.json
-          grep -F 'f1d85fea7c05a9a52dffe18dc157f7c1b63f3304' /tmp/tracklab-official.json
+          grep -F '"status":"mobile-test-release"' /tmp/tracklab-official.json
+          grep -F '961452d75f600c81c01754e5c9fb7088cfa17ab3' /tmp/tracklab-official.json
           curl --fail --location --retry 4 --retry-all-errors "$base/" -o /tmp/tracklab-official.html
           cmp _site/index.html /tmp/tracklab-official.html
           curl --fail --location --retry 4 --retry-all-errors "$base/legacy.html" -o /tmp/tracklab-legacy.html
