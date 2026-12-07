@@ -74,3 +74,6 @@ RC2 passed 31/31 browser checks and package budgets. The proposed main workflow 
 
 ## 4.0.0 — version promotion (not deployed)
 Release-preparation CI passed 31/31. Source version promoted to 4.0.0; final deployment guard and educational disclaimer added. See FINAL-ACCEPTANCE.md for open acceptance gates. Generated npm lockfile retained as CI evidence. No production deployment or certification.
+
+## 4.0.1 development cycle 1
+Public preview is pinned to tested 4.0.0 checkpoint f1d85fe at https://pedromaintenance.github.io/undercarriage-inspection/preview/; no preview deployment from this maintenance branch. New schema validation for local learning progress preserves valid records and safely filters invalid ones; positions are clamped to existing slides. Nested preview scope and malformed storage regressions added. No curriculum, IndexedDB schema or storage key changes. The new CI must pass before promotion.

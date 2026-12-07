@@ -5,7 +5,7 @@ test('RC2 Pages subpath online and offline',async({page,context})=>{
  await page.goto(base+'?lang=fr-CA#/lessons?lesson=15')
  await expect(page.getByTestId('lesson-15')).toHaveClass(/active/)
  await expect(page.locator('html')).toHaveAttribute('lang','fr-CA')
- await expect(page.locator('aside .eyebrow')).toHaveText('TRACKLAB 4.0.0')
+ await expect(page.locator('aside .eyebrow')).toHaveText('TRACKLAB 4.0.1-dev.1')
  await expect(page.locator('footer')).toContainText('ni certification professionnelle ni autorisation')
  await page.evaluate(async()=>{await navigator.serviceWorker.ready})
  await expect.poll(()=>page.evaluate(()=>navigator.serviceWorker.controller?.scriptURL),{timeout:30000}).toBe(base+'sw.js')
@@ -35,4 +35,34 @@ test('RC2 dashboard progress names and touch navigation',async({browser})=>{
  await expect(page.getByTestId('practice-select')).toBeVisible()
  await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
  }finally{await context.close()}
+})
+
+test('4.0.1 nested public preview isolates service-worker scope',async({page,context})=>{
+ const preview=base+'preview/'
+ await page.goto(preview+'?lang=pt-BR#/lessons?lesson=15')
+ await expect(page.getByTestId('lesson-15')).toHaveClass(/active/)
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready})
+ await expect.poll(()=>page.evaluate(()=>navigator.serviceWorker.controller?.scriptURL),{timeout:30000}).toBe(preview+'sw.js')
+ expect(await page.evaluate(async()=> (await navigator.serviceWorker.ready).scope)).toBe(preview)
+ await context.setOffline(true)
+ await page.goto(preview+'?lang=pt-BR#/labs')
+ await expect(page.getByTestId('lab-pressure')).toBeVisible()
+ await context.setOffline(false)
+ await page.goto(base+'legacy.html')
+ expect(await page.evaluate(()=>navigator.serviceWorker.controller)).toBeNull()
+})
+test('4.0.1 malformed local progress does not break portal',async({page})=>{
+ await page.addInitScript(()=>{
+  if(sessionStorage.getItem('seed'))return
+  sessionStorage.setItem('seed','1')
+  localStorage.setItem('pm.tracklab.v4.completed',JSON.stringify([0,0,999,'2']))
+  localStorage.setItem('pm.tracklab.v4.scores.v3',JSON.stringify({'0':null,'1':{best:8,total:10,attempts:2,passed:true}}))
+  localStorage.setItem('pm.tracklab.v4.positions',JSON.stringify({'0':999,'1':'wrong'}))
+ })
+ await page.goto(base+'?lang=pt-BR#/')
+ await expect(page.locator('.stats strong').first()).toHaveText('1 / 20')
+ await page.goto(base+'?lang=pt-BR#/lessons?lesson=0')
+ await expect(page.getByTestId('slide-index')).toHaveText('15 / 15')
+ await page.getByRole('button',{name:'Anterior'}).click()
+ await expect(page.getByTestId('slide-index')).toHaveText('14 / 15')
 })

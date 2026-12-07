@@ -10,7 +10,9 @@ createServer(async(req,res)=>{
  const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname)
  if(pathname===prefix.slice(0,-1)){res.writeHead(308,{Location:prefix});res.end();return}
  if(!pathname.startsWith(prefix)){res.writeHead(404);res.end('outside candidate');return}
- const path=resolve(root,pathname.slice(prefix.length)||'index.html')
+ const relative=pathname.slice(prefix.length)
+ const asset=relative.startsWith('preview/')?relative.slice('preview/'.length):relative
+ const path=resolve(root,asset||'index.html')
  if(!path.startsWith(resolve(root)+sep)||!(await stat(path)).isFile())throw Error('not found')
  res.writeHead(200,{'Content-Type':mime[extname(path)]||'application/octet-stream','Cache-Control':'no-cache'})
  res.end(await readFile(path))
