@@ -1,12 +1,12 @@
 # Pages release and rollback procedure
-Status: proposed workflow on v4-next, not deployed. RC2 accepted by automated CI only. Previous main SHA: b3be1446f63781a446b4d70d5afc3dd9e4991901.
+Status: proposed workflow on v4-next, not deployed. RC2 and release preparation accepted by automated CI only; source version 4.0.0 pending exact-head CI and human acceptance. Previous main SHA: b3be1446f63781a446b4d70d5afc3dd9e4991901.
 ## Before release
 - Record qualified technical and language acceptance, physical-device testing, and approval in the release PR; do not represent automated tests as OEM approval.
 - Export any existing field JSON and retain the old portal data. Storage is origin-scoped, not automatically migrated. Never clear site data as part of normal deployment.
-- Promote the candidate version to 4.0.0 and update the visible version label; verify the exact new head CI.
+- Verify the 4.0.0 source version and exact new head CI.
 - Merge reviewed PR to main. The proposed workflow does not deploy on merge; dispatch Deploy TrackLab to GitHub Pages on main with target=v4.
 ## Workflow
-For v4: install, validate, build, install Chromium, run complete browser suite (including preparation and project-subpath checks), upload the exact tested pages-candidate directory, then deploy using Pages environment. For legacy: stage original root index.html and legacy.html with .nojekyll. No v4 validation is required to restore legacy. Main-only guard applies to both modes. No force-push. Dependency resolution is currently npm install (no tracked lockfile); build and tests execute in the same run as upload. Pinning dependency lock is recommended before release.
+For v4: install, validate, build, install Chromium, run complete browser suite (including preparation and project-subpath checks), upload the exact tested pages-candidate directory, then deploy using Pages environment. For legacy: stage original root index.html and legacy.html with .nojekyll. No v4 validation is required to restore legacy. Main-only guard applies to both modes. No force-push. Dependency resolution is currently npm install (no tracked lockfile); build and tests execute in the same run as upload. The generated lockfile is retained as a CI artifact; tracking it and using npm ci remain recommended. The v4 dispatch checks version 4.0.0 before building.
 ## Post-deployment
 Open the actual HTTPS Pages URL on desktop and a physical phone. Verify home, languages, lessons, labs, atlas, practice, field backup/restore with fictional data, legacy, offline after first online load and update prompt. Record exact deployed SHA and run URL. No certification or machine operating authorization.
 ## Rollback

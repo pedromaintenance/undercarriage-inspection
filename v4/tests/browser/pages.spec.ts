@@ -5,6 +5,8 @@ test('RC2 Pages subpath online and offline',async({page,context})=>{
  await page.goto(base+'?lang=fr-CA#/lessons?lesson=15')
  await expect(page.getByTestId('lesson-15')).toHaveClass(/active/)
  await expect(page.locator('html')).toHaveAttribute('lang','fr-CA')
+ await expect(page.locator('aside .eyebrow')).toHaveText('TRACKLAB 4.0.0')
+ await expect(page.locator('footer')).toContainText('ni certification professionnelle ni autorisation')
  await page.evaluate(async()=>{await navigator.serviceWorker.ready})
  await expect.poll(()=>page.evaluate(()=>navigator.serviceWorker.controller?.scriptURL),{timeout:30000}).toBe(base+'sw.js')
  expect(await page.evaluate(async()=> (await navigator.serviceWorker.ready).scope)).toBe(base)

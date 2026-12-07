@@ -26,3 +26,5 @@ RC 1: Beta 2 build and 24/25 browser checks passed; initial offline controller c
 RC1 CI passed 29/29; RC2 includes staged Pages tests and artifact packaging. See AUDIT-RC2.md and PAGES-RELEASE.md. Production workflow remains unchanged until approval.
 
 Final preparation: RC2 CI passed 31/31. See FINAL-ACCEPTANCE.md for remaining gates. The proposed deployment workflow is manual-only and not executed on v4-next.
+
+4.0.0 source version is now prepared; acceptance and production deployment remain pending. See FINAL-ACCEPTANCE.md for current status rather than historical RC checklist headings.

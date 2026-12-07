@@ -1,14 +1,27 @@
-# TrackLab 4.0 final acceptance — 2026-12-07
-Automated baseline: RC2 a1a6524f1a1d96ffb00e06f481d82da565a3c1be, CI https://github.com/pedromaintenance/undercarriage-inspection/actions/runs/47760987615. 31/31 browser checks, validation and build success; 4,844,330 bytes distribution, 303,412 bytes main JS gzip; 82 precache entries.
-## Visual sample reviewed
-Artifact 16033903923: 49 PNGs, six exploded atlas views, three fullscreen uncertainty slides (PT/EN/FR), 20 PT-BR midpoint reading views, 20 PT-BR exercise reading views. The fullscreen surround is dark; no obvious horizontal clipping in reviewed sample. Some dense text requires vertical scrolling. Not an exhaustive review of all slides or actual devices.
-## Release status
-- [x] RC2 automated validation and staged Pages path
-- [x] Review available 49 screenshot samples
-- [x] Prepare proposed main-only manual deployment and rollback workflow
-- [ ] Independent qualified technical and linguistic acceptance (record reviewer, date, scope, findings)
-- [ ] Real-device acceptance (phone/tablet, touch, offline, update, backups)
-- [ ] Final version bump and exact-head CI, dependency lockfile recommended
-- [ ] Merge reviewed release PR and dispatch production workflow
-- [ ] Live HTTPS smoke test and release record
-Owner has requested the next cycle. This does not establish evidence of independent technical or physical-device acceptance. RC2 remains designated a candidate until these gates are fulfilled. No OEM limits, no changes to curricular content or local record schema.
+# TrackLab 4.0.0 release acceptance — 2026-12-07
+
+## Verified evidence
+- RC2 baseline: a1a6524f1a1d96ffb00e06f481d82da565a3c1be; CI https://github.com/pedromaintenance/undercarriage-inspection/actions/runs/47760987615; 31/31 browser checks.
+- Release-preparation baseline: febecbbd08e9daa0a03a9dabd29c66d8395a0fc0; CI https://github.com/pedromaintenance/undercarriage-inspection/actions/runs/47762106190; 31/31 browser checks, build and validation passed. Distribution 4,844,330 bytes, entry gzip 303,412 bytes.
+- Candidate ZIP artifact 16033863126 downloaded, 83 entries, ZIP CRC integrity check passed. Local Chromium smoke test was blocked by environment policy (ERR_BLOCKED_BY_ADMINISTRATOR); not counted as a pass or product defect. npm registry access from local environment failed DNS resolution; no lockfile was fabricated.
+- 49 visual samples reviewed in RC2 (see AUDIT-RC2.md); not exhaustive technical review.
+
+## This cycle
+Version promoted to 4.0.0 in source on v4-next only. Production remains unchanged. The version string identifies software, not certification or technical acceptance. Added explicit educational-use warning in all three languages and an exact-version guard to proposed v4 deployment. CI now retains generated npm lockfile as build evidence (not yet tracked or used via npm ci).
+
+## Acceptance checklist — record in PR #1
+| Gate | Status | Evidence / responsible |
+|---|---|---|
+| RC2 and preparation CI | PASS | Above runs |
+| Sample visual inspection | PASS (sample) | AUDIT-RC2.md |
+| 4.0.0 exact-head CI | Pending | New run |
+| Technical review of course and calculations | Pending | Qualified reviewer: record scope, findings, date and disposition |
+| PT-BR / EN-CA / FR-CA linguistic review | Pending | Reviewer: record scope and findings |
+| Actual phone/tablet | Pending | Device/OS/browser, touch, slide reading, WebGL fallback, offline and backup |
+| Owner release acceptance | Pending | Record decision explicitly; do not imply OEM endorsement |
+| Merge and manual Pages deployment | Pending | Reviewed PR and run URL |
+| Live HTTPS smoke test | Pending | Verify public URL, language, all main routes, offline and legacy access |
+
+For device acceptance: use fictional asset data; save a record, export JSON, close and reopen, import the same JSON, confirm no duplicate, disconnect network after cache confirmation, open an unvisited lesson, restore network and verify update prompt when a new build is available. Test touch and portrait/landscape. Never clear local records as part of normal acceptance.
+
+No curriculum expansion, new OEM limits, physical model certification or operational authorization. No production deployment in this cycle.

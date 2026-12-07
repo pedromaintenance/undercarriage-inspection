@@ -71,3 +71,6 @@ RC1 passed all 29 browser tests. RC2 adds a staged Pages package (no deployment)
 
 ## 4.0 — final release preparation
 RC2 passed 31/31 browser checks and package budgets. The proposed main workflow is manual-only, validates/builds/tests before uploading the same package, and supports legacy rollback. The release candidate designation remains until acceptance. See [FINAL-ACCEPTANCE.md](FINAL-ACCEPTANCE.md). No production deployment.
+
+## 4.0.0 — version promotion (not deployed)
+Release-preparation CI passed 31/31. Source version promoted to 4.0.0; final deployment guard and educational disclaimer added. See FINAL-ACCEPTANCE.md for open acceptance gates. Generated npm lockfile retained as CI evidence. No production deployment or certification.

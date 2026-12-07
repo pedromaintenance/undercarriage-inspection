@@ -30,11 +30,19 @@ jobs:
         if: inputs.target == 'v4'
         working-directory: v4
         run: |
+          node -e "if (require('./package.json').version !== '4.0.0') throw Error('Expected release version 4.0.0')"
           npm install --no-audit --no-fund
           npm run validate
           npm run build
           npx playwright install --with-deps chromium
           npm test
+      - name: Save resolved dependencies
+        if: inputs.target == 'v4'
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-resolved-dependencies
+          path: v4/package-lock.json
+          if-no-files-found: error
       - name: Stage validated v4
         if: inputs.target == 'v4'
         run: |

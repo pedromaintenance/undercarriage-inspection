@@ -18,6 +18,11 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tracklab-v4-resolved-dependencies
+          path: v4/package-lock.json
+          if-no-files-found: error
       - run: npm run validate
       - run: npm run build
       - run: npm run prepare:pages
