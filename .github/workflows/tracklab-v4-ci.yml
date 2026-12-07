@@ -20,6 +20,12 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm run validate
       - run: npm run build
+      - run: npm run prepare:pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tracklab-v4-pages-candidate
+          path: v4/pages-candidate/
+          include-hidden-files: true
       - uses: actions/upload-artifact@v4
         with:
           name: tracklab-v4-preview

@@ -65,3 +65,6 @@ Beta 1 release preparation: see [release checklist](RELEASE-BETA.md). Route-leve
 
 ## RC 1 — qualification candidate
 Beta 2 CI: 24/25 browser checks passed; offline controller initialization failed. RC 1 addresses first-activation control, conceptual joint kinematics and invalid locale handling, adds geometry and mobile reading regression tests. See [audit record](AUDIT-RC1.md). No production deployment.
+
+## RC 2 — release packaging and acceptance
+RC1 passed all 29 browser tests. RC2 adds a staged Pages package (no deployment), subpath and service-worker scope tests, build-size guardrails, named dashboard progress bars, direct practice navigation, dark fullscreen surround and more representative visual evidence. See [AUDIT-RC2.md](AUDIT-RC2.md) and [PAGES-RELEASE.md](PAGES-RELEASE.md).

@@ -1,4 +1,4 @@
-# TrackLab 4.0 RC 1 — release checklist
+# TrackLab 4.0 RC 2 — release checklist
 
 Status: development candidate on v4-next, not yet deployed to main.
 Scope: independent undercarriage training (steel tracks) in PT-BR, EN-CA, FR-CA.
@@ -22,3 +22,5 @@ Local records only, no accounts or server synchronization; browser storage may b
 The Three.js viewport skips rendering while offscreen or in a hidden document; pausing retains the current illustrative pose, reset restores it. Slide arrow keys are handled once by the deck when it has focus. Verify user acceptance with keyboard, mouse and touch.
 
 RC 1: Beta 2 build and 24/25 browser checks passed; initial offline controller check failed. See AUDIT-RC1.md. RC designation is a candidate only; no deployment or independent approval.
+
+RC1 CI passed 29/29; RC2 includes staged Pages tests and artifact packaging. See AUDIT-RC2.md and PAGES-RELEASE.md. Production workflow remains unchanged until approval.

@@ -27,3 +27,7 @@
 
 /* Beta accessibility and presentation safety */
 .skip-link{position:fixed;top:8px;left:8px;z-index:10000;transform:translateY(-160%);background:#D4AF37;color:#0B0F14;font-weight:750}.skip-link:focus{transform:translateY(0)}main:focus{outline:none}textarea:focus-visible{outline:3px solid #F6D365;outline-offset:3px}.deck-host:fullscreen{margin:0;width:100%;height:100%;overflow:auto}.deck-host:fullscreen .reading-slide{overflow:auto;min-height:0;flex:1}.deck-toolbar>*{min-width:0}.deck-toolbar button{white-space:normal}.deck-host:fullscreen .deck-toolbar{flex-shrink:0}.deck-art svg text,.reading-art svg text{font-family:Arial,sans-serif}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0.01ms!important;animation-duration:0.01ms!important}}
+
+/* RC2: keep the presentation surround in the same dark palette as the slide. */
+.deck-host:fullscreen,.reveal.deck-reveal{background:#0B0F14!important}
+.reveal.deck-reveal .backgrounds{background:transparent!important}

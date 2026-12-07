@@ -135,6 +135,8 @@ for(const lang of ['pt-BR','en-CA','fr-CA'])test('beta fullscreen and keyboard '
  const active=page.locator('.deck-reveal .slides section.present');await expect(active).toBeVisible()
  const select=page.locator('.deck-toolbar select');const n=await select.locator('option').count()
  for(let i=0;i<n;i++){await select.selectOption(String(i));await expect.poll(()=>active.locator('.deck-inner').getAttribute('data-fit')).not.toBeNull();await expect.poll(()=>active.evaluate(e=>{const box=(s:string)=>e.querySelector(s)!.getBoundingClientRect();const h=box('.deck-heading'),r=box('.deck-body'),c=box('.deck-inner'),f=box('.deck-bottom');return h.bottom<=r.top+2&&c.bottom<=r.bottom+2&&c.right<=r.right+2&&r.bottom<=f.top+2})).toBeTruthy()}
+ await expect(page.locator('.deck-reveal')).toHaveCSS('background-color','rgb(11, 15, 20)')
+ await select.selectOption('4');await expect.poll(()=>active.locator('.deck-inner').getAttribute('data-fit')).not.toBeNull()
  await page.locator('.deck-reveal').screenshot({path:'test-results/fullscreen-'+lang+'.png'})
  await page.evaluate(()=>document.exitFullscreen());await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement)).toBeFalsy()
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
@@ -185,10 +187,11 @@ for(const lang of ['pt-BR','en-CA','fr-CA'])test('rc1 mobile reading all lessons
   await page.getByRole('button',{name:readingLabels[lang as keyof typeof readingLabels],exact:true}).click()
   const select=page.locator('.deck-toolbar select')
   const n=await select.locator('option').count()
-  for(const i of [0,n-1]){
+  for(const i of [0,Math.floor(n/2),n-1]){
    await select.selectOption(String(i))
    await expect(page.locator('.reading-slide h2')).toBeVisible()
    await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+   if(lang==='pt-BR'&&i===Math.floor(n/2))await page.locator('.reading-slide').screenshot({path:'test-results/mobile-content-'+lesson+'.png'})
   }
   if(lang==='pt-BR')await page.locator('.reading-slide').screenshot({path:'test-results/mobile-lesson-'+lesson+'.png'})
  }
