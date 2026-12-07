@@ -1,0 +1,12 @@
+export const slideMath:Record<string,string>={
+l1s4:'p=\\frac{W}{A},\\quad F_t\\approx\\frac{T}{r}',
+l1s6:'\\frac{800\\ \\mathrm{kN}}{5\\ \\mathrm{m^2}}=160\\ \\mathrm{kPa}',
+l1s9:'p=\\frac{W}{A},\\quad F_t\\approx\\frac{T}{r}',
+l3s3:'P=\\frac{1008}{4}=252\\ \\mathrm{mm}',
+l3s6:'P=\\frac{1260}{5}=252\\ \\mathrm{mm}',
+l3s10:'e=100\\frac{P-P_0}{P_0}',
+l6s2:'r=100\\frac{60-45}{2600-2000}=2.5\\ \\mathrm{pp}/100\\mathrm{h}',
+l6s3:'r_1=2,\\quad r_2=5\\ \\mathrm{pp}/100\\mathrm{h}',
+l6s5:'h_{rest}=\\frac{80-70}{5}\\times100=200\\ \\mathrm{h}',
+l6s6:'m=200-300=-100\\ \\mathrm{h}'
+}

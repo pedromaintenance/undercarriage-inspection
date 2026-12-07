@@ -29,3 +29,25 @@ test('quiz and mobile reading',async({page})=>{
  await page.getByRole('button',{name:'Leitura',exact:true}).click()
  await expect(page.locator('.reading-slide')).toBeVisible()
 })
+
+for(const lang of ['pt-BR','en-CA','fr-CA']) {
+ test('engineering labs '+lang,async({page})=>{
+  await page.setViewportSize({width:1280,height:800});await page.goto('/?lang='+lang+'#/labs')
+  for(const id of ['pressure','traction','pitch','forecast','acceleration','dimension','planning','cost']){
+   await page.getByTestId('lab-'+id).click()
+   await expect(page.locator('.engineering-chart svg').first()).toBeVisible()
+   await expect(page.locator('.math-formula .katex').first()).toBeVisible()
+   await expect(page.getByTestId('metric-0')).not.toContainText('NaN')
+  }
+  await page.getByTestId('lab-pressure').click()
+  await page.getByTestId('input-area').fill('10')
+  await expect(page.getByTestId('metric-0')).toContainText(/80[,.]00/)
+  await page.getByTestId('input-area').fill('0')
+  await expect(page.getByRole('alert')).toBeVisible()
+  await expect(page.locator('.engineering-chart')).toHaveCount(0)
+  await page.getByTestId('input-area').fill('5')
+  await expect(page.getByTestId('metric-0')).toContainText(/160[,.]00/)
+  await page.setViewportSize({width:390,height:844})
+  await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+ })
+}
