@@ -68,3 +68,6 @@ Beta 2 CI: 24/25 browser checks passed; offline controller initialization failed
 
 ## RC 2 — release packaging and acceptance
 RC1 passed all 29 browser tests. RC2 adds a staged Pages package (no deployment), subpath and service-worker scope tests, build-size guardrails, named dashboard progress bars, direct practice navigation, dark fullscreen surround and more representative visual evidence. See [AUDIT-RC2.md](AUDIT-RC2.md) and [PAGES-RELEASE.md](PAGES-RELEASE.md).
+
+## 4.0 — final release preparation
+RC2 passed 31/31 browser checks and package budgets. The proposed main workflow is manual-only, validates/builds/tests before uploading the same package, and supports legacy rollback. The release candidate designation remains until acceptance. See [FINAL-ACCEPTANCE.md](FINAL-ACCEPTANCE.md). No production deployment.

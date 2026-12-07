@@ -24,3 +24,5 @@ The Three.js viewport skips rendering while offscreen or in a hidden document; p
 RC 1: Beta 2 build and 24/25 browser checks passed; initial offline controller check failed. See AUDIT-RC1.md. RC designation is a candidate only; no deployment or independent approval.
 
 RC1 CI passed 29/29; RC2 includes staged Pages tests and artifact packaging. See AUDIT-RC2.md and PAGES-RELEASE.md. Production workflow remains unchanged until approval.
+
+Final preparation: RC2 CI passed 31/31. See FINAL-ACCEPTANCE.md for remaining gates. The proposed deployment workflow is manual-only and not executed on v4-next.

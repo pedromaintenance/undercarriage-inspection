@@ -1,37 +1,77 @@
 name: Deploy TrackLab to GitHub Pages
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
-
+    inputs:
+      target:
+        description: 'Approved v4 distribution or legacy rollback'
+        type: choice
+        required: true
+        default: v4
+        options:
+          - v4
+          - legacy
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
 concurrency:
   group: pages
   cancel-in-progress: false
-
 jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        if: inputs.target == 'v4'
+        with:
+          node-version: '22'
+      - name: Validate and build v4
+        if: inputs.target == 'v4'
+        working-directory: v4
+        run: |
+          npm install --no-audit --no-fund
+          npm run validate
+          npm run build
+          npx playwright install --with-deps chromium
+          npm test
+      - name: Stage validated v4
+        if: inputs.target == 'v4'
+        run: |
+          mkdir -p _site
+          cp -a v4/pages-candidate/. _site/
+      - name: Stage legacy rollback
+        if: inputs.target == 'legacy'
+        run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          cp index.html _site/legacy.html
+          touch _site/.nojekyll
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload tested site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Save browser evidence
+        if: always() && inputs.target == 'v4'
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-browser-evidence
+          path: v4/test-results/
+          if-no-files-found: ignore
   deploy:
-    runs-on: ubuntu-latest
+    needs: package
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Prepare static site
-        run: |
-          mkdir -p _site
-          cp index.html _site/index.html
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - name: Deploy to GitHub Pages
+      - name: Deploy tested artifact
         id: deployment
         uses: actions/deploy-pages@v4
