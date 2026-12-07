@@ -52,7 +52,7 @@ for(const lang of ['pt-BR','en-CA','fr-CA']) {
  })
 }
 
-test('component curriculum and full mock exam',async({page})=>{await page.goto('/?lang=pt-BR#/lessons?lesson=12');await expect(page.getByTestId('lesson-12')).toHaveClass(/active/);await expect(page.locator('.deck-toolbar select option')).toHaveCount(7);await page.goto('/?lang=pt-BR#/tests?topic=12');await expect(page.locator('.question-nav button')).toHaveCount(6);await page.locator('main select').first().selectOption('100');await expect(page.locator('.question-nav button')).toHaveCount(24);await page.locator('main select').first().selectOption('101');await expect(page.locator('.question-nav button')).toHaveCount(24)})
+test('component curriculum and full mock exam',async({page})=>{await page.goto('/?lang=pt-BR#/lessons?lesson=12');await expect(page.getByTestId('lesson-12')).toHaveClass(/active/);await expect(page.locator('.deck-toolbar select option')).toHaveCount(9);await page.goto('/?lang=pt-BR#/tests?topic=12');await expect(page.locator('.question-nav button')).toHaveCount(6);await page.locator('main select').first().selectOption('100');await expect(page.locator('.question-nav button')).toHaveCount(24);await page.locator('main select').first().selectOption('101');await expect(page.locator('.question-nav button')).toHaveCount(24)})
 
 test('interactive mechanical atlas and visual exercise',async({page})=>{
  await page.setViewportSize({width:1280,height:900});await page.goto('/?lang=pt-BR#/atlas')
@@ -104,5 +104,13 @@ for(const lang of ['pt-BR','en-CA','fr-CA'])test('applied exercises '+lang,async
  await page.getByTestId('practice-order').click()
  for(let i=0;i<4;i++){const row=page.getByTestId('order-item-'+i);for(let j=0;j<4;j++){if(await row.locator('button').first().isDisabled())break;const indices=await page.locator('.practice-step').evaluateAll(es=>es.map(e=>e.getAttribute('data-testid')));if(indices[i]==='order-item-'+i)break;await row.locator('button').first().click()}}
  await page.getByTestId('practice-grade').click();await expect(page.getByTestId('practice-result')).toHaveAttribute('data-correct','true')
+ await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+})
+
+test('practice history persists and dashboard shows coverage',async({page})=>{
+ await page.goto('/?lang=pt-BR#/practice')
+ await page.getByTestId('practice-number').fill('150');await page.getByTestId('practice-grade').click();await expect(page.getByTestId('practice-result')).toHaveAttribute('data-correct','true')
+ await page.reload();await expect(page.locator('main')).toContainText('1 / 48')
+ await page.goto('/?lang=pt-BR#/');await expect(page.getByTestId('learning-attempted')).toHaveText('1 / 264')
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
 })

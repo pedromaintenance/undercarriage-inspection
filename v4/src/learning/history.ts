@@ -1,0 +1,6 @@
+
+export type ItemResult={attempts:number;correct:number;lastCorrect:boolean;lastAt:string}
+export type History=Record<string,ItemResult>
+export function record(history:History,id:string,correct:boolean,at:string):History{const old=history[id];return {...history,[id]:{attempts:(old?.attempts||0)+1,correct:(old?.correct||0)+(correct?1:0),lastCorrect:correct,lastAt:at}}}
+export function summarize(history:History,ids:string[]){const unique=[...new Set(ids)],attempted=unique.filter(id=>!!history[id]),correct=attempted.filter(id=>history[id].lastCorrect).length;return {available:unique.length,attempted:attempted.length,correct,accuracy:attempted.length?correct/attempted.length:null,attempts:attempted.reduce((n,id)=>n+history[id].attempts,0)}}
+export function sanitize(value:unknown):History{if(!value||typeof value!=='object'||Array.isArray(value))return {};const valid:History={};for(const [id,r] of Object.entries(value)){if(!/^(?:mcq|practice):[a-zA-Z0-9-]+$/.test(id)||!r||typeof r!=='object')continue;const x=r as ItemResult;if(Number.isSafeInteger(x.attempts)&&x.attempts>0&&Number.isSafeInteger(x.correct)&&x.correct>=0&&x.correct<=x.attempts&&typeof x.lastCorrect==='boolean'&&typeof x.lastAt==='string'&&!Number.isNaN(Date.parse(x.lastAt)))valid[id]=x}return valid}

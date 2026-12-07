@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {computed,ref,watch} from 'vue'
 import {useRoute} from 'vue-router'
-import {course,locale,tr,scores} from '../state'
+import {course,locale,tr,scores,recordLearning} from '../state'
 import type {Question} from '../model'
 function shuffle<T>(items:T[]):T[]{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j]!,a[i]!]}return a}
 const route=useRoute(),topic=ref(([100,101,...course.value.lessons.map(l=>l.id)].includes(Number(route.query.topic))?Number(route.query.topic):0)),ids=ref<string[]>([]),order=ref<Record<string,number[]>>({}),answers=ref<Record<string,number>>({}),index=ref(0),graded=ref(false),flags=ref<string[]>([])
@@ -9,7 +9,7 @@ const questions=computed(()=>ids.value.map(id=>course.value.questions.find(q=>q.
 const topicBank=(id:number)=>course.value.questions.filter(q=>q.topic===id&&!q.id.startsWith('f'));const required=computed(()=>topic.value>=100?20:Math.ceil(questions.value.length*.8));
 const q=computed(()=>questions.value[index.value]),score=computed(()=>questions.value.filter(q=>answers.value[q.id]===q.answer).length),critical=computed(()=>questions.value.filter(q=>q.critical&&answers.value[q.id]!==q.answer).length),pass=computed(()=>score.value>=required.value&&critical.value===0)
 function restart(){const bank=course.value.questions;let selected:Question[];if(topic.value===100)selected=bank.filter(q=>q.id.startsWith('f'));else if(topic.value===101){const groups=course.value.lessons.map(l=>shuffle(topicBank(l.id)));selected=groups.map(g=>g.find(q=>q.critical)||g.find(q=>q.level===1)||g[0]);const used=new Set(selected.map(q=>q.id));selected.push(...shuffle(groups.flat().filter(q=>!used.has(q.id))).slice(0,24-selected.length))}else {const pool=shuffle(topicBank(topic.value));const n=topic.value<8?10:6;const criticalItems=pool.filter(q=>q.critical);const requiredCritical=criticalItems.slice(0,Math.min(criticalItems.length,n));const used=new Set(requiredCritical.map(q=>q.id));selected=[...requiredCritical,...pool.filter(q=>!used.has(q.id)).slice(0,n-requiredCritical.length)]};ids.value=shuffle(selected).map(q=>q.id);order.value=Object.fromEntries(selected.map(q=>[q.id,shuffle(q.options.map((_,i)=>i))]));answers.value={};flags.value=[];index.value=0;graded.value=false}
-function submit(){if(graded.value)return;if(Object.keys(answers.value).length!==questions.value.length)return;graded.value=true;const k=String(topic.value),old=scores.value[k];scores.value[k]={best:Math.max(old?.best||0,score.value),total:questions.value.length,attempts:(old?.attempts||0)+1,passed:pass.value||!!old?.passed}}
+function submit(){if(graded.value)return;if(Object.keys(answers.value).length!==questions.value.length)return;graded.value=true;recordLearning(questions.value.map(q=>({id:'mcq:'+q.id,correct:answers.value[q.id]===q.answer})));const k=String(topic.value),old=scores.value[k];scores.value[k]={best:Math.max(old?.best||0,score.value),total:questions.value.length,attempts:(old?.attempts||0)+1,passed:pass.value||!!old?.passed}}
 function flag(){if(!q.value)return;const id=q.value.id;flags.value=flags.value.includes(id)?flags.value.filter(x=>x!==id):[...flags.value,id]}
 watch(topic,restart,{immediate:true})
 </script>

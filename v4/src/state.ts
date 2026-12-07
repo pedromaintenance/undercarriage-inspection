@@ -21,3 +21,5 @@ watch(completed,v=>write('pm.tracklab.v4.completed',v),{deep:true})
 watch(scores,v=>write('pm.tracklab.v4.scores.v3',v),{deep:true})
 watch(positions,v=>write('pm.tracklab.v4.positions',v),{deep:true})
 export function complete(id:number){if(!completed.value.includes(id))completed.value.push(id)}
+
+export {learningHistory,recordLearning} from './learning/store'
