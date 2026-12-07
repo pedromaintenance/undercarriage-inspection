@@ -2950,6 +2950,336 @@
           "id": "l12s6"
         }
       ]
+    },
+    {
+      "id": 13,
+      "title": "Tensionadores, recuo e energia armazenada",
+      "minutes": 55,
+      "reading": "O ajuste da posição da roda-guia e a acomodação de choques são funções relacionadas, porém distintas. Em arranjos convencionais com mola e cilindro de ajuste a graxa, o conjunto de recuo pode armazenar energia mesmo com a máquina desligada. Não presuma que todos os rodantes utilizam essa arquitetura. Compare flecha, condição de aplicação e registros anteriores somente pela metodologia aplicável. Intervenções em sistemas de recuo ou pressão exigem procedimento autorizado e pessoal qualificado.",
+      "exercise": "No modelo 3D, identifique mola, ajuste e roda-guia. Em campo supervisionado, documente a arquitetura e as fontes de energia sem intervenção no conjunto.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Tensionadores, recuo e energia armazenada",
+          "body": "O ajuste da posição da roda-guia e a acomodação de choques são funções relacionadas, porém distintas. Em arranjos convencionais com mola e cilindro de ajuste a graxa, o conjunto de recuo pode armazenar energia mesmo com a máquina desligada. Não presuma que todos os rodantes utilizam essa arquitetura. Compare flecha, condição de aplicação e registros anteriores somente pela metodologia aplicável. Intervenções em sistemas de recuo ou pressão exigem procedimento autorizado e pessoal qualificado.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"106\" y=\"108\" width=\"73\" height=\"12\" rx=\"5\" fill=\"#D4AF37\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Área de inspeção destacada</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l13s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Dois mecanismos: ajuste e recuo",
+          "rows": [
+            [
+              "Ajuste",
+              "Define a posição de referência do conjunto conforme a geometria prevista."
+            ],
+            [
+              "Recuo",
+              "Acomoda deslocamentos transitórios e cargas de choque conforme a concepção."
+            ],
+            [
+              "Energia",
+              "A mola e o fluido pressurizado são fontes distintas de energia armazenada."
+            ]
+          ],
+          "take": "Não confunda inspeção externa com autorização de intervenção.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"106\" y=\"108\" width=\"73\" height=\"12\" rx=\"5\" fill=\"#D4AF37\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Área de inspeção destacada</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l13s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Flecha e tensão não são sinônimos",
+          "rows": [
+            [
+              "Flecha",
+              "É uma grandeza geométrica medida na condição prescrita para determinado arranjo."
+            ],
+            [
+              "Tensão",
+              "É esforço interno; não pode ser obtida por conversão universal da flecha."
+            ],
+            [
+              "Aplicação",
+              "Material compactado e posição da máquina podem alterar a condição observada."
+            ]
+          ],
+          "take": "Use a referência de série, método e condição especificados.",
+          "id": "l13s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tensão excessiva e insuficiente",
+          "rows": [
+            [
+              "Excessiva",
+              "Pode elevar esforços nas articulações e interfaces, aumentando perdas e desgaste."
+            ],
+            [
+              "Insuficiente",
+              "Pode favorecer impacto, perda de guiamento e descarrilamento em certas condições."
+            ],
+            [
+              "Confirmação",
+              "Correlacione medidas válidas, evidências de contato, histórico e aplicação."
+            ]
+          ],
+          "take": "Não ajuste por aparência ou experiência com outro modelo.",
+          "id": "l13s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Perda recorrente de tensão: diagnóstico diferencial",
+          "rows": [
+            [
+              "Vazamento",
+              "Uma perda de fluido de ajuste é hipótese; confirme origem e arquitetura."
+            ],
+            [
+              "Desgaste interno",
+              "Alteração do passo ou desgaste acumulado pode contribuir para mudança de geometria."
+            ],
+            [
+              "Condição de medição",
+              "Compare referências equivalentes e registre material compactado, posição e histórico."
+            ]
+          ],
+          "take": "Não substitua o tensionador sem confirmar o mecanismo.",
+          "id": "l13s4"
+        },
+        {
+          "kind": "case",
+          "title": "Flecha variável entre inspeções",
+          "body": "Um trator apresenta flecha crescente em registros de duas equipes; há material aderido no rodante e uma marca de graxa próxima à roda-guia.",
+          "answer": "Verifique comparabilidade dos registros, método, condição de limpeza e arquitetura. Localize a origem da graxa externamente em condição segura. Se necessário, solicite avaliação qualificada do sistema e do passo. Não alivie pressão nem abra o conjunto para investigar. Defina condição operacional pela avaliação técnica aplicável.",
+          "id": "l13s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercício supervisionado",
+          "body": "No modelo 3D, identifique mola, ajuste e roda-guia. Em campo supervisionado, documente a arquitetura e as fontes de energia sem intervenção no conjunto.",
+          "id": "l13s6"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Suspensão, bogies, barra equalizadora e estrutura",
+      "minutes": 55,
+      "reading": "Em tratores com suspensão apropriada, barra equalizadora, pivôs e bogies permitem movimentos relativos e influenciam a transferência de reações ao terreno. Não presuma que todos os modelos compartilham a mesma geometria. A distribuição real depende da posição do centro de gravidade, da aplicação, das condições do terreno e do estado dos apoios. Desgaste assimétrico pode indicar carregamento ou geometria anormal, mas não confirma causa estrutural sem verificação.",
+      "exercise": "Explore o bogie 3D e identifique os caminhos de reação. Elabore um mapa de desgaste por posição de rolete e relacione-o aos apoios visíveis.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Suspensão, bogies, barra equalizadora e estrutura",
+          "body": "Em tratores com suspensão apropriada, barra equalizadora, pivôs e bogies permitem movimentos relativos e influenciam a transferência de reações ao terreno. Não presuma que todos os modelos compartilham a mesma geometria. A distribuição real depende da posição do centro de gravidade, da aplicação, das condições do terreno e do estado dos apoios. Desgaste assimétrico pode indicar carregamento ou geometria anormal, mas não confirma causa estrutural sem verificação.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"none\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Área de inspeção destacada</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l14s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Caminho de carga: estrutura até o solo",
+          "rows": [
+            [
+              "Estrutura",
+              "Recebe cargas da máquina e transmite reações aos conjuntos de apoio conforme o projeto."
+            ],
+            [
+              "Suspensão",
+              "Quando presente, permite acomodação de movimentos e redistribuição de reações."
+            ],
+            [
+              "Roletes",
+              "Transferem as reações às pistas da corrente e à interface com o solo."
+            ]
+          ],
+          "take": "A reação real em cada rolete não é necessariamente igual.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"none\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Área de inspeção destacada</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l14s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Bogie e pivô: movimento relativo",
+          "rows": [
+            [
+              "Bogie",
+              "Em arranjos articulados, o suporte permite que roletes acompanhem diferenças de posição."
+            ],
+            [
+              "Pivô",
+              "A articulação transmite reação e permite movimento conforme sua geometria."
+            ],
+            [
+              "Inspeção",
+              "Observe sinais de interferência, vedação comprometida e folga suspeita sem exposição indevida."
+            ]
+          ],
+          "take": "Medição de folga requer método e apoio autorizados.",
+          "id": "l14s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Barra equalizadora e pivôs da estrutura",
+          "rows": [
+            [
+              "Barra equalizadora",
+              "Em projetos que a utilizam, auxilia a acomodação relativa dos conjuntos laterais."
+            ],
+            [
+              "Pivôs",
+              "Permitem movimento relativo previsto; folga anormal pode alterar a geometria de contato."
+            ],
+            [
+              "Evidência",
+              "Correlacione desgaste dianteiro/traseiro, assimetria lateral e indícios nos suportes."
+            ]
+          ],
+          "take": "Não atribua desgaste localizado a uma peça antes de verificar o caminho de carga.",
+          "id": "l14s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Guias, protetores e integridade estrutural",
+          "rows": [
+            [
+              "Guias",
+              "Limitam deslocamento lateral dentro da geometria de projeto."
+            ],
+            [
+              "Protetores",
+              "Reduzem exposição a danos em aplicações previstas; fixações e interferências merecem inspeção."
+            ],
+            [
+              "Estrutura",
+              "Suspeita de trinca, deformação ou apoio deslocado exige disposição de integridade."
+            ]
+          ],
+          "take": "A porcentagem de desgaste não libera uma estrutura suspeita.",
+          "id": "l14s4"
+        },
+        {
+          "kind": "case",
+          "title": "Desgaste concentrado nos roletes dianteiros",
+          "body": "Em um trator com suspensão articulada, dois roletes dianteiros apresentam desgaste superior aos vizinhos; também há marca de contato na guia.",
+          "answer": "Compare medidas válidas por posição e lado, histórico de carga, aplicação e configuração da suspensão. Solicite inspeção qualificada de pivôs, apoios, guias e geometria. Não levante o equipamento nem introduza ferramentas em pontos de prensamento sem procedimento e sustentação autorizados. A distribuição de carga anormal é hipótese.",
+          "id": "l14s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercício supervisionado",
+          "body": "Explore o bogie 3D e identifique os caminhos de reação. Elabore um mapa de desgaste por posição de rolete e relacione-o aos apoios visíveis.",
+          "id": "l14s6"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Pás hidráulicas de mineração: rodante 6030",
+      "minutes": 60,
+      "reading": "A literatura pública da Cat descreve sapatas de rodante para as pás 6030–6090 com regiões de rolamento e acionamento tratadas para resistir ao desgaste. A 6030 possui configurações com tensionamento hidráulico autoajustável e acumulador; a arquitetura pode variar com a geração. Use as referências aplicáveis ao número de série. Pistas, ressaltos, pinos, buchas e retenções devem ser avaliados segundo suas funções e critérios próprios. A ficha não substitui procedimento de manutenção ou teste de pressão.",
+      "exercise": "No modelo 3D, identifique pistas, corpo, ressalto e pino. Em inspeção supervisionada, elabore um registro por posição, sem aplicar dimensões do modelo virtual à máquina.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Pás hidráulicas de mineração: rodante 6030",
+          "body": "A literatura pública da Cat descreve sapatas de rodante para as pás 6030–6090 com regiões de rolamento e acionamento tratadas para resistir ao desgaste. A 6030 possui configurações com tensionamento hidráulico autoajustável e acumulador; a arquitetura pode variar com a geração. Use as referências aplicáveis ao número de série. Pistas, ressaltos, pinos, buchas e retenções devem ser avaliados segundo suas funções e critérios próprios. A ficha não substitui procedimento de manutenção ou teste de pressão.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part11\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><path d=\"M38 163L65 87H122L140 57H220L238 87H295L322 163Z\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><rect x=\"75\" y=\"153\" width=\"210\" height=\"31\" rx=\"5\" fill=\"#536475\" stroke=\"#AAB4C0\"/><circle cx=\"83\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><circle cx=\"277\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><path d=\"M180 57L180 26\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Ressalto</text><path d=\"M83 123L34 50\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"57\" y=\"39\" fill=\"#D7DFE9\" font-size=\"11\" text-anchor=\"middle\">Articulação</text><text x=\"180\" y=\"213\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Pista de rolamento</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l15s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Arquitetura de sapata fundida",
+          "rows": [
+            [
+              "Corpo",
+              "Integra regiões resistentes que transferem esforços entre solo, roletes e articulações."
+            ],
+            [
+              "Pistas",
+              "Recebem contato repetido dos roletes; examine perfil e sinais de dano superficial."
+            ],
+            [
+              "Ressaltos",
+              "Recebem esforços de acionamento; compare marcas conjugadas com a roda motriz."
+            ]
+          ],
+          "take": "Não transfira dimensões de correntes convencionais para sapatas fundidas.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part11\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><path d=\"M38 163L65 87H122L140 57H220L238 87H295L322 163Z\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><rect x=\"75\" y=\"153\" width=\"210\" height=\"31\" rx=\"5\" fill=\"#536475\" stroke=\"#AAB4C0\"/><circle cx=\"83\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><circle cx=\"277\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><path d=\"M180 57L180 26\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Ressalto</text><path d=\"M83 123L34 50\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"57\" y=\"39\" fill=\"#D7DFE9\" font-size=\"11\" text-anchor=\"middle\">Articulação</text><text x=\"180\" y=\"213\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Pista de rolamento</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>",
+          "id": "l15s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Articulações, pinos e retenções",
+          "rows": [
+            [
+              "Articulação",
+              "Permite movimento relativo entre sapatas; a condição depende de geometria, superfícies e retenção."
+            ],
+            [
+              "Inspeção",
+              "Mapeie posição de pinos, elementos de retenção e regiões de transição acessíveis."
+            ],
+            [
+              "Risco",
+              "Migração de pino e dano estrutural suspeito podem comprometer continuidade da esteira."
+            ]
+          ],
+          "take": "Suspeita de separação exige condição segura e avaliação qualificada.",
+          "id": "l15s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tensionamento hidráulico e acumuladores",
+          "rows": [
+            [
+              "Função",
+              "Configurações públicas da 6030 incluem tensionamento hidráulico autoajustável; confirme a arquitetura instalada."
+            ],
+            [
+              "Energia residual",
+              "O acumulador pode conservar energia mesmo com bomba parada; controles são específicos do sistema."
+            ],
+            [
+              "Inspeção externa",
+              "Registre indícios de vazamento, condição de mangueiras e geometria em posição autorizada."
+            ]
+          ],
+          "take": "Não utilize procedimento de tensionador a graxa para o sistema hidráulico.",
+          "id": "l15s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Plano de inspeção e decisão",
+          "rows": [
+            [
+              "Identificação",
+              "Registre TAG, número de série, configuração instalada e histórico de substituições."
+            ],
+            [
+              "Mapeamento",
+              "Documente sapatas, articulações, pistas, ressaltos e roletes com localização rastreável."
+            ],
+            [
+              "Disposição",
+              "Encaminhe anomalias estruturais e suspeitas de falha de retenção separadamente do monitoramento dimensional."
+            ]
+          ],
+          "take": "Limites e métodos dependem da série e do arranjo efetivo.",
+          "id": "l15s4"
+        },
+        {
+          "kind": "case",
+          "title": "Ressalto desgastado e pino aparentemente deslocado",
+          "body": "Em uma pá 6030, uma sapata apresenta desgaste do ressalto e um pino parece deslocado em comparação com as articulações próximas.",
+          "answer": "Priorize a suspeita de perda de retenção: interrompa e assegure conforme os controles locais, encaminhando avaliação qualificada antes da liberação. Registre o desgaste do ressalto separadamente e investigue contato conjugado e geometria. Confirme a configuração instalada e critérios OEM aplicáveis; não corrija pino por tensionamento.",
+          "id": "l15s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercício supervisionado",
+          "body": "No modelo 3D, identifique pistas, corpo, ressalto e pino. Em inspeção supervisionada, elabore um registro por posição, sem aplicar dimensões do modelo virtual à máquina.",
+          "id": "l15s6"
+        }
+      ]
     }
   ],
   "atlas": [
@@ -3128,6 +3458,24 @@
       "title": "Rolete plano e sulcos na pista",
       "observation": "Rolete inferior 04 tem região plana, vestígio de óleo e sulcos na pista conjugada. A condição dos vizinhos não foi registrada.",
       "answer": "Mapeie os vizinhos e marcas conjugadas, localize o vazamento e solicite confirmação segura da rotação e integridade. Perda de rotação é plausível; falha de vedação como causa inicial ainda não foi comprovada. Avalie o dano da corrente antes de substituir somente o rolete."
+    },
+    {
+      "id": 11,
+      "title": "Flecha variável entre inspeções",
+      "observation": "Um trator apresenta flecha crescente em registros de duas equipes; há material aderido no rodante e uma marca de graxa próxima à roda-guia.",
+      "answer": "Verifique comparabilidade dos registros, método, condição de limpeza e arquitetura. Localize a origem da graxa externamente em condição segura. Se necessário, solicite avaliação qualificada do sistema e do passo. Não alivie pressão nem abra o conjunto para investigar. Defina condição operacional pela avaliação técnica aplicável."
+    },
+    {
+      "id": 12,
+      "title": "Desgaste concentrado nos roletes dianteiros",
+      "observation": "Em um trator com suspensão articulada, dois roletes dianteiros apresentam desgaste superior aos vizinhos; também há marca de contato na guia.",
+      "answer": "Compare medidas válidas por posição e lado, histórico de carga, aplicação e configuração da suspensão. Solicite inspeção qualificada de pivôs, apoios, guias e geometria. Não levante o equipamento nem introduza ferramentas em pontos de prensamento sem procedimento e sustentação autorizados. A distribuição de carga anormal é hipótese."
+    },
+    {
+      "id": 13,
+      "title": "Ressalto desgastado e pino aparentemente deslocado",
+      "observation": "Em uma pá 6030, uma sapata apresenta desgaste do ressalto e um pino parece deslocado em comparação com as articulações próximas.",
+      "answer": "Priorize a suspeita de perda de retenção: interrompa e assegure conforme os controles locais, encaminhando avaliação qualificada antes da liberação. Registre o desgaste do ressalto separadamente e investigue contato conjugado e geometria. Confirme a configuração instalada e critérios OEM aplicáveis; não corrija pino por tensionamento."
     }
   ],
   "glossary": [
@@ -5208,6 +5556,258 @@
       ],
       "answer": 2,
       "feedback": "A roda-guia integra o sistema de geometria e guiamento.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-0",
+      "topic": 13,
+      "prompt": "Qual função caracteriza o recuo mecânico?",
+      "options": [
+        "Acomodar deslocamentos transitórios",
+        "Medir desgaste da garra",
+        "Eliminar todo esforço de tração"
+      ],
+      "answer": 0,
+      "feedback": "O recuo acomoda cargas transitórias conforme projeto.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c13-1",
+      "topic": 13,
+      "prompt": "É possível converter flecha em tensão com fórmula universal?",
+      "options": [
+        "Sim, sem conhecer geometria",
+        "Não; geometria e condições influenciam a relação",
+        "Sim, se medidas em mm"
+      ],
+      "answer": 1,
+      "feedback": "Flecha é geométrica; tensão é esforço.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c13-2",
+      "topic": 13,
+      "prompt": "Motor parado comprova ausência de energia na mola?",
+      "options": [
+        "Sim, se freio acionado",
+        "Sim, se indicador hidráulico zero",
+        "Não; verifique controles específicos de energia armazenada"
+      ],
+      "answer": 2,
+      "feedback": "Energia elástica pode persistir após desligamento.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c13-3",
+      "topic": 13,
+      "prompt": "Marca de graxa próxima ao tensionador confirma falha de vedação?",
+      "options": [
+        "Não; origem precisa ser confirmada",
+        "Sim, sempre",
+        "Confirma desgaste da roda motriz"
+      ],
+      "answer": 0,
+      "feedback": "O vestígio não estabelece a origem.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-4",
+      "topic": 13,
+      "prompt": "Tensão excessiva pode causar qual efeito?",
+      "options": [
+        "Redução garantida de desgaste",
+        "Elevação de esforços nas interfaces",
+        "Eliminação de carga lateral"
+      ],
+      "answer": 1,
+      "feedback": "Tensão adicional pode elevar cargas e perdas.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-5",
+      "topic": 13,
+      "prompt": "Qual informação deve preceder a escolha do método de medição de flecha?",
+      "options": [
+        "A média da frota",
+        "A preferência do inspetor",
+        "Configuração e referência OEM aplicáveis"
+      ],
+      "answer": 2,
+      "feedback": "O método depende da concepção e condição prescrita.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c14-0",
+      "topic": 14,
+      "prompt": "Qual é uma função de um bogie articulado?",
+      "options": [
+        "Acomodar movimento relativo de roletes",
+        "Pressurizar todos os acumuladores",
+        "Eliminar necessidade de inspeção"
+      ],
+      "answer": 0,
+      "feedback": "A suspensão influencia a geometria e o caminho de reação.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c14-1",
+      "topic": 14,
+      "prompt": "A média de carga permite afirmar que todos os roletes recebem carga igual?",
+      "options": [
+        "Sim, sempre",
+        "Não; distribuição depende da geometria e condição",
+        "Sim, em qualquer terreno"
+      ],
+      "answer": 1,
+      "feedback": "A carga real varia com o sistema e a aplicação.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c14-2",
+      "topic": 14,
+      "prompt": "Qual método é aceitável para medir folga que exige elevação?",
+      "options": [
+        "Elevação improvisada",
+        "Somente freio de estacionamento",
+        "Procedimento autorizado e sustentação adequada"
+      ],
+      "answer": 2,
+      "feedback": "Não entrar em zona de esmagamento sem controles verificados.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c14-3",
+      "topic": 14,
+      "prompt": "Desgaste concentrado e marca na guia justificam qual análise?",
+      "options": [
+        "Caminho de carga, apoios e geometria",
+        "Troca imediata de todos os roletes sem medir",
+        "Somente óleo do motor"
+      ],
+      "answer": 0,
+      "feedback": "Investigue as interfaces e condições conjugadas.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c14-4",
+      "topic": 14,
+      "prompt": "Uma trinca suspeita no apoio pode ser liberada pela baixa porcentagem de desgaste?",
+      "options": [
+        "Sim, abaixo de um valor genérico",
+        "Não; assegurar e obter avaliação de integridade",
+        "Sim, se a máquina desloca"
+      ],
+      "answer": 1,
+      "feedback": "Integridade estrutural é critério independente.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c14-5",
+      "topic": 14,
+      "prompt": "Qual informação deve constar no mapa de desgaste?",
+      "options": [
+        "Somente média de todos os roletes",
+        "Somente cor da pintura",
+        "Lado, posição, medida e referência"
+      ],
+      "answer": 2,
+      "feedback": "Identificação rastreável permite correlacionar padrões.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c15-0",
+      "topic": 15,
+      "prompt": "Qual região da sapata fundida recebe contato dos roletes?",
+      "options": [
+        "Pistas de rolamento",
+        "Reservatório hidráulico",
+        "Carcaça do motor"
+      ],
+      "answer": 0,
+      "feedback": "Pistas são interfaces de rolamento.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c15-1",
+      "topic": 15,
+      "prompt": "Qual referência deve ser usada para a geometria do rodante 6030?",
+      "options": [
+        "Tabela genérica de D8",
+        "Série e configuração instalada",
+        "Dimensões do modelo 3D didático"
+      ],
+      "answer": 1,
+      "feedback": "Os modelos conceituais não reproduzem dimensões reais.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c15-2",
+      "topic": 15,
+      "prompt": "Acumulador pode conservar energia após desligamento?",
+      "options": [
+        "Não, nunca",
+        "Somente quando motor funciona",
+        "Sim; aplicar controles específicos e verificação"
+      ],
+      "answer": 2,
+      "feedback": "Pressão residual precisa ser tratada pelo procedimento autorizado.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c15-3",
+      "topic": 15,
+      "prompt": "Pino migrado com suspeita de perda de retenção: decisão?",
+      "options": [
+        "Parar, assegurar e encaminhar avaliação",
+        "Ajustar tensão para recolocar o pino",
+        "Liberar se ressalto pouco desgastado"
+      ],
+      "answer": 0,
+      "feedback": "A continuidade da esteira pode estar comprometida.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c15-4",
+      "topic": 15,
+      "prompt": "Qual interface recebe força de acionamento na sapata conceitual?",
+      "options": [
+        "A vedação do rolete",
+        "Ressalto motriz",
+        "Filtro hidráulico"
+      ],
+      "answer": 1,
+      "feedback": "O ressalto representa a interface de acionamento.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c15-5",
+      "topic": 15,
+      "prompt": "Desgaste do ressalto confirma isoladamente causa raiz?",
+      "options": [
+        "Sim, é sempre material inadequado",
+        "Sim, é sempre tensão incorreta",
+        "Não; investigar contato conjugado, histórico e geometria"
+      ],
+      "answer": 2,
+      "feedback": "Desgaste é evidência de dano, não prova única de causa.",
       "critical": false,
       "level": 1
     }

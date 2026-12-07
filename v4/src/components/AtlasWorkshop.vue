@@ -3,8 +3,10 @@
 import {computed,ref,defineAsyncComponent} from 'vue'
 import {models,type ModelId,type Tri} from '../atlas3d/catalog'
 import {course,tr} from '../state'
+import {useRoute} from 'vue-router'
 const MechanicalViewer=defineAsyncComponent(()=>import('./MechanicalViewer.vue'))
-const active=ref<ModelId>('joint'),selected=ref(''),explode=ref(0),isolate=ref(false),playing=ref(false),resetKey=ref(0),quiz=ref(false),quizAnswer=ref(''),ready=ref(false)
+const route=useRoute()
+const active=ref<ModelId>(models.some(m=>m.id===route.query.model)?route.query.model as ModelId:'joint'),selected=ref(''),explode=ref(0),isolate=ref(false),playing=ref(false),resetKey=ref(0),quiz=ref(false),quizAnswer=ref(''),ready=ref(false)
 const model=computed(()=>models.find(m=>m.id===active.value)!)
 const part=computed(()=>model.value.parts.find(p=>p.id===selected.value))
 const tx=(x:Tri)=>tr(...x)

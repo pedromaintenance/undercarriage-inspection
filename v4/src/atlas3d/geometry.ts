@@ -42,7 +42,7 @@ export function createAssembly(model:Model):Assembly{
   box('frame',0,1.28,0,3.5,.65,1.05);box('frame',0,.74,0,.7,.55,.8);shaft('pivot',.29,1.65,0,.28,0)
   const beam=box('beam',0,.1,0,3.1,.42,.85);for(const x of [-1.24,1.24]){shaft('rollers',.76,1.05,x,-.65,0);for(const z of [-.5,.5])ring('rollers',.88,.25,.13,x,-.65,z)}
   exp('beam',0,-.75,0);exp('pivot',0,0,1.75);exp('rollers',0,-1.25,0);exp('frame',0,1.35,0)
-  motion=p=>{const a=.16*Math.sin(p);entry('beam').group.rotation.z=a;entry('rollers').group.rotation.z=a;void beam}
+  motion=p=>{const a=.16*Math.sin(p);for(const id of ['beam','rollers']){const e=entry(id);e.group.rotation.z=a;e.group.position.copy(e.base).add(new T.Vector3(.28*Math.sin(a),.28*(1-Math.cos(a)),0))}void beam}
  }else if(model.id==='pad'){
   box('base',0,-.38,0,3.8,.55,2.5);for(const x of [-1.45,1.45])box('base',x,-.69,0,.34,.3,2.2)
   for(const z of [-.76,.76])box('rails',0,.06,z,3.1,.34,.43)

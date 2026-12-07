@@ -2950,6 +2950,336 @@
           "id": "l12s6"
         }
       ]
+    },
+    {
+      "id": 13,
+      "title": "Track adjusters, recoil and stored energy",
+      "minutes": 55,
+      "reading": "Idler positioning and shock accommodation are related but distinct functions. In conventional spring-and-grease-adjuster arrangements, the recoil assembly may store energy even with the machine shut down. Not all undercarriages use this architecture. Compare sag, operating conditions and previous records only by the applicable method. Recoil or pressure-system work requires authorized procedures and qualified personnel.",
+      "exercise": "In the 3D model, identify spring, adjuster and idler. In supervised fieldwork, document architecture and energy sources without intervention.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Track adjusters, recoil and stored energy",
+          "body": "Idler positioning and shock accommodation are related but distinct functions. In conventional spring-and-grease-adjuster arrangements, the recoil assembly may store energy even with the machine shut down. Not all undercarriages use this architecture. Compare sag, operating conditions and previous records only by the applicable method. Recoil or pressure-system work requires authorized procedures and qualified personnel.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"106\" y=\"108\" width=\"73\" height=\"12\" rx=\"5\" fill=\"#D4AF37\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l13s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Two mechanisms: adjustment and recoil",
+          "rows": [
+            [
+              "Adjustment",
+              "Establishes the assembly reference position according to design geometry."
+            ],
+            [
+              "Recoil",
+              "Accommodates transient displacement and shock loads according to design."
+            ],
+            [
+              "Energy",
+              "Spring and pressurized fluid are distinct stored-energy sources."
+            ]
+          ],
+          "take": "Do not confuse external inspection with authorization to intervene.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"106\" y=\"108\" width=\"73\" height=\"12\" rx=\"5\" fill=\"#D4AF37\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l13s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Sag and tension are not synonyms",
+          "rows": [
+            [
+              "Sag",
+              "A geometric quantity measured in the prescribed condition for an arrangement."
+            ],
+            [
+              "Tension",
+              "An internal force; there is no universal conversion from sag."
+            ],
+            [
+              "Duty",
+              "Packed material and machine position can change the observed condition."
+            ]
+          ],
+          "take": "Use the specified serial reference, method and condition.",
+          "id": "l13s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Excessive and insufficient tension",
+          "rows": [
+            [
+              "Excessive",
+              "May raise joint and interface forces, increasing losses and wear."
+            ],
+            [
+              "Insufficient",
+              "May favour impact, loss of guidance and derailment under certain conditions."
+            ],
+            [
+              "Verification",
+              "Correlate valid measurements, contact evidence, history and duty."
+            ]
+          ],
+          "take": "Do not adjust by appearance or experience with another model.",
+          "id": "l13s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Recurring tension loss: differential diagnosis",
+          "rows": [
+            [
+              "Leakage",
+              "Adjustment-fluid loss is a hypothesis; verify source and architecture."
+            ],
+            [
+              "Internal wear",
+              "Pitch change or accumulated wear can contribute to geometric change."
+            ],
+            [
+              "Measurement condition",
+              "Compare equivalent references and record packing, position and history."
+            ]
+          ],
+          "take": "Do not replace the adjuster without confirming the mechanism.",
+          "id": "l13s4"
+        },
+        {
+          "kind": "case",
+          "title": "Variable sag between inspections",
+          "body": "A dozer shows increasing sag in two crews’ records; material is packed on the undercarriage and a grease mark is near the idler.",
+          "answer": "Verify record comparability, method, cleanliness and architecture. Locate the grease source externally under safe conditions. If needed, request qualified system and pitch assessment. Do not release pressure or open the assembly to investigate. Obtain applicable technical disposition.",
+          "id": "l13s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "In the 3D model, identify spring, adjuster and idler. In supervised fieldwork, document architecture and energy sources without intervention.",
+          "id": "l13s6"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Suspension, bogies, equalizer bar and frame",
+      "minutes": 55,
+      "reading": "On suitably suspended dozers, equalizer bar, pivots and bogies allow relative movement and influence reaction transfer to ground. Do not assume all models share geometry. Actual distribution depends on centre of gravity, duty, ground and support condition. Asymmetry can indicate abnormal loading or geometry but does not prove structural cause.",
+      "exercise": "Explore the 3D bogie and identify reaction paths. Build a roller-position wear map and relate it to visible supports.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Suspension, bogies, equalizer bar and frame",
+          "body": "On suitably suspended dozers, equalizer bar, pivots and bogies allow relative movement and influence reaction transfer to ground. Do not assume all models share geometry. Actual distribution depends on centre of gravity, duty, ground and support condition. Asymmetry can indicate abnormal loading or geometry but does not prove structural cause.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"none\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l14s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Load path: frame to ground",
+          "rows": [
+            [
+              "Frame",
+              "Receives machine loads and transfers reactions to support assemblies according to design."
+            ],
+            [
+              "Suspension",
+              "Where fitted, accommodates motion and redistributes reactions."
+            ],
+            [
+              "Rollers",
+              "Transfer reactions to chain rails and ground interface."
+            ]
+          ],
+          "take": "Actual reaction at each roller is not necessarily equal.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"none\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l14s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Bogie and pivot: relative motion",
+          "rows": [
+            [
+              "Bogie",
+              "In articulated arrangements, the support allows rollers to accommodate position differences."
+            ],
+            [
+              "Pivot",
+              "The joint transfers reaction and permits movement according to geometry."
+            ],
+            [
+              "Inspection",
+              "Observe interference, compromised seals and suspected play without unsafe exposure."
+            ]
+          ],
+          "take": "Clearance measurement requires authorized method and support.",
+          "id": "l14s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Equalizer bar and frame pivots",
+          "rows": [
+            [
+              "Equalizer bar",
+              "Where used, assists relative accommodation of the side assemblies."
+            ],
+            [
+              "Pivots",
+              "Permit designed relative movement; abnormal clearance may alter contact geometry."
+            ],
+            [
+              "Evidence",
+              "Correlate front/rear wear, side asymmetry and support indications."
+            ]
+          ],
+          "take": "Do not attribute local wear to one part before checking the load path.",
+          "id": "l14s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Guides, guards and structural integrity",
+          "rows": [
+            [
+              "Guides",
+              "Limit lateral displacement within design geometry."
+            ],
+            [
+              "Guards",
+              "Reduce damage exposure in intended duty; fasteners and interference need inspection."
+            ],
+            [
+              "Structure",
+              "Suspected cracking, deformation or shifted support requires integrity disposition."
+            ]
+          ],
+          "take": "Wear percentage does not clear a suspect structure.",
+          "id": "l14s4"
+        },
+        {
+          "kind": "case",
+          "title": "Concentrated front roller wear",
+          "body": "On an articulated-suspension dozer, two front rollers show more wear than neighbours; a guide also has contact marks.",
+          "answer": "Compare valid measurements by position and side, load history, duty and suspension arrangement. Request qualified inspection of pivots, supports, guides and geometry. Do not lift equipment or enter nip points with tools without authorized procedure and support. Abnormal load sharing is a hypothesis.",
+          "id": "l14s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Explore the 3D bogie and identify reaction paths. Build a roller-position wear map and relate it to visible supports.",
+          "id": "l14s6"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Hydraulic mining shovels: 6030 undercarriage",
+      "minutes": 60,
+      "reading": "Public Cat literature describes track pads for 6030–6090 shovels with wear-resistant treated rolling and drive regions. The 6030 has configurations with self-adjusting hydraulic tensioning and an accumulator; architecture may vary by generation. Use serial-specific references. Assess rolling paths, lugs, pins, bushings and retention by their own functions and criteria. This lesson is not a maintenance or pressure-test procedure.",
+      "exercise": "In the 3D model, identify paths, body, lug and pin. In supervised inspection, prepare a location-based record without applying virtual model dimensions to the machine.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Hydraulic mining shovels: 6030 undercarriage",
+          "body": "Public Cat literature describes track pads for 6030–6090 shovels with wear-resistant treated rolling and drive regions. The 6030 has configurations with self-adjusting hydraulic tensioning and an accumulator; architecture may vary by generation. Use serial-specific references. Assess rolling paths, lugs, pins, bushings and retention by their own functions and criteria. This lesson is not a maintenance or pressure-test procedure.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part11\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><path d=\"M38 163L65 87H122L140 57H220L238 87H295L322 163Z\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><rect x=\"75\" y=\"153\" width=\"210\" height=\"31\" rx=\"5\" fill=\"#536475\" stroke=\"#AAB4C0\"/><circle cx=\"83\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><circle cx=\"277\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><path d=\"M180 57L180 26\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Drive lug</text><path d=\"M83 123L34 50\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"57\" y=\"39\" fill=\"#D7DFE9\" font-size=\"11\" text-anchor=\"middle\">Joint</text><text x=\"180\" y=\"213\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Rolling path</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l15s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Cast track pad architecture",
+          "rows": [
+            [
+              "Body",
+              "Integrates load-bearing regions that transfer forces between ground, rollers and joints."
+            ],
+            [
+              "Rolling paths",
+              "Receive repeated roller contact; examine profile and surface damage signs."
+            ],
+            [
+              "Drive lugs",
+              "Receive drive forces; compare mating marks with the sprocket."
+            ]
+          ],
+          "take": "Do not transfer conventional chain dimensions to cast pads.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part11\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><path d=\"M38 163L65 87H122L140 57H220L238 87H295L322 163Z\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><rect x=\"75\" y=\"153\" width=\"210\" height=\"31\" rx=\"5\" fill=\"#536475\" stroke=\"#AAB4C0\"/><circle cx=\"83\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><circle cx=\"277\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><path d=\"M180 57L180 26\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Drive lug</text><path d=\"M83 123L34 50\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"57\" y=\"39\" fill=\"#D7DFE9\" font-size=\"11\" text-anchor=\"middle\">Joint</text><text x=\"180\" y=\"213\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Rolling path</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l15s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Joints, pins and retention",
+          "rows": [
+            [
+              "Joint",
+              "Allows relative movement between pads; condition depends on geometry, surfaces and retention."
+            ],
+            [
+              "Inspection",
+              "Map pin positions, retention elements and accessible transition regions."
+            ],
+            [
+              "Risk",
+              "Pin migration and suspected structural damage may compromise track continuity."
+            ]
+          ],
+          "take": "Suspected separation requires securing and qualified assessment.",
+          "id": "l15s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Hydraulic tensioning and accumulators",
+          "rows": [
+            [
+              "Function",
+              "Public 6030 configurations include self-adjusting hydraulic tensioning; verify actual architecture."
+            ],
+            [
+              "Stored energy",
+              "An accumulator may retain energy with the pump stopped; controls are system-specific."
+            ],
+            [
+              "External inspection",
+              "Record leakage indications, hose condition and geometry from an authorized position."
+            ]
+          ],
+          "take": "Do not use a grease-adjuster procedure for the hydraulic system.",
+          "id": "l15s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Inspection plan and disposition",
+          "rows": [
+            [
+              "Identification",
+              "Record asset ID, serial number, arrangement and replacement history."
+            ],
+            [
+              "Mapping",
+              "Document pads, joints, paths, lugs and rollers with traceable location."
+            ],
+            [
+              "Disposition",
+              "Escalate structural and suspected retention anomalies separately from dimensional monitoring."
+            ]
+          ],
+          "take": "Limits and methods depend on serial and actual arrangement.",
+          "id": "l15s4"
+        },
+        {
+          "kind": "case",
+          "title": "Worn drive lug and apparently shifted pin",
+          "body": "On a 6030 shovel, one pad has drive-lug wear and an apparently shifted pin compared with neighbouring joints.",
+          "answer": "Prioritize suspected retention loss: stop and secure under site controls and obtain qualified assessment before release. Record lug wear separately and investigate mating contact and geometry. Confirm arrangement and OEM criteria; do not correct a pin by tensioning.",
+          "id": "l15s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "In the 3D model, identify paths, body, lug and pin. In supervised inspection, prepare a location-based record without applying virtual model dimensions to the machine.",
+          "id": "l15s6"
+        }
+      ]
     }
   ],
   "atlas": [
@@ -3128,6 +3458,24 @@
       "title": "Flat roller and rail grooves",
       "observation": "Lower roller 04 has a flat spot, oil trace and mating rail grooves. Neighbour condition has not been recorded.",
       "answer": "Map neighbours and mating marks, localize leakage and request safe verification of rotation and integrity. Rotation loss is plausible; seal failure as initiating cause is unproven. Assess chain damage before isolated roller replacement."
+    },
+    {
+      "id": 11,
+      "title": "Variable sag between inspections",
+      "observation": "A dozer shows increasing sag in two crews’ records; material is packed on the undercarriage and a grease mark is near the idler.",
+      "answer": "Verify record comparability, method, cleanliness and architecture. Locate the grease source externally under safe conditions. If needed, request qualified system and pitch assessment. Do not release pressure or open the assembly to investigate. Obtain applicable technical disposition."
+    },
+    {
+      "id": 12,
+      "title": "Concentrated front roller wear",
+      "observation": "On an articulated-suspension dozer, two front rollers show more wear than neighbours; a guide also has contact marks.",
+      "answer": "Compare valid measurements by position and side, load history, duty and suspension arrangement. Request qualified inspection of pivots, supports, guides and geometry. Do not lift equipment or enter nip points with tools without authorized procedure and support. Abnormal load sharing is a hypothesis."
+    },
+    {
+      "id": 13,
+      "title": "Worn drive lug and apparently shifted pin",
+      "observation": "On a 6030 shovel, one pad has drive-lug wear and an apparently shifted pin compared with neighbouring joints.",
+      "answer": "Prioritize suspected retention loss: stop and secure under site controls and obtain qualified assessment before release. Record lug wear separately and investigate mating contact and geometry. Confirm arrangement and OEM criteria; do not correct a pin by tensioning."
     }
   ],
   "glossary": [
@@ -5208,6 +5556,258 @@
       ],
       "answer": 2,
       "feedback": "The idler is part of geometry and guiding system.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-0",
+      "topic": 13,
+      "prompt": "What characterizes mechanical recoil?",
+      "options": [
+        "Accommodate transient displacement",
+        "Measure grouser wear",
+        "Eliminate all traction force"
+      ],
+      "answer": 0,
+      "feedback": "Recoil accommodates transient loads according to design.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c13-1",
+      "topic": 13,
+      "prompt": "Can sag be converted to tension with a universal formula?",
+      "options": [
+        "Yes, without geometry",
+        "No; geometry and conditions affect the relation",
+        "Yes, if measured in mm"
+      ],
+      "answer": 1,
+      "feedback": "Sag is geometric; tension is force.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c13-2",
+      "topic": 13,
+      "prompt": "Does a stopped engine prove absence of spring energy?",
+      "options": [
+        "Yes if brake applied",
+        "Yes if hydraulic reading zero",
+        "No; verify specific stored-energy controls"
+      ],
+      "answer": 2,
+      "feedback": "Elastic energy can remain after shutdown.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c13-3",
+      "topic": 13,
+      "prompt": "Does a grease mark near the adjuster confirm seal failure?",
+      "options": [
+        "No; source must be verified",
+        "Yes, always",
+        "Confirms sprocket wear"
+      ],
+      "answer": 0,
+      "feedback": "The trace does not establish the source.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-4",
+      "topic": 13,
+      "prompt": "What can excessive tension cause?",
+      "options": [
+        "Guaranteed wear reduction",
+        "Increased interface forces",
+        "Elimination of side loading"
+      ],
+      "answer": 1,
+      "feedback": "Added tension may increase loads and losses.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-5",
+      "topic": 13,
+      "prompt": "What precedes selecting a sag measurement method?",
+      "options": [
+        "Fleet average",
+        "Inspector preference",
+        "Applicable arrangement and OEM reference"
+      ],
+      "answer": 2,
+      "feedback": "Method depends on design and prescribed condition.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c14-0",
+      "topic": 14,
+      "prompt": "What is one function of a pivoting bogie?",
+      "options": [
+        "Accommodate relative roller movement",
+        "Pressurize all accumulators",
+        "Eliminate inspection"
+      ],
+      "answer": 0,
+      "feedback": "Suspension affects geometry and reaction path.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c14-1",
+      "topic": 14,
+      "prompt": "Does mean load prove equal load at every roller?",
+      "options": [
+        "Yes, always",
+        "No; distribution depends on geometry and condition",
+        "Yes on any ground"
+      ],
+      "answer": 1,
+      "feedback": "Actual load varies with system and duty.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c14-2",
+      "topic": 14,
+      "prompt": "Which method is acceptable for clearance measurement requiring lifting?",
+      "options": [
+        "Improvised lifting",
+        "Parking brake only",
+        "Authorized procedure and proper support"
+      ],
+      "answer": 2,
+      "feedback": "Do not enter crush zones without verified controls.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c14-3",
+      "topic": 14,
+      "prompt": "Concentrated wear and a guide mark warrant what analysis?",
+      "options": [
+        "Load path, supports and geometry",
+        "Replace all rollers without measuring",
+        "Engine oil only"
+      ],
+      "answer": 0,
+      "feedback": "Investigate mating interfaces and conditions.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c14-4",
+      "topic": 14,
+      "prompt": "Can low wear clear a suspected support crack?",
+      "options": [
+        "Yes below a generic value",
+        "No; secure and obtain integrity assessment",
+        "Yes if machine travels"
+      ],
+      "answer": 1,
+      "feedback": "Structural integrity is an independent criterion.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c14-5",
+      "topic": 14,
+      "prompt": "What belongs in a wear map?",
+      "options": [
+        "Only average of all rollers",
+        "Paint colour only",
+        "Side, position, measurement and reference"
+      ],
+      "answer": 2,
+      "feedback": "Traceable identification supports pattern correlation.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c15-0",
+      "topic": 15,
+      "prompt": "Which cast-pad region receives roller contact?",
+      "options": [
+        "Rolling paths",
+        "Hydraulic tank",
+        "Engine housing"
+      ],
+      "answer": 0,
+      "feedback": "Paths are rolling interfaces.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c15-1",
+      "topic": 15,
+      "prompt": "Which reference should be used for 6030 undercarriage geometry?",
+      "options": [
+        "Generic D8 chart",
+        "Serial and installed arrangement",
+        "Educational 3D model dimensions"
+      ],
+      "answer": 1,
+      "feedback": "Conceptual models do not reproduce actual dimensions.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c15-2",
+      "topic": 15,
+      "prompt": "Can an accumulator retain energy after shutdown?",
+      "options": [
+        "No, never",
+        "Only while engine runs",
+        "Yes; apply specific controls and verification"
+      ],
+      "answer": 2,
+      "feedback": "Residual pressure needs authorized controls.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c15-3",
+      "topic": 15,
+      "prompt": "Migrating pin with suspected retention loss: decision?",
+      "options": [
+        "Stop, secure and escalate",
+        "Adjust tension to reposition the pin",
+        "Release if lug wear is low"
+      ],
+      "answer": 0,
+      "feedback": "Track continuity may be compromised.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c15-4",
+      "topic": 15,
+      "prompt": "Which interface receives drive force on the conceptual pad?",
+      "options": [
+        "Roller seal",
+        "Drive lug",
+        "Hydraulic filter"
+      ],
+      "answer": 1,
+      "feedback": "The lug represents the drive interface.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c15-5",
+      "topic": 15,
+      "prompt": "Does drive-lug wear alone establish root cause?",
+      "options": [
+        "Yes, always unsuitable material",
+        "Yes, always incorrect tension",
+        "No; investigate mating contact, history and geometry"
+      ],
+      "answer": 2,
+      "feedback": "Wear is damage evidence, not sole proof of cause.",
       "critical": false,
       "level": 1
     }

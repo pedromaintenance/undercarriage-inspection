@@ -2950,6 +2950,336 @@
           "id": "l12s6"
         }
       ]
+    },
+    {
+      "id": 13,
+      "title": "Tendeurs, recul et énergie emmagasinée",
+      "minutes": 55,
+      "reading": "Le positionnement de la roue folle et l’accommodation des chocs sont des fonctions liées mais distinctes. Dans les montages classiques à ressort et tendeur à graisse, le recul peut conserver de l’énergie même moteur arrêté. Tous les trains de roulement n’utilisent pas cette architecture. Comparer flèche, conditions d’utilisation et historique selon la méthode applicable. Toute intervention sur recul ou pression exige procédure autorisée et personnel qualifié.",
+      "exercise": "Dans le modèle 3D, identifier ressort, tendeur et roue folle. Sur le terrain supervisé, documenter architecture et énergies sans intervention.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Tendeurs, recul et énergie emmagasinée",
+          "body": "Le positionnement de la roue folle et l’accommodation des chocs sont des fonctions liées mais distinctes. Dans les montages classiques à ressort et tendeur à graisse, le recul peut conserver de l’énergie même moteur arrêté. Tous les trains de roulement n’utilisent pas cette architecture. Comparer flèche, conditions d’utilisation et historique selon la méthode applicable. Toute intervention sur recul ou pression exige procédure autorisée et personnel qualifié.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"106\" y=\"108\" width=\"73\" height=\"12\" rx=\"5\" fill=\"#D4AF37\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l13s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Deux mécanismes : réglage et recul",
+          "rows": [
+            [
+              "Réglage",
+              "Établit la position de référence selon la géométrie prévue."
+            ],
+            [
+              "Recul",
+              "Accommode les déplacements transitoires et les chocs selon conception."
+            ],
+            [
+              "Énergie",
+              "Ressort et fluide sous pression sont des sources d’énergie distinctes."
+            ]
+          ],
+          "take": "Ne pas confondre inspection externe et autorisation d’intervention.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"106\" y=\"108\" width=\"73\" height=\"12\" rx=\"5\" fill=\"#D4AF37\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l13s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Flèche et tension ne sont pas synonymes",
+          "rows": [
+            [
+              "Flèche",
+              "Grandeur géométrique mesurée dans la condition prescrite."
+            ],
+            [
+              "Tension",
+              "Effort interne; aucune conversion universelle de la flèche."
+            ],
+            [
+              "Utilisation",
+              "Matériau compacté et position de la machine peuvent modifier l’état observé."
+            ]
+          ],
+          "take": "Utiliser référence de série, méthode et condition prescrites.",
+          "id": "l13s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tension excessive et insuffisante",
+          "rows": [
+            [
+              "Excessive",
+              "Peut accroître efforts, pertes et usure aux interfaces."
+            ],
+            [
+              "Insuffisante",
+              "Peut favoriser chocs, perte de guidage et déchenillage selon conditions."
+            ],
+            [
+              "Vérification",
+              "Corréler mesures valides, traces de contact, historique et utilisation."
+            ]
+          ],
+          "take": "Ne pas régler selon apparence ou expérience d’un autre modèle.",
+          "id": "l13s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Perte récurrente de tension : diagnostic différentiel",
+          "rows": [
+            [
+              "Fuite",
+              "Perte de fluide de réglage : hypothèse; vérifier origine et architecture."
+            ],
+            [
+              "Usure interne",
+              "Une variation du pas ou usure cumulée peut modifier la géométrie."
+            ],
+            [
+              "Condition de mesure",
+              "Comparer références équivalentes et noter compactage, position et historique."
+            ]
+          ],
+          "take": "Ne pas remplacer le tendeur sans confirmer le mécanisme.",
+          "id": "l13s4"
+        },
+        {
+          "kind": "case",
+          "title": "Flèche variable entre inspections",
+          "body": "Un bouteur présente une flèche croissante selon deux équipes; du matériau est compacté et une trace de graisse apparaît près de la roue folle.",
+          "answer": "Vérifier comparabilité, méthode, propreté et architecture. Localiser la graisse extérieurement en sécurité. Au besoin, demander évaluation qualifiée du système et du pas. Ne pas dépressuriser ni ouvrir l’ensemble pour investiguer. Obtenir une décision technique applicable.",
+          "id": "l13s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Dans le modèle 3D, identifier ressort, tendeur et roue folle. Sur le terrain supervisé, documenter architecture et énergies sans intervention.",
+          "id": "l13s6"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Suspension, bogies, balancier et châssis",
+      "minutes": 55,
+      "reading": "Sur les bouteurs à suspension adaptée, balancier, pivots et bogies permettent des mouvements relatifs et influencent le transfert des réactions au sol. Ne pas supposer une géométrie commune à tous les modèles. La répartition réelle dépend du centre de gravité, de l’usage, du sol et des appuis. Une asymétrie peut signaler charge ou géométrie anormale, sans prouver une cause structurelle.",
+      "exercise": "Explorer le bogie 3D et identifier les chemins de réaction. Cartographier l’usure par position de galet et la relier aux appuis visibles.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Suspension, bogies, balancier et châssis",
+          "body": "Sur les bouteurs à suspension adaptée, balancier, pivots et bogies permettent des mouvements relatifs et influencent le transfert des réactions au sol. Ne pas supposer une géométrie commune à tous les modèles. La répartition réelle dépend du centre de gravité, de l’usage, du sol et des appuis. Une asymétrie peut signaler charge ou géométrie anormale, sans prouver une cause structurelle.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"none\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l14s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Chemin de charge : châssis au sol",
+          "rows": [
+            [
+              "Châssis",
+              "Reçoit les charges de la machine et transmet les réactions aux appuis selon conception."
+            ],
+            [
+              "Suspension",
+              "Si présente, accommode les mouvements et redistribue les réactions."
+            ],
+            [
+              "Galets",
+              "Transmettent les réactions aux pistes et au contact avec le sol."
+            ]
+          ],
+          "take": "La réaction réelle de chaque galet n’est pas nécessairement égale.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"none\" stroke=\"#D4AF37\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l14s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Bogie et pivot : mouvement relatif",
+          "rows": [
+            [
+              "Bogie",
+              "Dans les montages articulés, le support permet aux galets d’accommoder les écarts de position."
+            ],
+            [
+              "Pivot",
+              "L’articulation transmet la réaction et permet le mouvement selon géométrie."
+            ],
+            [
+              "Inspection",
+              "Observer interférences, joints compromis et jeu suspect sans exposition dangereuse."
+            ]
+          ],
+          "take": "La mesure du jeu exige méthode et appui autorisés.",
+          "id": "l14s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Balancier et pivots du châssis",
+          "rows": [
+            [
+              "Balancier",
+              "Si utilisée, aide à l’accommodation relative des ensembles latéraux."
+            ],
+            [
+              "Pivots",
+              "Permettent le mouvement prévu; jeu anormal peut modifier la géométrie de contact."
+            ],
+            [
+              "Preuves",
+              "Corréler usure avant/arrière, asymétrie latérale et indices aux appuis."
+            ]
+          ],
+          "take": "Ne pas attribuer l’usure locale à une pièce avant d’examiner le chemin de charge.",
+          "id": "l14s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Guides, protections et intégrité structurelle",
+          "rows": [
+            [
+              "Guides",
+              "Limitent le déplacement latéral dans la géométrie prévue."
+            ],
+            [
+              "Protections",
+              "Réduisent l’exposition aux dommages; inspecter fixations et interférences."
+            ],
+            [
+              "Structure",
+              "Fissure, déformation ou appui déplacé suspectés exigent décision d’intégrité."
+            ]
+          ],
+          "take": "Le pourcentage d’usure ne valide pas une structure suspecte.",
+          "id": "l14s4"
+        },
+        {
+          "kind": "case",
+          "title": "Usure concentrée des galets avant",
+          "body": "Sur un bouteur à suspension articulée, deux galets avant sont plus usés que leurs voisins; un guide porte des traces de contact.",
+          "answer": "Comparer mesures valides par position et côté, historique de charge, usage et suspension. Demander inspection qualifiée des pivots, appuis, guides et géométrie. Ne pas lever ni introduire d’outils en zone de pincement sans procédure et appui autorisés. Répartition anormale : hypothèse.",
+          "id": "l14s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Explorer le bogie 3D et identifier les chemins de réaction. Cartographier l’usure par position de galet et la relier aux appuis visibles.",
+          "id": "l14s6"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Pelles minières hydrauliques : train de roulement 6030",
+      "minutes": 60,
+      "reading": "La littérature publique Cat décrit des patins pour les pelles 6030–6090 avec zones de roulement et d’entraînement traitées contre l’usure. La 6030 existe avec tensionnement hydraulique autoajustable et accumulateur; l’architecture peut varier selon génération. Utiliser les références propres à la série. Évaluer pistes, tenons, axes, bagues et retenues selon leurs fonctions et critères. Cette leçon n’est pas une procédure d’entretien ou d’essai de pression.",
+      "exercise": "Dans le modèle 3D, identifier pistes, corps, tenon et axe. En inspection supervisée, préparer un relevé par position sans appliquer les dimensions virtuelles à la machine.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Pelles minières hydrauliques : train de roulement 6030",
+          "body": "La littérature publique Cat décrit des patins pour les pelles 6030–6090 avec zones de roulement et d’entraînement traitées contre l’usure. La 6030 existe avec tensionnement hydraulique autoajustable et accumulateur; l’architecture peut varier selon génération. Utiliser les références propres à la série. Évaluer pistes, tenons, axes, bagues et retenues selon leurs fonctions et critères. Cette leçon n’est pas une procédure d’entretien ou d’essai de pression.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part11\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><path d=\"M38 163L65 87H122L140 57H220L238 87H295L322 163Z\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><rect x=\"75\" y=\"153\" width=\"210\" height=\"31\" rx=\"5\" fill=\"#536475\" stroke=\"#AAB4C0\"/><circle cx=\"83\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><circle cx=\"277\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><path d=\"M180 57L180 26\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Tenon</text><path d=\"M83 123L34 50\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"57\" y=\"39\" fill=\"#D7DFE9\" font-size=\"11\" text-anchor=\"middle\">Articulation</text><text x=\"180\" y=\"213\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Piste de roulement</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l15s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Architecture du patin moulé",
+          "rows": [
+            [
+              "Corps",
+              "Intègre des régions résistantes transférant les efforts entre sol, galets et articulations."
+            ],
+            [
+              "Pistes",
+              "Reçoivent le contact répété des galets; examiner profil et dommage superficiel."
+            ],
+            [
+              "Tenons moteurs",
+              "Reçoivent les efforts moteurs; comparer traces avec le barbotin."
+            ]
+          ],
+          "take": "Ne pas transposer les dimensions des chaînes classiques aux patins moulés.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part11\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><path d=\"M38 163L65 87H122L140 57H220L238 87H295L322 163Z\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><rect x=\"75\" y=\"153\" width=\"210\" height=\"31\" rx=\"5\" fill=\"#536475\" stroke=\"#AAB4C0\"/><circle cx=\"83\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><circle cx=\"277\" cy=\"123\" r=\"16\" fill=\"#0B0F14\" stroke=\"#AAB4C0\" stroke-width=\"2\"/><path d=\"M180 57L180 26\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Tenon</text><path d=\"M83 123L34 50\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"57\" y=\"39\" fill=\"#D7DFE9\" font-size=\"11\" text-anchor=\"middle\">Articulation</text><text x=\"180\" y=\"213\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Piste de roulement</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l15s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Articulations, axes et retenues",
+          "rows": [
+            [
+              "Articulation",
+              "Permet le mouvement relatif entre patins; état selon géométrie, surfaces et retenue."
+            ],
+            [
+              "Inspection",
+              "Repérer positions des axes, éléments de retenue et transitions accessibles."
+            ],
+            [
+              "Risque",
+              "Migration d’axe et dommage structurel suspect peuvent compromettre la continuité."
+            ]
+          ],
+          "take": "Séparation suspectée : sécuriser et obtenir une évaluation qualifiée.",
+          "id": "l15s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tensionnement hydraulique et accumulateurs",
+          "rows": [
+            [
+              "Fonction",
+              "Les configurations publiques 6030 incluent tension hydraulique autoajustable; confirmer l’architecture réelle."
+            ],
+            [
+              "Énergie résiduelle",
+              "Un accumulateur peut conserver de l’énergie pompe arrêtée; contrôles propres au système."
+            ],
+            [
+              "Inspection externe",
+              "Noter indices de fuite, état des flexibles et géométrie depuis une position autorisée."
+            ]
+          ],
+          "take": "Ne pas utiliser une procédure de tendeur à graisse pour le système hydraulique.",
+          "id": "l15s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Plan d’inspection et décision",
+          "rows": [
+            [
+              "Identification",
+              "Noter équipement, série, configuration et historique de remplacement."
+            ],
+            [
+              "Cartographie",
+              "Documenter patins, articulations, pistes, tenons et galets avec localisation traçable."
+            ],
+            [
+              "Décision",
+              "Transmettre anomalies structurelles et retenue suspecte séparément du suivi dimensionnel."
+            ]
+          ],
+          "take": "Limites et méthodes dépendent de la série et du montage réel.",
+          "id": "l15s4"
+        },
+        {
+          "kind": "case",
+          "title": "Tenon usé et axe apparemment déplacé",
+          "body": "Sur une pelle 6030, un patin présente usure du tenon et un axe paraît déplacé par rapport aux articulations voisines.",
+          "answer": "Prioriser la perte de retenue suspectée : arrêter et sécuriser selon contrôles locaux et obtenir une évaluation qualifiée avant remise en service. Noter l’usure du tenon séparément et investiguer contact et géométrie. Confirmer montage et critères OEM; ne pas corriger l’axe par tensionnement.",
+          "id": "l15s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Dans le modèle 3D, identifier pistes, corps, tenon et axe. En inspection supervisée, préparer un relevé par position sans appliquer les dimensions virtuelles à la machine.",
+          "id": "l15s6"
+        }
+      ]
     }
   ],
   "atlas": [
@@ -3128,6 +3458,24 @@
       "title": "Galet à méplat et piste rainurée",
       "observation": "Le galet inférieur 04 présente méplat, trace d’huile et rainures de piste. L’état des voisins n’a pas été noté.",
       "answer": "Cartographier voisins et traces appariées, localiser fuite et demander vérification sûre de rotation et intégrité. Perte de rotation plausible; joint comme cause initiale non prouvé. Évaluer chaîne avant remplacement isolé."
+    },
+    {
+      "id": 11,
+      "title": "Flèche variable entre inspections",
+      "observation": "Un bouteur présente une flèche croissante selon deux équipes; du matériau est compacté et une trace de graisse apparaît près de la roue folle.",
+      "answer": "Vérifier comparabilité, méthode, propreté et architecture. Localiser la graisse extérieurement en sécurité. Au besoin, demander évaluation qualifiée du système et du pas. Ne pas dépressuriser ni ouvrir l’ensemble pour investiguer. Obtenir une décision technique applicable."
+    },
+    {
+      "id": 12,
+      "title": "Usure concentrée des galets avant",
+      "observation": "Sur un bouteur à suspension articulée, deux galets avant sont plus usés que leurs voisins; un guide porte des traces de contact.",
+      "answer": "Comparer mesures valides par position et côté, historique de charge, usage et suspension. Demander inspection qualifiée des pivots, appuis, guides et géométrie. Ne pas lever ni introduire d’outils en zone de pincement sans procédure et appui autorisés. Répartition anormale : hypothèse."
+    },
+    {
+      "id": 13,
+      "title": "Tenon usé et axe apparemment déplacé",
+      "observation": "Sur une pelle 6030, un patin présente usure du tenon et un axe paraît déplacé par rapport aux articulations voisines.",
+      "answer": "Prioriser la perte de retenue suspectée : arrêter et sécuriser selon contrôles locaux et obtenir une évaluation qualifiée avant remise en service. Noter l’usure du tenon séparément et investiguer contact et géométrie. Confirmer montage et critères OEM; ne pas corriger l’axe par tensionnement."
     }
   ],
   "glossary": [
@@ -5208,6 +5556,258 @@
       ],
       "answer": 2,
       "feedback": "La roue folle fait partie du système de guidage.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-0",
+      "topic": 13,
+      "prompt": "Quelle fonction caractérise le recul mécanique?",
+      "options": [
+        "Accommoder les déplacements transitoires",
+        "Mesurer usure du crampon",
+        "Éliminer tout effort de traction"
+      ],
+      "answer": 0,
+      "feedback": "Le recul accommode les charges transitoires selon conception.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c13-1",
+      "topic": 13,
+      "prompt": "Peut-on convertir flèche en tension par formule universelle?",
+      "options": [
+        "Oui, sans géométrie",
+        "Non; géométrie et conditions influencent la relation",
+        "Oui, si mesurée en mm"
+      ],
+      "answer": 1,
+      "feedback": "Flèche géométrique; tension mécanique.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c13-2",
+      "topic": 13,
+      "prompt": "Moteur arrêté prouve-t-il absence d’énergie du ressort?",
+      "options": [
+        "Oui, frein appliqué",
+        "Oui, pression hydraulique nulle",
+        "Non; vérifier contrôles spécifiques des énergies"
+      ],
+      "answer": 2,
+      "feedback": "L’énergie élastique peut persister après arrêt.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c13-3",
+      "topic": 13,
+      "prompt": "Une trace de graisse près du tendeur confirme-t-elle une défaillance de joint?",
+      "options": [
+        "Non; origine à confirmer",
+        "Oui, toujours",
+        "Confirme usure du barbotin"
+      ],
+      "answer": 0,
+      "feedback": "La trace n’établit pas l’origine.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-4",
+      "topic": 13,
+      "prompt": "Quel effet une tension excessive peut-elle produire?",
+      "options": [
+        "Réduction garantie de l’usure",
+        "Augmentation des efforts aux interfaces",
+        "Élimination des charges latérales"
+      ],
+      "answer": 1,
+      "feedback": "La tension supplémentaire peut accroître charges et pertes.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c13-5",
+      "topic": 13,
+      "prompt": "Quelle information précède le choix de méthode de flèche?",
+      "options": [
+        "Moyenne du parc",
+        "Préférence de l’inspecteur",
+        "Configuration et référence OEM applicables"
+      ],
+      "answer": 2,
+      "feedback": "La méthode dépend de la conception et de la condition prescrite.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c14-0",
+      "topic": 14,
+      "prompt": "Quelle est une fonction d’un bogie articulé?",
+      "options": [
+        "Accommoder le mouvement relatif des galets",
+        "Pressuriser tous les accumulateurs",
+        "Éliminer l’inspection"
+      ],
+      "answer": 0,
+      "feedback": "La suspension influence géométrie et chemin de réaction.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c14-1",
+      "topic": 14,
+      "prompt": "La charge moyenne prouve-t-elle une charge égale sur tous les galets?",
+      "options": [
+        "Oui, toujours",
+        "Non; répartition selon géométrie et état",
+        "Oui sur tout terrain"
+      ],
+      "answer": 1,
+      "feedback": "La charge réelle varie avec le système et l’usage.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c14-2",
+      "topic": 14,
+      "prompt": "Quelle méthode est acceptable pour mesurer un jeu exigeant un levage?",
+      "options": [
+        "Levage improvisé",
+        "Frein de stationnement seul",
+        "Procédure autorisée et soutien adéquat"
+      ],
+      "answer": 2,
+      "feedback": "Ne pas entrer en zone d’écrasement sans contrôles vérifiés.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c14-3",
+      "topic": 14,
+      "prompt": "Usure concentrée et trace sur guide justifient quelle analyse?",
+      "options": [
+        "Chemin de charge, appuis et géométrie",
+        "Remplacer tous les galets sans mesurer",
+        "Huile moteur seule"
+      ],
+      "answer": 0,
+      "feedback": "Investiguer interfaces et conditions appariées.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c14-4",
+      "topic": 14,
+      "prompt": "Une faible usure valide-t-elle une fissure d’appui suspectée?",
+      "options": [
+        "Oui sous une valeur générique",
+        "Non; sécuriser et obtenir évaluation d’intégrité",
+        "Oui si la machine se déplace"
+      ],
+      "answer": 1,
+      "feedback": "L’intégrité structurelle est un critère indépendant.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c14-5",
+      "topic": 14,
+      "prompt": "Quelle information doit figurer sur une carte d’usure?",
+      "options": [
+        "Seulement moyenne des galets",
+        "Couleur seule",
+        "Côté, position, mesure et référence"
+      ],
+      "answer": 2,
+      "feedback": "Identification traçable permet de corréler les profils.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c15-0",
+      "topic": 15,
+      "prompt": "Quelle zone du patin moulé reçoit le contact des galets?",
+      "options": [
+        "Pistes de roulement",
+        "Réservoir hydraulique",
+        "Carter moteur"
+      ],
+      "answer": 0,
+      "feedback": "Les pistes sont des interfaces roulantes.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c15-1",
+      "topic": 15,
+      "prompt": "Quelle référence utiliser pour la géométrie du train 6030?",
+      "options": [
+        "Tableau générique D8",
+        "Série et configuration installée",
+        "Dimensions du modèle 3D didactique"
+      ],
+      "answer": 1,
+      "feedback": "Les modèles conceptuels ne reproduisent pas les dimensions réelles.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c15-2",
+      "topic": 15,
+      "prompt": "Un accumulateur peut-il conserver de l’énergie après arrêt?",
+      "options": [
+        "Non, jamais",
+        "Seulement moteur en marche",
+        "Oui; appliquer contrôles spécifiques et vérification"
+      ],
+      "answer": 2,
+      "feedback": "La pression résiduelle exige des contrôles autorisés.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c15-3",
+      "topic": 15,
+      "prompt": "Axe migrant avec perte de retenue suspectée : décision?",
+      "options": [
+        "Arrêter, sécuriser et transmettre",
+        "Régler tension pour replacer l’axe",
+        "Libérer si faible usure du tenon"
+      ],
+      "answer": 0,
+      "feedback": "La continuité de la chenille peut être compromise.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c15-4",
+      "topic": 15,
+      "prompt": "Quelle interface reçoit l’effort moteur sur le patin conceptuel?",
+      "options": [
+        "Joint du galet",
+        "Tenon moteur",
+        "Filtre hydraulique"
+      ],
+      "answer": 1,
+      "feedback": "Le tenon représente l’interface d’entraînement.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c15-5",
+      "topic": 15,
+      "prompt": "L’usure du tenon confirme-t-elle seule la cause racine?",
+      "options": [
+        "Oui, toujours matériau inadapté",
+        "Oui, toujours tension incorrecte",
+        "Non; investiguer contact apparié, historique et géométrie"
+      ],
+      "answer": 2,
+      "feedback": "L’usure est une preuve de dommage, non une preuve unique de cause.",
       "critical": false,
       "level": 1
     }

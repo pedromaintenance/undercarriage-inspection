@@ -15,10 +15,10 @@ const position=new T.Vector3(6.7,4.2,7.4)
 function reset(){if(!camera||!controls)return;camera.position.copy(position);controls.target.set(0,0,0);controls.update()}
 function apply(){
  if(!assembly)return
+ assembly.motion(0)
  assembly.root.rotation.set(0,0,0)
- for(const [id,e] of assembly.parts){e.group.position.copy(e.base).addScaledVector(e.explode,props.explode);e.group.rotation.set(0,0,0);e.group.visible=!props.isolate||!props.selected||id===props.selected;e.group.traverse(o=>{if(o instanceof T.Mesh){const m=o.material as T.MeshStandardMaterial;m.emissive.setHex(id===props.selected?0x6a5414:0x000000);m.emissiveIntensity=id===props.selected?.55:0}})}
+ for(const [id,e] of assembly.parts){e.group.position.copy(e.base).addScaledVector(e.explode,props.explode);e.group.rotation.set(0,0,0);e.group.visible=!props.isolate||!props.selected||id===props.selected;e.group.traverse(o=>{if(o instanceof T.Mesh){const m=o.material as T.MeshStandardMaterial;m.emissive.setHex(id===props.selected?0x6a5414:0x000000);m.emissiveIntensity=id===props.selected ? .55 : 0}})}
  if(props.explode===0&&props.playing)assembly.motion(phase)
- else if(props.model.id==='recoil')assembly.motion(0)
 }
 function resize(){if(!host.value||!renderer||!camera)return;const w=host.value.clientWidth,h=host.value.clientHeight;if(w<=0||h<=0)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
 function pick(e:PointerEvent){if(!renderer||!camera||!assembly||Math.hypot(e.clientX-startX,e.clientY-startY)>6)return;const r=renderer.domElement.getBoundingClientRect();const ray=new T.Raycaster();ray.setFromCamera(new T.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),camera);const hits=ray.intersectObject(assembly.root,true).filter(h=>h.object.visible&&h.object.parent?.visible);const id=hits[0]?.object.userData.part;if(typeof id==='string')emit('select',id)}

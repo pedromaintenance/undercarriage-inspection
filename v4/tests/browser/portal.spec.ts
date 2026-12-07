@@ -4,7 +4,7 @@ test('deck layout '+lang,async({page})=>{
  await page.setViewportSize({width:1536,height:960})
  await page.goto('/?lang='+lang+'#/lessons')
  await expect(page.locator('.deck-reveal .slides section.present')).toBeVisible()
- for(let lesson=0;lesson<13;lesson++){
+ for(let lesson=0;lesson<16;lesson++){
   await page.getByTestId('lesson-'+lesson).click()
   const select=page.locator('.deck-toolbar select')
   await expect(select).toBeVisible()
@@ -71,3 +71,5 @@ test('atlas fallback without WebGL',async({page})=>{
  await page.addInitScript(()=>{const original=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(type:string,...args:any[]){if(type==='webgl2'||type==='webgl'||type==='experimental-webgl')return null;return (original as any).call(this,type,...args)} as typeof original})
  await page.goto('/?lang=fr-CA#/atlas');await expect(page.getByTestId('mechanical-viewport')).toHaveAttribute('data-status','unavailable');await expect(page.getByTestId('part-pin')).toBeVisible();await page.getByTestId('part-pin').click();await expect(page.getByTestId('part-detail')).toBeVisible()
 })
+
+test('deep link from new component lesson to atlas',async({page})=>{await page.goto('/?lang=pt-BR#/lessons?lesson=15');await expect(page.getByTestId('lesson-15')).toHaveClass(/active/);await page.getByRole('link',{name:'Explorar modelo 3D'}).click();await expect(page.getByTestId('model-pad')).toHaveClass(/active/);await expect(page.getByTestId('mechanical-viewport')).toHaveAttribute('data-status','ready',{timeout:20000})})
