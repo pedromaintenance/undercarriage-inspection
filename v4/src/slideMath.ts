@@ -14,4 +14,10 @@ l17s5:'V=\\frac{KWs}{H}',
 l18s4:'u_c=\\sqrt{0.03^2+0.04^2+0.05^2}\\approx0.0707\\ \\mathrm{mm}',
 l19s2:'h_{rest}=\\frac{80-60}{2.5}\\times100=800\\ \\mathrm{h}',
 l19s3:'m=\\frac{800}{20}-50=-10\\ \\mathrm{d}'
+,
+a8w1:'F_t=72/0.8=90\\ \\mathrm{kN}',
+a8w3:'P=1512/(7-1)=252\\ \\mathrm{mm}',
+a8w10:'p_A=800/5=160,\\quad p_B=800/6.4=125\\ \\mathrm{kPa}',
+a8w17:'V_2/V_1=2/1.25=1.6',
+a8w18:'u_{\\Delta}=\\sqrt{0.1^2+0.1^2}\\approx0.141\\ \\mathrm{mm}'
 }

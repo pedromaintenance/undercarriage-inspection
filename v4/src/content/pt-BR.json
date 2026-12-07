@@ -4,7 +4,7 @@
     {
       "id": 0,
       "title": "Segurança e bloqueio de energias",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Estacione em solo firme e nivelado, em área designada. Abaixe os implementos, acione o freio de estacionamento, desligue a máquina e siga o procedimento local de bloqueio e etiquetagem (LOTO). Verifique o isolamento e controle as energias residuais antes de tocar nos componentes. Utilize os EPIs exigidos. Articulações da esteira, roletes, rodas motrizes e rodas-guia apresentam pontos de esmagamento. Molas de recuo, tensionadores a graxa e acumuladores hidráulicos podem reter energia perigosa: não solte conexões nem desmonte conjuntos de tensionamento durante a inspeção. Nunca trabalhe sob equipamento sem sustentação adequada. Caso seja necessário reposicionar a máquina, retire pessoas e ferramentas da área, utilize operador autorizado conforme os controles locais e restabeleça o bloqueio. Nunca meça uma esteira em movimento.",
       "exercise": "Demonstre um plano de bloqueio seguro e identifique três perigos relacionados à energia armazenada antes de se aproximar.",
       "slides": [
@@ -236,6 +236,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v0",
+          "kind": "advanced",
+          "title": "Energia visível e energia residual",
+          "rows": [
+            [
+              "Motor parado",
+              "A ausência de movimento não demonstra ausência de pressão, carga gravitacional ou pré-carga elástica."
+            ],
+            [
+              "Verificação",
+              "Identifique as fontes e confirme os controles pelo procedimento local antes de entrar na zona de perigo."
+            ]
+          ],
+          "take": "Não use o motor parado como critério de energia zero.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"36\" y=\"126\" width=\"338\" height=\"52\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"335\" cy=\"90\" r=\"37\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"198\" y=\"73\" width=\"92\" height=\"34\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M53 90H72l12 -30 24 60 24 -60 24 60 24 -30h18\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M335 26V49m-7 -7 7 7 7 -7\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Energia elástica</text><text x=\"244\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Ajuste</text><text x=\"205\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Esquema funcional genérico</text></svg>"
+        },
+        {
+          "id": "a8w0",
+          "kind": "advanced",
+          "title": "Energia não identificada no escopo",
+          "rows": [
+            [
+              "Condição",
+              "A ficha não identifica energia residual da mola; o motor está desligado."
+            ],
+            [
+              "Decisão",
+              "Não iniciar intervenção. Solicitar identificação e verificação dos controles específicos."
+            ]
+          ],
+          "take": "O controle precisa corresponder à fonte de energia."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Demonstre um plano de bloqueio seguro e identifique três perigos relacionados à energia armazenada antes de se aproximar.",
@@ -257,7 +290,7 @@
     {
       "id": 1,
       "title": "Anatomia e transmissão de cargas",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "O material rodante sustenta o peso da máquina, distribui a pressão sobre o solo, guia a esteira e transmite a força de tração. O comando final fornece torque à roda motriz; a esteira transmite a força ao solo. Os roletes inferiores sustentam a carga, os superiores sustentam o ramo de retorno e as rodas-guia orientam a esteira. Nas correntes convencionais de aço, os elos formam as pistas de rolamento, os pinos interligam os elos, as buchas permitem a articulação e o engrenamento, e as sapatas e garras proporcionam flutuação e aderência. As estruturas das esteiras, guias, protetores e fixações mantêm o alinhamento. Barras equalizadoras, eixos de pivô e bogies são utilizados em determinados tratores. Diferencie configurações de roda motriz elevada e convencional, correntes seladas e lubrificadas, buchas rotativas e sistemas de sapatas fundidas.",
       "exercise": "Trace o caminho das cargas do solo à estrutura e do comando final ao solo.",
       "slides": [
@@ -638,6 +671,39 @@
           "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Esquema conceitual — sem escala. Não constitui especificação de serviço.\"><defs><marker id=\"arrow-part6\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Área de inspeção destacada</text></svg><div class=\"visual-caption\">Esquema conceitual — sem escala. Não constitui especificação de serviço.</div></div>"
         },
         {
+          "id": "a8v1",
+          "kind": "advanced",
+          "title": "Caminho de carga e reação do solo",
+          "rows": [
+            [
+              "Carga vertical",
+              "A estrutura transfere carga aos apoios, roletes, pistas e sapatas."
+            ],
+            [
+              "Esforço motriz",
+              "O torque motriz produz esforço tangencial; a reação do solo depende de contato e aderência."
+            ]
+          ],
+          "take": "Caminhos de carga vertical e longitudinal são distintos e interagem.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"42\" y=\"64\" width=\"330\" height=\"32\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M205 16V59m-9 -10 9 10 9 -10\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"95\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M95 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"165\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M165 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"235\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M235 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"305\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M305 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"32\" y=\"168\" width=\"350\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M20 207H398\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"205\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">W</text><text x=\"207\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Reação do solo</text></svg>"
+        },
+        {
+          "id": "a8w1",
+          "kind": "advanced",
+          "title": "Força tangencial: verificação de unidades",
+          "rows": [
+            [
+              "Dados",
+              "Torque fictício 72 kN·m e raio 0,8 m."
+            ],
+            [
+              "Resultado",
+              "72/0,8 = 90 kN. O metro cancela; a força ideal não inclui perdas."
+            ]
+          ],
+          "take": "Unidades são parte do teste de coerência do modelo."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Trace o caminho das cargas do solo à estrutura e do comando final ao solo.",
@@ -659,7 +725,7 @@
     {
       "id": 2,
       "title": "Inspeção visual",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Registre TAG do equipamento, modelo, número de série, horímetro, horas dos componentes se conhecidas, data, condições de trabalho, tipo de esteira instalado e reparos recentes. Limpe o suficiente para observar com segurança; evite jatos de alta pressão diretamente nos retentores. Siga o mesmo percurso nos dois lados: sapatas e parafusos, elos e articulações, roda motriz, roda-guia, roletes superiores, roletes inferiores, protetores e estrutura, tensionador e exterior do comando final. Procure trincas, deformações, fixações frouxas ou ausentes, deslocamento axial de pinos, vazamentos de óleo, atrito anormal, roletes travados, danos nos dentes e material compactado. Registre a posição exata e o lado conforme a orientação de referência da máquina; fotografe o conjunto e o detalhe. Identifique locais inacessíveis como não inspecionados. Separe relatos do operador de observações confirmadas.",
       "exercise": "Realize uma inspeção perimetral com posições numeradas e evidências de cada anomalia.",
       "slides": [
@@ -916,6 +982,30 @@
           "diagram": ""
         },
         {
+          "id": "a8v2",
+          "kind": "advanced",
+          "title": "Mapa de evidências: lado e posição",
+          "rows": [
+            [
+              "Localização",
+              "Uma marca em rolete L03 deve ser relacionada à pista conjugada e aos vizinhos."
+            ],
+            [
+              "Cobertura",
+              "Registre também posições não acessíveis e não inspecionadas; não preencha como normais."
+            ]
+          ],
+          "take": "Ausência de registro não é evidência de integridade.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"45\" y=\"42\" width=\"325\" height=\"62\" rx=\"4\" fill=\"#172430\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"75\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"75\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">1</text><circle cx=\"128\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"128\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">2</text><circle cx=\"181\" cy=\"70\" r=\"18\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"181\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">3</text><circle cx=\"234\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"234\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">4</text><circle cx=\"287\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"287\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">5</text><circle cx=\"340\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"340\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">6</text><text x=\"20\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">L</text><rect x=\"45\" y=\"137\" width=\"325\" height=\"62\" rx=\"4\" fill=\"#172430\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"75\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"75\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">1</text><circle cx=\"128\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"128\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">2</text><circle cx=\"181\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"181\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">3</text><circle cx=\"234\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"234\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">4</text><circle cx=\"287\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"287\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">5</text><circle cx=\"340\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"340\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">6</text><text x=\"20\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">D</text><text x=\"205\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Exemplo: posição 03</text></svg>"
+        },
+        {
+          "id": "a8c0",
+          "kind": "case",
+          "title": "Foto sem localização",
+          "body": "Uma foto mostra um sulco, mas não identifica lado, posição ou componente.",
+          "answer": "Identifique o registro, solicite localização e condição de coleta. Só então compare marcas conjugadas e histórico. Não atribua causa pela imagem."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Realize uma inspeção perimetral com posições numeradas e evidências de cada anomalia.",
@@ -937,7 +1027,7 @@
     {
       "id": 3,
       "title": "Medições dimensionais",
-      "minutes": 100,
+      "minutes": 110,
       "reading": "Utilize paquímetros, profundímetros, réguas retas, trenas e medidores ultrassônicos de espessura aprovados e calibrados, conforme aplicável. Verifique zero, calibração, preparação da superfície e repetibilidade. Registre valores brutos em mm, instrumento e método. Altura da pista do elo: meça entre as superfícies de referência prescritas. Buchas: meça diâmetro externo ou espessura residual da parede nas posições definidas; os métodos não são intercambiáveis. Passo da corrente: meça o comprimento sobre o número de passos especificado e nas condições de posicionamento aprovadas; registre comprimento e número de passos. Altura da garra: meça a partir da superfície definida da sapata. Roletes e rodas-guia: meça diâmetro ou espessura da pista conforme especificado e inspecione os flanges separadamente. Roda motriz: use o gabarito de perfil do dente aplicável. A flecha da esteira é uma medida de geometria/tensionamento, distinta do alongamento do passo. Siga o procedimento e a faixa do modelo exato; tensão excessiva aumenta as cargas nas articulações e mancais, enquanto tensão insuficiente pode favorecer o descarrilamento. Não ajuste a tensão durante a inspeção sem autorização e procedimento próprios.",
       "exercise": "Repita uma medição, compare leituras e documente divergências. Selecione a tabela de desgaste correspondente ao número de peça e ao método.",
       "slides": [
@@ -1301,6 +1391,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v3",
+          "kind": "advanced",
+          "title": "Intervalos e comprimento medido",
+          "rows": [
+            [
+              "Contagem",
+              "Cinco centros consecutivos delimitam quatro intervalos de passo."
+            ],
+            [
+              "Comparação",
+              "Se o comprimento fictício for 1.008 mm, o passo médio é 252 mm. Use método aplicável à configuração."
+            ]
+          ],
+          "take": "O desenho explica a geometria, não o procedimento de medição.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"46\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"46\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">1</text><circle cx=\"128\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"128\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">2</text><circle cx=\"210\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"210\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">3</text><circle cx=\"292\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"292\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">4</text><circle cx=\"374\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"374\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">5</text><path d=\"M46 140V180M374 140V180M46 164H374\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"210\" y=\"193\" font-size=\"17\" text-anchor=\"middle\" fill=\"#D4AF37\" font-family=\"Arial,sans-serif\">L = 1 008 mm</text><text x=\"87\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"169\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"251\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"333\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"210\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">4 intervalos</text></svg>"
+        },
+        {
+          "id": "a8w3",
+          "kind": "advanced",
+          "title": "Erro de contagem de intervalos",
+          "rows": [
+            [
+              "Dado",
+              "Sete centros e comprimento de 1.512 mm."
+            ],
+            [
+              "Cálculo",
+              "Dividir por seis fornece 252 mm; dividir por sete fornece resultado incompatível com a geometria."
+            ]
+          ],
+          "take": "Verifique os pontos inicial e final."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Repita uma medição, compare leituras e documente divergências. Selecione a tabela de desgaste correspondente ao número de peça e ao método.",
@@ -1322,7 +1445,7 @@
     {
       "id": 4,
       "title": "Mecanismos de desgaste e diagnóstico",
-      "minutes": 75,
+      "minutes": 85,
       "reading": "A abrasão remove material; impactos podem deformar ou fraturar peças; tensões cíclicas de contato podem causar pitting e lascamento (spalling); perda de lubrificação pode favorecer desgaste adesivo e aquecimento. Desgaste unilateral dos flanges sugere possível desalinhamento ou carga lateral: verifique guias e geometria. Dentes da roda motriz em forma de gancho associados ao alongamento do passo sugerem engrenamento inadequado e possível desgaste interno: confirme ambas as medições. Uma região plana na pista do rolete pode indicar travamento: confirme pelo método aprovado. Articulação aquecida ou vazamento de óleo merece investigação mesmo com baixo percentual de desgaste. Argila úmida compactada ou solo congelado podem elevar a tensão efetiva. Curvas fechadas repetidas, largura inadequada das sapatas, velocidade elevada de deslocamento e solo abrasivo podem acelerar o desgaste. Investigue o histórico operacional sem atribuir culpa ao operador. Diagnostique com evidências; o percentual de desgaste isolado não comprova segurança operacional.",
       "exercise": "Diante de um rolete com região plana, indique um sintoma, duas hipóteses, método de confirmação e consequência.",
       "slides": [
@@ -1594,6 +1717,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v4",
+          "kind": "advanced",
+          "title": "Dano observado versus mecanismo",
+          "rows": [
+            [
+              "Sulcos",
+              "Partículas e deslizamento podem produzir sulcos; marcas semelhantes podem ter outras origens."
+            ],
+            [
+              "Lascamento",
+              "Fragmentos destacados podem resultar de fadiga de contato, impacto ou dano anterior."
+            ]
+          ],
+          "take": "Uma assinatura visual não identifica isoladamente a causa raiz.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"30\" y=\"54\" width=\"160\" height=\"120\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"54\" width=\"160\" height=\"120\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M40 75H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 95H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 115H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 135H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 155H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 76l22 -7 12 18 -12 12 -22 -8Z\" fill=\"#0B0F14\" stroke=\"#ED5159\" stroke-width=\"2\"/><path d=\"M320 113l25 -7 12 19 -21 15 -17 -12Z\" fill=\"#0B0F14\" stroke=\"#ED5159\" stroke-width=\"2\"/><path d=\"M270 142l18 -8 16 16 -10 12Z\" fill=\"#0B0F14\" stroke=\"#ED5159\" stroke-width=\"2\"/><text x=\"110\" y=\"202\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Sulcos</text><text x=\"310\" y=\"202\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Lascamento</text></svg>"
+        },
+        {
+          "id": "a8w4",
+          "kind": "advanced",
+          "title": "Corrosão e abrasão combinadas",
+          "rows": [
+            [
+              "Observação",
+              "Superfície oxidada apresenta riscos recentes e cavidades; exposição úmida foi registrada."
+            ],
+            [
+              "Hipótese",
+              "Pode haver remoção de produtos de corrosão por contato abrasivo. Verifique histórico e condição conjugada."
+            ]
+          ],
+          "take": "Não identifique mecanismo químico apenas pela cor."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Diante de um rolete com região plana, indique um sintoma, duas hipóteses, método de confirmação e consequência.",
@@ -1615,7 +1771,7 @@
     {
       "id": 5,
       "title": "Famílias de máquinas: tratores, escavadeiras e pás hidráulicas de mineração",
-      "minutes": 65,
+      "minutes": 75,
       "reading": "Tratores de esteiras Cat D6–D9 e maiores: identifique configuração da roda motriz, grupo de esteiras, suspensão e tipo de sapata. Inclua segmentos da roda motriz, vedações da estrutura, barra equalizadora e regiões de pivôs ou bogies quando existentes. Escavadeiras: inspecione roda motriz em posição baixa, carcaça do comando final, alinhamento das guias, roda-guia, roletes e corrente; considere o regime de deslocamento e cargas laterais. Pás hidráulicas de mineração Cat 6030: inspecione sapatas fundidas, retenção dos pinos, ressaltos de acionamento, pistas de rolamento, engrenamento, estruturas das esteiras, roletes, rodas-guia e vazamentos visíveis do tensionamento. Configurações aplicáveis da 6030 possuem tensionamento hidráulico automático com acumuladores; nunca aplique procedimento de tensionador a graxa nem tabela de desgaste de trator. Confirme o número de série e a configuração exatos. O curso abrange esteiras de aço; esteiras de borracha exigem métodos próprios.",
       "exercise": "Explique por que a inspeção do tensionamento de uma 6030 não pode ser copiada do procedimento de uma D8.",
       "slides": [
@@ -1872,6 +2028,30 @@
           "diagram": ""
         },
         {
+          "id": "a8v5",
+          "kind": "advanced",
+          "title": "Arquitetura convencional e sapata fundida",
+          "rows": [
+            [
+              "Corrente convencional",
+              "Elos, buchas e sapatas aparafusadas podem formar interfaces distintas."
+            ],
+            [
+              "Sapata fundida",
+              "Pode integrar pista, articulação e ressalto de acionamento; critérios próprios."
+            ]
+          ],
+          "take": "Identifique o arranjo instalado antes de escolher a referência.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"23\" y=\"154\" width=\"170\" height=\"20\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"54\" cy=\"108\" r=\"19\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"32\" y=\"132\" width=\"44\" height=\"16\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"112\" cy=\"108\" r=\"19\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"90\" y=\"132\" width=\"44\" height=\"16\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"108\" r=\"19\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"148\" y=\"132\" width=\"44\" height=\"16\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"227\" y=\"150\" width=\"168\" height=\"24\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"243\" y=\"108\" width=\"40\" height=\"42\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"341\" y=\"108\" width=\"40\" height=\"42\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"291\" y=\"76\" width=\"39\" height=\"74\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"248\" cy=\"147\" r=\"12\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"374\" cy=\"147\" r=\"12\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"110\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Corrente</text><text x=\"310\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Sapata fundida</text></svg>"
+        },
+        {
+          "id": "a8c1",
+          "kind": "case",
+          "title": "Referência de máquina incompatível",
+          "body": "Uma tabela de trator foi proposta para avaliar sapata fundida de uma pá de mineração.",
+          "answer": "Rejeite a transferência automática. Identifique série, peça, geometria, método e referência autorizada do arranjo. Registre dimensões brutas até confirmação."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Explique por que a inspeção do tensionamento de uma 6030 não pode ser copiada do procedimento de uma D8.",
@@ -1893,7 +2073,7 @@
     {
       "id": 6,
       "title": "Tendência de desgaste e planejamento de manutenção",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Utilize a curva de desgaste aprovada pelo fabricante ou o Custom Track Service (CTS) correspondente ao componente instalado, faixa de números de série e método de medição. Dimensões de peças novas e limites de serviço variam; algumas relações são não lineares. Nunca substitua a tabela aprovada por fórmula genérica. Compare medições equivalentes em horas conhecidas. Estime uma taxa indicativa em pontos percentuais por 100 horas e projete um limiar de planejamento somente quando a tendência for estável. Restabeleça a linha de base após substituição ou mudança de configuração. Reduza intervalos de inspeção quando o desgaste acelerar, a aplicação mudar ou surgirem anomalias ou incertezas. Planeje peças, mão de obra, ferramentas, escopo seguro, prazo de fornecimento e parada antes da intervenção projetada. Avalie os componentes que trabalham em conjunto antes de decidir por substituição isolada, recuperação ou renovação completa do grupo de esteiras. Nenhum percentual de desgaste constitui autorização de operação.",
       "exercise": "Calcule a previsão a partir de 45% com 2.000 h e 60% com 2.600 h. Mantida a taxa, o limiar hipotético de planejamento de 80% será atingido a 3.400 h.",
       "slides": [
@@ -2150,6 +2330,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v6",
+          "kind": "advanced",
+          "title": "Taxa recente e extrapolação",
+          "rows": [
+            [
+              "Histórico",
+              "35% a 45% em 500 h: 2 pp/100 h. 45% a 70% em 500 h: 5 pp/100 h."
+            ],
+            [
+              "Investigação",
+              "Aumento de taxa orienta revisão de método, histórico e aplicação; não prova causa."
+            ]
+          ],
+          "take": "Extrapolação linear é condicional e não libera a máquina.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><path d=\"M45 32V195H380\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M55 161L185 132L315 59\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"55\" cy=\"161\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"55\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">35%</text><circle cx=\"185\" cy=\"132\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"185\" y=\"119\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">45%</text><circle cx=\"315\" cy=\"59\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"315\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">70%</text><text x=\"120\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">2 pp/100 h</text><text x=\"251\" y=\"83\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">5 pp/100 h</text><text x=\"205\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Horímetro</text></svg>"
+        },
+        {
+          "id": "a8w6",
+          "kind": "advanced",
+          "title": "Sensibilidade da previsão",
+          "rows": [
+            [
+              "Cenário A",
+              "De 60% até 80% fictícios a 2,5 pp/100 h: 800 h."
+            ],
+            [
+              "Cenário B",
+              "A 4 pp/100 h: 500 h. A taxa é hipótese; a janela diminui 300 h."
+            ]
+          ],
+          "take": "Planeje com sensibilidade, não uma data garantida."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Calcule a previsão a partir de 45% com 2.000 h e 60% com 2.600 h. Mantida a taxa, o limiar hipotético de planejamento de 80% será atingido a 3.400 h.",
@@ -2171,7 +2384,7 @@
     {
       "id": 7,
       "title": "Decisão técnica e registro",
-      "minutes": 45,
+      "minutes": 50,
       "reading": "Triagem de risco proposta: PARAR — suspeita de falha estrutural, descarrilamento iminente, deslocamento de fixação crítica ou outro perigo imediato: coloque a máquina em condição segura e encaminhe para avaliação antes da liberação. AVALIAR — desgaste anormal, vazamento, perda recorrente de tensão ou condição incerta: solicite avaliação técnica qualificada e defina prazo de acompanhamento; operação somente com autorização explícita conforme regras locais. MONITORAR — sem perigo imediato e com condição aceitável verificada: preserve as medições e programe nova inspeção. São categorias didáticas, não critérios de aceitação do fabricante. Na notificação de manutenção, registre equipamento, componente e posição exatos, valor medido e limite verificado, evidências, efeito observado, causa suspeita (não confirmada sem evidência), inspeção ou reparo recomendado, peças a confirmar, condição operacional, responsável e prazo. Vincule o acompanhamento à ordem de manutenção e encerre somente após verificar o resultado.",
       "exercise": "Elabore uma notificação para suspeita de trinca em uma sapata esquerda. Coloque em condição segura e encaminhe; solicite confirmação qualificada em vez de declarar uma causa raiz.",
       "slides": [
@@ -2378,6 +2591,23 @@
           "diagram": ""
         },
         {
+          "id": "a8v7",
+          "kind": "advanced",
+          "title": "Do fato observado ao encaminhamento",
+          "rows": [
+            [
+              "Fato",
+              "Registre posição, sintomas e condições verificadas sem transformar hipótese em fato."
+            ],
+            [
+              "Encaminhamento",
+              "Defina verificação necessária, responsável e prioridade de avaliação; não autorize operação por inferência."
+            ]
+          ],
+          "take": "Uma boa nota de manutenção permite refutar a hipótese.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"45\" y=\"18\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#304052\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"43\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Fato</text><path d=\"M210 59v12m-5 -5 5 5 5 -5\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"45\" y=\"73\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#304052\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"98\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Hipótese</text><path d=\"M210 114v12m-5 -5 5 5 5 -5\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"45\" y=\"128\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#304052\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"153\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Teste</text><path d=\"M210 169v12m-5 -5 5 5 5 -5\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"45\" y=\"183\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#5D4C21\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"208\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Decisão</text></svg>"
+        },
+        {
           "kind": "exercise",
           "title": "Exercício de campo supervisionado",
           "body": "Elabore uma notificação para suspeita de trinca em uma sapata esquerda. Coloque em condição segura e encaminhe; solicite confirmação qualificada em vez de declarar uma causa raiz.",
@@ -2399,7 +2629,7 @@
     {
       "id": 8,
       "title": "Correntes, elos e pistas de rolamento",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "A corrente transmite esforço de tração e sustenta as reações dos roletes. A perda de seção, a geometria do passo e a integridade das articulações precisam de avaliações independentes. Uma corrente com desgaste dimensional ainda moderado pode ter dano estrutural localizado. Compare as duas pistas, o histórico de trocas e os componentes conjugados.",
       "exercise": "Mapeie as pistas de ambos os lados, identifique uma interface conjugada e explique como confirmar a hipótese com medição rastreável.",
       "slides": [
@@ -2500,6 +2730,39 @@
           "id": "l8s5"
         },
         {
+          "id": "a8v8",
+          "kind": "advanced",
+          "title": "Pista de rolamento e contato lateral",
+          "rows": [
+            [
+              "Contato vertical",
+              "O rolete transfere reação à pista do elo; perda de altura altera geometria."
+            ],
+            [
+              "Contato lateral",
+              "Marcas nos flancos e flanges sugerem investigação de alinhamento e cargas laterais."
+            ]
+          ],
+          "take": "Meça e interprete as duas interfaces separadamente.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"205\" cy=\"80\" r=\"58\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"110\" y=\"135\" width=\"190\" height=\"40\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"78\" width=\"20\" height=\"86\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"290\" y=\"78\" width=\"20\" height=\"86\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M205 9V42m-8 -8 8 8 8 -8\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M55 122H97m-7 -7 7 7 -7 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"205\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Pista do elo</text><text x=\"48\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Lateral</text></svg>"
+        },
+        {
+          "id": "a8w8",
+          "kind": "advanced",
+          "title": "Instâncias de corrente após troca",
+          "rows": [
+            [
+              "Antes",
+              "Corrente A tem 4.000 h de serviço; roletes mantidos possuem histórico independente."
+            ],
+            [
+              "Depois",
+              "Corrente B recebe nova instância e condição inicial. Roletes mantidos não reiniciam horas."
+            ]
+          ],
+          "take": "Não concatene tendências através da substituição."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Mapeie as pistas de ambos os lados, identifique uma interface conjugada e explique como confirmar a hipótese com medição rastreável.",
@@ -2510,7 +2773,7 @@
     {
       "id": 9,
       "title": "Pinos, buchas, vedações e articulações",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "Em articulações convencionais, a bucha e o pino permitem rotação relativa; a vedação e o lubrificante, quando presentes, reduzem a exposição interna a contaminantes. Desgaste externo, folga interna e falha de retenção são mecanismos diferentes. Identifique se o conjunto é selado e lubrificado, de bucha rotativa ou outra arquitetura antes de selecionar o método.",
       "exercise": "Compare três articulações, documente a posição e explique quais evidências distinguem desgaste interno, externo e falha de retenção.",
       "slides": [
@@ -2611,6 +2874,30 @@
           "id": "l9s5"
         },
         {
+          "id": "a8v9",
+          "kind": "advanced",
+          "title": "Desgaste interno e externo da bucha",
+          "rows": [
+            [
+              "Interior",
+              "O contato pino–bucha pode gerar folga acumulada e mudança do passo efetivo."
+            ],
+            [
+              "Exterior",
+              "Em arquitetura convencional, o contato com roda motriz atua no exterior da bucha."
+            ]
+          ],
+          "take": "A geometria de uma bucha rotativa pode mudar essa interação.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"205\" cy=\"120\" r=\"84\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"120\" r=\"47\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"120\" r=\"40\" fill=\"#273544\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M150 120H66\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M280 90H358\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"78\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Interno</text><text x=\"347\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Externo</text><text x=\"205\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Pino</text></svg>"
+        },
+        {
+          "id": "a8c2",
+          "kind": "case",
+          "title": "Bucha externa pouco desgastada, passo alterado",
+          "body": "As medidas externas parecem estáveis, mas o comprimento de passo aumentou em registros comparáveis.",
+          "answer": "Confirme método, contagem e arquitetura; investigue folga interna acumulada e vedação. Não trate a dimensão externa como prova de integridade interna."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Compare três articulações, documente a posição e explique quais evidências distinguem desgaste interno, externo e falha de retenção.",
@@ -2621,7 +2908,7 @@
     {
       "id": 10,
       "title": "Sapatas, garras e fixações",
-      "minutes": 50,
+      "minutes": 60,
       "reading": "A sapata distribui a reação do solo e transmite esforços de tração à corrente; a garra mobiliza resistência do terreno. Largura, perfil e aplicação formam um compromisso entre flutuação, penetração, manobra e flexão. Trincas, empenamento e fixações comprometidas são condições independentes da altura residual da garra.",
       "exercise": "Identifique perfil e largura das sapatas, registre uma medição de garra pela referência aprovada e avalie as fixações visíveis.",
       "slides": [
@@ -2722,6 +3009,39 @@
           "id": "l10s5"
         },
         {
+          "id": "a8v10",
+          "kind": "advanced",
+          "title": "Contato central versus carga de borda",
+          "rows": [
+            [
+              "Contato distribuído",
+              "Maior área efetiva pode reduzir pressão média para o mesmo peso sustentado."
+            ],
+            [
+              "Carga de borda",
+              "Em rocha irregular, a reação na extremidade pode aumentar flexão e carga na junta."
+            ]
+          ],
+          "take": "Pressão média não representa tensão local na sapata.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"30\" y=\"96\" width=\"160\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"96\" width=\"160\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M110 38V90m-8 -9 8 9 8 -9\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M310 38V90m-8 -9 8 9 8 -9\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M90 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M168 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M374 174V120m-7 8 7 -8 7 8\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Distribuído</text><text x=\"310\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Borda</text></svg>"
+        },
+        {
+          "id": "a8w10",
+          "kind": "advanced",
+          "title": "Pressão média: dois cenários",
+          "rows": [
+            [
+              "Área A",
+              "800 kN / 5 m² = 160 kPa."
+            ],
+            [
+              "Área B",
+              "800 kN / 6,4 m² = 125 kPa. Redução ideal de 21,875%, sem inferir tensão local."
+            ]
+          ],
+          "take": "A escolha da sapata depende da aplicação aprovada."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Identifique perfil e largura das sapatas, registre uma medição de garra pela referência aprovada e avalie as fixações visíveis.",
@@ -2732,7 +3052,7 @@
     {
       "id": 11,
       "title": "Rodas motrizes, segmentos e engrenamento",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "A roda motriz converte torque em esforço tangencial na esteira. A interação depende do passo e do perfil de contato do conjunto. Uma incompatibilidade entre peça nova e componente conjugado desgastado pode deslocar o contato e concentrar esforços. Examine dentes, segmentos, fixações, buchas ou ressaltos e condição de tensionamento como sistema.",
       "exercise": "Registre perfil e marcas de contato da roda motriz e identifique a superfície conjugada; elabore escopo de confirmação sem desmontagem.",
       "slides": [
@@ -2833,6 +3153,30 @@
           "id": "l11s5"
         },
         {
+          "id": "a8v11",
+          "kind": "advanced",
+          "title": "Passo e posição de contato",
+          "rows": [
+            [
+              "Compatível",
+              "O espaçamento dos centros e o perfil conjugado condicionam a transmissão de carga."
+            ],
+            [
+              "Desgaste",
+              "Passo alterado pode deslocar contato e concentrar esforço em regiões diferentes."
+            ]
+          ],
+          "take": "A figura é conceitual, sem perfil de engrenamento calculado.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"60\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M20 166V143L64 110L108 143L164 110L208 143L264 110L308 143L364 110L400 143V166Z\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M360 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"210\" y=\"204\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Contato ilustrativo, não calculado</text></svg>"
+        },
+        {
+          "id": "a8c3",
+          "kind": "case",
+          "title": "Desgaste localizado em segmento novo",
+          "body": "Um segmento novo apresenta marca de contato deslocada; segmentos vizinhos e corrente foram mantidos.",
+          "answer": "Verifique compatibilidade de todos os perfis, passo, montagem e condição das fixações. Avalie integridade antes da disposição; não presuma que nova peça resolve o engrenamento."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Registre perfil e marcas de contato da roda motriz e identifique a superfície conjugada; elabore escopo de confirmação sem desmontagem.",
@@ -2843,7 +3187,7 @@
     {
       "id": 12,
       "title": "Roletes, rodas-guia e distribuição de carga",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Roletes inferiores transferem reações entre estrutura e esteira; superiores sustentam o retorno quando existentes. A roda-guia orienta a trajetória e participa do sistema de tensionamento. Pistas e flanges têm funções e critérios distintos. Vazamento, irregularidade de rolamento e desgaste lateral podem ser relacionados, mas a causa inicial exige confirmação.",
       "exercise": "Mapeie roletes inferiores e superiores, compare pistas e flanges e elabore hipótese para uma assimetria, com evidência necessária para confirmação.",
       "slides": [
@@ -2944,6 +3288,39 @@
           "id": "l12s5"
         },
         {
+          "id": "a8v12",
+          "kind": "advanced",
+          "title": "Rolamento versus deslizamento",
+          "rows": [
+            [
+              "Rotação",
+              "Em funcionamento normal, há movimento relativo entre o corpo do rolete e seu apoio conforme projeto."
+            ],
+            [
+              "Restrição",
+              "Se a rotação estiver impedida, a corrente pode deslizar sobre o rolete e produzir desgaste conjugado."
+            ]
+          ],
+          "take": "Confirme por método seguro; nunca toque um rolete em movimento.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"110\" cy=\"103\" r=\"45\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M260 136A45 45 0 1 1 340 136Z\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M82 73Q111 48 137 72m-13 -1 13 1 -4 -12\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 136H340\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"28\" y=\"148\" width=\"165\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"227\" y=\"148\" width=\"165\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M246 180H373m-8 -6 8 6 -8 6\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Rolamento</text><text x=\"310\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Deslizamento</text></svg>"
+        },
+        {
+          "id": "a8w12",
+          "kind": "advanced",
+          "title": "Mapa de desgaste: concentração local",
+          "rows": [
+            [
+              "Dado hipotético",
+              "Seis posições: 40, 42, 68, 41, 39 e 40% em referências comparáveis."
+            ],
+            [
+              "Interpretação",
+              "A média de 45% oculta a posição 3. Avalie condição local, marcas conjugadas e integridade."
+            ]
+          ],
+          "take": "Não use média para dispensar avaliação de anomalia local."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Mapeie roletes inferiores e superiores, compare pistas e flanges e elabore hipótese para uma assimetria, com evidência necessária para confirmação.",
@@ -2954,7 +3331,7 @@
     {
       "id": 13,
       "title": "Tensionadores, recuo e energia armazenada",
-      "minutes": 55,
+      "minutes": 60,
       "reading": "O ajuste da posição da roda-guia e a acomodação de choques são funções relacionadas, porém distintas. Em arranjos convencionais com mola e cilindro de ajuste a graxa, o conjunto de recuo pode armazenar energia mesmo com a máquina desligada. Não presuma que todos os rodantes utilizam essa arquitetura. Compare flecha, condição de aplicação e registros anteriores somente pela metodologia aplicável. Intervenções em sistemas de recuo ou pressão exigem procedimento autorizado e pessoal qualificado.",
       "exercise": "No modelo 3D, identifique mola, ajuste e roda-guia. Em campo supervisionado, documente a arquitetura e as fontes de energia sem intervenção no conjunto.",
       "slides": [
@@ -3054,6 +3431,23 @@
           "id": "l13s5"
         },
         {
+          "id": "a8v13",
+          "kind": "advanced",
+          "title": "Ajuste de posição e recuo",
+          "rows": [
+            [
+              "Ajuste",
+              "Estabelece geometria de referência conforme arquitetura."
+            ],
+            [
+              "Recuo",
+              "Acomoda deslocamento transitório; energia pode permanecer armazenada."
+            ]
+          ],
+          "take": "Não use animação para inferir curso, pressão ou procedimento.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"36\" y=\"126\" width=\"338\" height=\"52\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"335\" cy=\"90\" r=\"37\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"198\" y=\"73\" width=\"92\" height=\"34\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M53 90H72l12 -30 24 60 24 -60 24 60 24 -30h18\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M335 26V49m-7 -7 7 7 7 -7\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Energia elástica</text><text x=\"244\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Ajuste</text><text x=\"205\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Esquema funcional genérico</text></svg>"
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "No modelo 3D, identifique mola, ajuste e roda-guia. Em campo supervisionado, documente a arquitetura e as fontes de energia sem intervenção no conjunto.",
@@ -3064,7 +3458,7 @@
     {
       "id": 14,
       "title": "Suspensão, bogies, barra equalizadora e estrutura",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "Em tratores com suspensão apropriada, barra equalizadora, pivôs e bogies permitem movimentos relativos e influenciam a transferência de reações ao terreno. Não presuma que todos os modelos compartilham a mesma geometria. A distribuição real depende da posição do centro de gravidade, da aplicação, das condições do terreno e do estado dos apoios. Desgaste assimétrico pode indicar carregamento ou geometria anormal, mas não confirma causa estrutural sem verificação.",
       "exercise": "Explore o bogie 3D e identifique os caminhos de reação. Elabore um mapa de desgaste por posição de rolete e relacione-o aos apoios visíveis.",
       "slides": [
@@ -3164,6 +3558,30 @@
           "id": "l14s5"
         },
         {
+          "id": "a8v14",
+          "kind": "advanced",
+          "title": "Equilíbrio ideal de dois apoios",
+          "rows": [
+            [
+              "Exemplo",
+              "Carga vertical de 240 kN a 0,75 m de A, vão de 2 m: A = 150 kN, B = 90 kN."
+            ],
+            [
+              "Limitação",
+              "Suspensão real tem geometria, impactos e condições de terreno que não estão neste modelo."
+            ]
+          ],
+          "take": "As reações calculadas não são capacidades nominais.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"45\" y=\"101\" width=\"330\" height=\"26\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M169 28V95m-8 -9 8 9 8 -9\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"169\" y=\"19\" font-size=\"16\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">240 kN</text><path d=\"M75 189V131m-8 10 8 -10 8 10\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"75\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">A: 150 kN</text><path d=\"M345 189V131m-8 10 8 -10 8 10\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"345\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">B: 90 kN</text><text x=\"210\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">L = 2 m</text><text x=\"119\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">x = 0,75 m</text></svg>"
+        },
+        {
+          "id": "a8c4",
+          "kind": "case",
+          "title": "Assimetria após mudança de terreno",
+          "body": "Desgaste lateral cresce no lado direito e há marcas em guias após operação em terreno inclinado.",
+          "answer": "Relacione aplicação e localização, compare geometria e apoios, verifique componentes conjugados por método seguro. Carga lateral é hipótese; não atribua culpa operacional sem evidência."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Explore o bogie 3D e identifique os caminhos de reação. Elabore um mapa de desgaste por posição de rolete e relacione-o aos apoios visíveis.",
@@ -3174,7 +3592,7 @@
     {
       "id": 15,
       "title": "Pás hidráulicas de mineração: rodante 6030",
-      "minutes": 60,
+      "minutes": 65,
       "reading": "A literatura pública da Cat descreve sapatas de rodante para as pás 6030–6090 com regiões de rolamento e acionamento tratadas para resistir ao desgaste. A 6030 possui configurações com tensionamento hidráulico autoajustável e acumulador; a arquitetura pode variar com a geração. Use as referências aplicáveis ao número de série. Pistas, ressaltos, pinos, buchas e retenções devem ser avaliados segundo suas funções e critérios próprios. A ficha não substitui procedimento de manutenção ou teste de pressão.",
       "exercise": "No modelo 3D, identifique pistas, corpo, ressalto e pino. Em inspeção supervisionada, elabore um registro por posição, sem aplicar dimensões do modelo virtual à máquina.",
       "slides": [
@@ -3274,6 +3692,23 @@
           "id": "l15s5"
         },
         {
+          "id": "a8v15",
+          "kind": "advanced",
+          "title": "Regiões funcionais da sapata fundida",
+          "rows": [
+            [
+              "Pistas e ressalto",
+              "Pistas recebem reações de rolamento; ressalto recebe esforço na interface motriz aplicável."
+            ],
+            [
+              "Articulação",
+              "Retenção e integridade são avaliadas separadamente da perda dimensional."
+            ]
+          ],
+          "take": "A figura não representa desenho dimensional da 6030.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"35\" y=\"130\" width=\"350\" height=\"49\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"98\" width=\"95\" height=\"33\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"265\" y=\"98\" width=\"95\" height=\"33\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"175\" y=\"62\" width=\"70\" height=\"68\" rx=\"4\" fill=\"#4E99C4\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"155\" r=\"21\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"345\" cy=\"155\" r=\"21\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"105\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Pista</text><text x=\"210\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Ressalto</text><text x=\"210\" y=\"207\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Pino e retenção</text></svg>"
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "No modelo 3D, identifique pistas, corpo, ressalto e pino. Em inspeção supervisionada, elabore um registro por posição, sem aplicar dimensões do modelo virtual à máquina.",
@@ -3284,7 +3719,7 @@
     {
       "id": 16,
       "title": "Metalurgia e engenharia de materiais do rodante",
-      "minutes": 80,
+      "minutes": 90,
       "reading": "A seleção do material do rodante deve conciliar resistência à perda de seção e capacidade de suportar impactos, contatos repetidos e concentrações de tensão. Tratamentos térmicos alteram microestrutura e propriedades, mas não é possível identificar a liga, dureza ou profundidade endurecida pelo aspecto superficial. O diagnóstico exige rastreabilidade de peça, histórico e ensaios qualificados.",
       "exercise": "Elabore um plano de investigação de uma peça com dano prematuro, separando evidências de aplicação, montagem, geometria e material.",
       "slides": [
@@ -3423,6 +3858,39 @@
           "id": "l16s7"
         },
         {
+          "id": "a8v16",
+          "kind": "advanced",
+          "title": "Propriedades em função da profundidade",
+          "rows": [
+            [
+              "Superfície",
+              "Em peça com endurecimento localizado, a dureza pode variar em função da profundidade."
+            ],
+            [
+              "Núcleo",
+              "Propriedades distintas podem atender ao compromisso entre desgaste e integridade; dependem do projeto."
+            ]
+          ],
+          "take": "Não estime dureza ou profundidade por aparência.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"36\" y=\"24\" width=\"348\" height=\"48\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"36\" y=\"24\" width=\"348\" height=\"17\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M45 101V201H380\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 112H113Q146 112 181 160T240 183H370\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"205\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Superfície</text><text x=\"205\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Profundidade (qualitativa)</text><text x=\"110\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Dureza relativa</text></svg>"
+        },
+        {
+          "id": "a8w16",
+          "kind": "advanced",
+          "title": "Dano precoce em lote de peças",
+          "rows": [
+            [
+              "Amostra",
+              "Duas peças de um lote têm dano, mas ambas trabalharam na mesma frente."
+            ],
+            [
+              "Investigação",
+              "Compare peças de outros lotes e aplicações; preserve superfícies e solicite ensaios qualificados."
+            ]
+          ],
+          "take": "Correlação de lote não confirma defeito de fabricação."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Elabore um plano de investigação de uma peça com dano prematuro, separando evidências de aplicação, montagem, geometria e material.",
@@ -3433,7 +3901,7 @@
     {
       "id": 17,
       "title": "Tribologia avançada e mecanismos de desgaste",
-      "minutes": 85,
+      "minutes": 95,
       "reading": "A tribologia estuda atrito, lubrificação e desgaste. Em material rodante, desgaste abrasivo, adesivo, fadiga superficial, impacto e corrosão podem coexistir. Uma assinatura visual sustenta hipóteses, não prova isoladamente a causa. Use informações de aplicação, contato conjugado, histórico e medidas comparáveis para separar mecanismo imediato e causa iniciadora.",
       "exercise": "Escolha duas assinaturas de dano na central de diagnóstico e construa hipóteses concorrentes com evidências capazes de confirmá-las ou refutá-las.",
       "slides": [
@@ -3572,6 +4040,39 @@
           "id": "l17s7"
         },
         {
+          "id": "a8v17",
+          "kind": "advanced",
+          "title": "Abrasão: partículas presas e livres",
+          "rows": [
+            [
+              "Dois corpos",
+              "Asperezas ou partículas presas podem sulcar a superfície conjugada."
+            ],
+            [
+              "Três corpos",
+              "Partículas livres entre superfícies podem rolar, deslizar ou se incrustar."
+            ]
+          ],
+          "take": "Mecanismos podem coexistir e mudar durante o serviço.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"20\" y=\"40\" width=\"180\" height=\"29\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"142\" width=\"180\" height=\"32\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"40\" width=\"180\" height=\"29\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"142\" width=\"180\" height=\"32\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M38 69l12 74 12 -74Z\" fill=\"#D4AF37\"/><path d=\"M88 69l12 74 12 -74Z\" fill=\"#D4AF37\"/><path d=\"M138 69l12 74 12 -74Z\" fill=\"#D4AF37\"/><path d=\"M240 104l11 -13 13 9 -4 15 -15 1Z\" fill=\"#D4AF37\"/><path d=\"M290 116l11 -13 13 9 -4 15 -15 1Z\" fill=\"#D4AF37\"/><path d=\"M340 104l11 -13 13 9 -4 15 -15 1Z\" fill=\"#D4AF37\"/><text x=\"110\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Dois corpos</text><text x=\"310\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Três corpos</text></svg>"
+        },
+        {
+          "id": "a8w17",
+          "kind": "advanced",
+          "title": "Sensibilidade do modelo de Archard",
+          "rows": [
+            [
+              "Hipóteses",
+              "K e distância constantes; carga dobra e dureza aumenta 25%."
+            ],
+            [
+              "Resultado",
+              "V₂/V₁ = 2/1,25 = 1,6 no modelo ideal. Não extrapole para mecanismos diferentes."
+            ]
+          ],
+          "take": "Modelo de sensibilidade não é previsão de vida real."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Escolha duas assinaturas de dano na central de diagnóstico e construa hipóteses concorrentes com evidências capazes de confirmá-las ou refutá-las.",
@@ -3582,7 +4083,7 @@
     {
       "id": 18,
       "title": "Metrologia avançada e interpretação dimensional",
-      "minutes": 90,
+      "minutes": 100,
       "reading": "O resultado de medição depende da definição da grandeza, do método, das referências e da incerteza. Repetibilidade não elimina viés. A incerteza combinada pode incluir contribuições estatísticas e outras fontes, com covariâncias quando relevantes. Limites e curvas OEM devem corresponder à peça e ao método. Próximo a um limite, decisão exige regra de decisão autorizada, não arredondamento conveniente.",
       "exercise": "Utilize o laboratório de incerteza com três leituras fictícias; explique quais contribuições estão ausentes e por que o resultado não define descarte.",
       "slides": [
@@ -3721,6 +4222,39 @@
           "id": "l18s7"
         },
         {
+          "id": "a8v18",
+          "kind": "advanced",
+          "title": "Resultado próximo de limite hipotético",
+          "rows": [
+            [
+              "Intervalo",
+              "100,1 ± 0,2 mm cruza o limite inferior fictício de 100,0 mm."
+            ],
+            [
+              "Decisão",
+              "Aplique a regra de decisão autorizada e considere a definição da grandeza e incerteza."
+            ]
+          ],
+          "take": "Não arredonde para obter resultado conveniente.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"40\" y=\"45\" width=\"170\" height=\"130\" fill=\"#ED5159\" opacity=\".14\"/><path d=\"M40 175H380\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 45V175\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M167.5 112H337.5M167.5 101V123M337.5 101V123\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"252.5\" cy=\"112\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"210\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">Limite fictício</text><text x=\"252\" y=\"95\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">100,1 ± 0,2 mm</text><text x=\"40\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">99,6</text><text x=\"210\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">100,0</text><text x=\"380\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">100,4</text></svg>"
+        },
+        {
+          "id": "a8w18",
+          "kind": "advanced",
+          "title": "Incerteza da diferença",
+          "rows": [
+            [
+              "Duas medidas",
+              "108,0 e 107,9 mm, com incertezas-padrão independentes de 0,1 mm cada."
+            ],
+            [
+              "Resultado",
+              "Diferença −0,1 mm; u da diferença ≈0,141 mm. Dependências alteram o cálculo."
+            ]
+          ],
+          "take": "Não atribua significado excessivo à diferença pequena."
+        },
+        {
           "kind": "exercise",
           "title": "Exercício supervisionado",
           "body": "Utilize o laboratório de incerteza com três leituras fictícias; explique quais contribuições estão ausentes e por que o resultado não define descarte.",
@@ -3731,7 +4265,7 @@
     {
       "id": 19,
       "title": "Confiabilidade, economia e estratégia de intervenção",
-      "minutes": 80,
+      "minutes": 90,
       "reading": "O objetivo da gestão de rodante é sustentar função e integridade com custo e indisponibilidade controlados. Projeções de desgaste são condicionais; não são previsão garantida de falha. Componentes conjugados devem ser avaliados como sistema. Planejamento requer recursos, documentação, prazo, risco e verificação pós-intervenção. Compare alternativas tecnicamente admissíveis por custo por hora produtiva e exposição a incerteza.",
       "exercise": "Compare duas alternativas admissíveis no laboratório de substituição, varie as horas produtivas e o custo de parada e documente a sensibilidade da escolha.",
       "slides": [
@@ -3868,6 +4402,30 @@
           "body": "Projeção fictícia indica 800 h até limiar, utilização 20 h/dia e preparação 50 dias; integridade ainda precisa de avaliação.",
           "answer": "A margem é −10 dias. Antecipe suprimentos e avaliação técnica, revise tendência e alternativas admissíveis; não confunda prazo calculado com autorização para operar. Defina a disposição com pessoal qualificado.",
           "id": "l19s7"
+        },
+        {
+          "id": "a8v19",
+          "kind": "advanced",
+          "title": "Janela de planejamento versus prazo",
+          "rows": [
+            [
+              "Projeção",
+              "800 h a 20 h/dia = 40 dias hipotéticos disponíveis."
+            ],
+            [
+              "Preparação",
+              "Prazo de 50 dias: margem −10 dias. Antecipe avaliação e recursos."
+            ]
+          ],
+          "take": "Margem de planejamento não estabelece segurança operacional.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"40\" y=\"64\" width=\"264\" height=\"34\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"137\" width=\"330\" height=\"34\" rx=\"4\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"171\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Disponível</text><text x=\"205\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Preparação</text><text x=\"172\" y=\"87\" font-size=\"17\" text-anchor=\"middle\" fill=\"#0B0F14\" font-family=\"Arial,sans-serif\">40 d</text><text x=\"205\" y=\"160\" font-size=\"17\" text-anchor=\"middle\" fill=\"#0B0F14\" font-family=\"Arial,sans-serif\">50 d</text><text x=\"205\" y=\"219\" font-size=\"22\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">−10 d</text></svg>"
+        },
+        {
+          "id": "a8c5",
+          "kind": "case",
+          "title": "Economia sensível à vida útil",
+          "body": "A alternativa A custa 130.000 UM e prevê 5.000 h; B custa 195.000 UM e prevê 9.000 h, incluindo parada. Ambas são tecnicamente admissíveis.",
+          "answer": "A custa 26 UM/h e B 21,67 UM/h. Se B durar 7.500 h, empata com A. Teste sensibilidade e documente incerteza de vida; a comparação não substitui avaliação técnica."
         },
         {
           "kind": "exercise",
@@ -4096,6 +4654,42 @@
       "title": "Compra urgente ou substituição programada",
       "observation": "Projeção fictícia indica 800 h até limiar, utilização 20 h/dia e preparação 50 dias; integridade ainda precisa de avaliação.",
       "answer": "A margem é −10 dias. Antecipe suprimentos e avaliação técnica, revise tendência e alternativas admissíveis; não confunda prazo calculado com autorização para operar. Defina a disposição com pessoal qualificado."
+    },
+    {
+      "id": 18,
+      "title": "Foto sem localização",
+      "observation": "Uma foto mostra um sulco, mas não identifica lado, posição ou componente.",
+      "answer": "Identifique o registro, solicite localização e condição de coleta. Só então compare marcas conjugadas e histórico. Não atribua causa pela imagem."
+    },
+    {
+      "id": 19,
+      "title": "Referência de máquina incompatível",
+      "observation": "Uma tabela de trator foi proposta para avaliar sapata fundida de uma pá de mineração.",
+      "answer": "Rejeite a transferência automática. Identifique série, peça, geometria, método e referência autorizada do arranjo. Registre dimensões brutas até confirmação."
+    },
+    {
+      "id": 20,
+      "title": "Bucha externa pouco desgastada, passo alterado",
+      "observation": "As medidas externas parecem estáveis, mas o comprimento de passo aumentou em registros comparáveis.",
+      "answer": "Confirme método, contagem e arquitetura; investigue folga interna acumulada e vedação. Não trate a dimensão externa como prova de integridade interna."
+    },
+    {
+      "id": 21,
+      "title": "Desgaste localizado em segmento novo",
+      "observation": "Um segmento novo apresenta marca de contato deslocada; segmentos vizinhos e corrente foram mantidos.",
+      "answer": "Verifique compatibilidade de todos os perfis, passo, montagem e condição das fixações. Avalie integridade antes da disposição; não presuma que nova peça resolve o engrenamento."
+    },
+    {
+      "id": 22,
+      "title": "Assimetria após mudança de terreno",
+      "observation": "Desgaste lateral cresce no lado direito e há marcas em guias após operação em terreno inclinado.",
+      "answer": "Relacione aplicação e localização, compare geometria e apoios, verifique componentes conjugados por método seguro. Carga lateral é hipótese; não atribua culpa operacional sem evidência."
+    },
+    {
+      "id": 23,
+      "title": "Economia sensível à vida útil",
+      "observation": "A alternativa A custa 130.000 UM e prevê 5.000 h; B custa 195.000 UM e prevê 9.000 h, incluindo parada. Ambas são tecnicamente admissíveis.",
+      "answer": "A custa 26 UM/h e B 21,67 UM/h. Se B durar 7.500 h, empata com A. Teste sensibilidade e documente incerteza de vida; a comparação não substitui avaliação técnica."
     }
   ],
   "glossary": [

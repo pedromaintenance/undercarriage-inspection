@@ -4,7 +4,7 @@
     {
       "id": 0,
       "title": "Safety and isolation",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Park on firm, level ground in a designated area. Lower attachments, apply parking controls, shut down and follow site lockout/tagout. Verify isolation and control stored energy before touching components. Wear site-required PPE. Track joints, rollers, sprockets and idlers create crush points. Recoil springs, grease adjusters and hydraulic accumulators can retain dangerous energy: do not loosen fittings or dismantle tensioning assemblies during inspection. Never work beneath unsupported equipment. If repositioning is required, clear all people and tools, use an authorised operator under site controls, then re-establish isolation. Never measure a moving track.",
       "exercise": "Demonstrate a safe isolation plan and identify three stored-energy hazards before approaching.",
       "slides": [
@@ -236,6 +236,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v0",
+          "kind": "advanced",
+          "title": "Visible and residual energy",
+          "rows": [
+            [
+              "Engine stopped",
+              "Absence of movement does not demonstrate absence of pressure, gravitational load or elastic preload."
+            ],
+            [
+              "Verification",
+              "Identify sources and verify controls by site procedure before entering the hazard zone."
+            ]
+          ],
+          "take": "Do not use a stopped engine as a zero-energy criterion.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"36\" y=\"126\" width=\"338\" height=\"52\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"335\" cy=\"90\" r=\"37\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"198\" y=\"73\" width=\"92\" height=\"34\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M53 90H72l12 -30 24 60 24 -60 24 60 24 -30h18\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M335 26V49m-7 -7 7 7 7 -7\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Elastic energy</text><text x=\"244\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Adjustment</text><text x=\"205\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Generic functional sketch</text></svg>"
+        },
+        {
+          "id": "a8w0",
+          "kind": "advanced",
+          "title": "Unidentified energy in scope",
+          "rows": [
+            [
+              "Condition",
+              "The record does not identify residual spring energy; engine is off."
+            ],
+            [
+              "Decision",
+              "Do not start work. Request identification and verification of specific controls."
+            ]
+          ],
+          "take": "Controls must match the energy source."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "Demonstrate a safe isolation plan and identify three stored-energy hazards before approaching.",
@@ -257,7 +290,7 @@
     {
       "id": 1,
       "title": "Anatomy and load paths",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "The undercarriage supports machine weight, distributes ground pressure, guides the track and transmits traction. The final drive supplies torque to the sprocket; the track transfers force to the ground. Lower rollers support weight, carrier rollers support the return run, and idlers guide the track. On conventional steel chains, links form roller paths, pins connect links, bushings provide articulation and sprocket engagement, and shoes and grousers provide flotation and grip. Track frames, guides, guards and fasteners maintain alignment. Equalizer bars, pivot shafts and bogies are fitted on certain dozers. Distinguish high-drive and conventional arrangements, sealed and lubricated tracks, rotating-bushing designs and cast-pad systems.",
       "exercise": "Trace the load path from the ground to the frame and from the final drive to the ground.",
       "slides": [
@@ -638,6 +671,39 @@
           "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part6\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>"
         },
         {
+          "id": "a8v1",
+          "kind": "advanced",
+          "title": "Load path and ground reaction",
+          "rows": [
+            [
+              "Vertical load",
+              "The frame transfers load through supports, rollers, rails and shoes."
+            ],
+            [
+              "Drive force",
+              "Drive torque produces tangential force; ground reaction depends on contact and adhesion."
+            ]
+          ],
+          "take": "Vertical and longitudinal load paths differ and interact.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"42\" y=\"64\" width=\"330\" height=\"32\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M205 16V59m-9 -10 9 10 9 -10\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"95\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M95 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"165\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M165 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"235\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M235 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"305\" cy=\"135\" r=\"29\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M305 188V166m-6 7 6 -7 6 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"32\" y=\"168\" width=\"350\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M20 207H398\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"205\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">W</text><text x=\"207\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Ground reaction</text></svg>"
+        },
+        {
+          "id": "a8w1",
+          "kind": "advanced",
+          "title": "Tangential force: unit check",
+          "rows": [
+            [
+              "Data",
+              "Fictional torque 72 kN·m and radius 0.8 m."
+            ],
+            [
+              "Result",
+              "72/0.8 = 90 kN. Metres cancel; ideal force excludes losses."
+            ]
+          ],
+          "take": "Units are part of model consistency checks."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "Trace the load path from the ground to the frame and from the final drive to the ground.",
@@ -659,7 +725,7 @@
     {
       "id": 2,
       "title": "Visual inspection",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Record asset ID, model, serial number, service meter hours, component hours if known, date, working conditions, installed track type and recent repairs. Clean enough to see safely; avoid direct high-pressure jets at seals. Follow the same route on both sides: shoes and bolts, links and joints, sprocket, idler, carrier rollers, lower rollers, guards and frame, adjuster and final-drive exterior. Look for cracks, deformation, loose or missing fasteners, pin migration, oil leakage, abnormal rubbing, seized rollers, tooth damage and compacted material. Record exact position, left/right using the machine’s reference orientation, and both overall and close-up photographs. Mark inaccessible locations as not inspected. Separate operator reports from confirmed observations.",
       "exercise": "Complete a walk-around with numbered positions and evidence for each anomaly.",
       "slides": [
@@ -916,6 +982,30 @@
           "diagram": ""
         },
         {
+          "id": "a8v2",
+          "kind": "advanced",
+          "title": "Evidence map: side and position",
+          "rows": [
+            [
+              "Location",
+              "A mark on roller L03 should be related to its mating rail and neighbours."
+            ],
+            [
+              "Coverage",
+              "Record inaccessible and uninspected positions; do not mark them normal."
+            ]
+          ],
+          "take": "No record is not evidence of integrity.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"45\" y=\"42\" width=\"325\" height=\"62\" rx=\"4\" fill=\"#172430\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"75\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"75\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">1</text><circle cx=\"128\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"128\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">2</text><circle cx=\"181\" cy=\"70\" r=\"18\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"181\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">3</text><circle cx=\"234\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"234\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">4</text><circle cx=\"287\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"287\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">5</text><circle cx=\"340\" cy=\"70\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"340\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">6</text><text x=\"20\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">L</text><rect x=\"45\" y=\"137\" width=\"325\" height=\"62\" rx=\"4\" fill=\"#172430\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"75\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"75\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">1</text><circle cx=\"128\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"128\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">2</text><circle cx=\"181\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"181\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">3</text><circle cx=\"234\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"234\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">4</text><circle cx=\"287\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"287\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">5</text><circle cx=\"340\" cy=\"165\" r=\"18\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"340\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#F5F3EE\" font-family=\"Arial,sans-serif\">6</text><text x=\"20\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">R</text><text x=\"205\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Example: position 03</text></svg>"
+        },
+        {
+          "id": "a8c0",
+          "kind": "case",
+          "title": "Photo without location",
+          "body": "A photo shows a groove but no side, position or component.",
+          "answer": "Identify record, request location and collection condition. Then compare mating marks and history. Do not assign cause from image."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "Complete a walk-around with numbered positions and evidence for each anomaly.",
@@ -937,7 +1027,7 @@
     {
       "id": 3,
       "title": "Dimensional measurements",
-      "minutes": 100,
+      "minutes": 110,
       "reading": "Use calibrated callipers, depth gauges, straightedges, tapes and approved ultrasonic thickness instruments as appropriate. Check zero, calibration, surface preparation and repeatability. Record raw readings in mm, instrument and measurement method. Link rail height: measure between the prescribed reference surfaces. Bushings: measure external diameter or remaining wall thickness at designated positions; the two methods are not interchangeable. Track pitch: measure the specified multi-pitch span under the approved positioning conditions; record span and number of pitches. Grouser height: measure from the defined shoe surface. Rollers and idlers: measure tread diameter or thickness as specified and inspect flanges separately. Sprocket: use the applicable tooth-profile gauge or template. Sag is a separate geometry/tension measurement, not pitch extension. Use the exact model procedure and range; excessive tension increases joint and bearing loads, while insufficient tension can increase derailment risk. Do not adjust tension as part of an inspection without separate authorisation and procedure.",
       "exercise": "Repeat a measurement, compare readings and document any discrepancy. Select the matching wear chart by part number and method.",
       "slides": [
@@ -1301,6 +1391,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v3",
+          "kind": "advanced",
+          "title": "Intervals and measured span",
+          "rows": [
+            [
+              "Counting",
+              "Five consecutive centres define four pitch intervals."
+            ],
+            [
+              "Comparison",
+              "If fictional span is 1,008 mm, mean pitch is 252 mm. Use the applicable method."
+            ]
+          ],
+          "take": "The sketch explains geometry, not the measurement procedure.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"46\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"46\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">1</text><circle cx=\"128\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"128\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">2</text><circle cx=\"210\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"210\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">3</text><circle cx=\"292\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"292\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">4</text><circle cx=\"374\" cy=\"103\" r=\"22\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"374\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">5</text><path d=\"M46 140V180M374 140V180M46 164H374\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"210\" y=\"193\" font-size=\"17\" text-anchor=\"middle\" fill=\"#D4AF37\" font-family=\"Arial,sans-serif\">L = 1 008 mm</text><text x=\"87\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"169\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"251\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"333\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">P</text><text x=\"210\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">4 intervals</text></svg>"
+        },
+        {
+          "id": "a8w3",
+          "kind": "advanced",
+          "title": "Interval counting error",
+          "rows": [
+            [
+              "Data",
+              "Seven centres and a 1,512 mm span."
+            ],
+            [
+              "Calculation",
+              "Divide by six for 252 mm; dividing by seven contradicts geometry."
+            ]
+          ],
+          "take": "Verify start and end points."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "Repeat a measurement, compare readings and document any discrepancy. Select the matching wear chart by part number and method.",
@@ -1322,7 +1445,7 @@
     {
       "id": 4,
       "title": "Wear mechanisms and diagnosis",
-      "minutes": 75,
+      "minutes": 85,
       "reading": "Abrasion removes material; impact can deform or fracture parts; cyclic contact stress can cause pitting and spalling; lubrication loss can promote adhesive wear and heat. One-sided flange wear suggests possible misalignment or side loading; verify guides and geometry. Hooked sprocket teeth with pitch extension suggest poor meshing and possible internal joint wear; confirm both measurements. A flat roller tread suggests possible seizure; verify using an approved method. A hot joint or oil leak warrants investigation even at low measured wear. Packed wet clay or frozen soil can raise effective track tension. Repeated tight turns, unsuitable shoe width, high travel speed and abrasive ground can accelerate wear. Investigate operating history without blaming the operator. Diagnose with evidence; wear percentage alone cannot establish safe operating condition.",
       "exercise": "For a flat roller tread, list a symptom, two hypotheses, confirmation method and consequence.",
       "slides": [
@@ -1594,6 +1717,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v4",
+          "kind": "advanced",
+          "title": "Observed damage versus mechanism",
+          "rows": [
+            [
+              "Grooves",
+              "Particles and sliding may produce grooves; similar marks can have other origins."
+            ],
+            [
+              "Spalling",
+              "Detached fragments may result from contact fatigue, impact or prior damage."
+            ]
+          ],
+          "take": "A visual signature alone does not establish root cause.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"30\" y=\"54\" width=\"160\" height=\"120\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"54\" width=\"160\" height=\"120\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M40 75H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 95H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 115H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 135H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 155H180\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 76l22 -7 12 18 -12 12 -22 -8Z\" fill=\"#0B0F14\" stroke=\"#ED5159\" stroke-width=\"2\"/><path d=\"M320 113l25 -7 12 19 -21 15 -17 -12Z\" fill=\"#0B0F14\" stroke=\"#ED5159\" stroke-width=\"2\"/><path d=\"M270 142l18 -8 16 16 -10 12Z\" fill=\"#0B0F14\" stroke=\"#ED5159\" stroke-width=\"2\"/><text x=\"110\" y=\"202\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Grooves</text><text x=\"310\" y=\"202\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Spalling</text></svg>"
+        },
+        {
+          "id": "a8w4",
+          "kind": "advanced",
+          "title": "Combined corrosion and abrasion",
+          "rows": [
+            [
+              "Observation",
+              "Oxidized surface has recent scoring and pits; wet exposure recorded."
+            ],
+            [
+              "Hypothesis",
+              "Abrasive contact may remove corrosion products. Verify history and mating condition."
+            ]
+          ],
+          "take": "Do not identify chemical mechanism by colour alone."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "For a flat roller tread, list a symptom, two hypotheses, confirmation method and consequence.",
@@ -1615,7 +1771,7 @@
     {
       "id": 5,
       "title": "Machine families: dozers, excavators and mining shovels",
-      "minutes": 65,
+      "minutes": 75,
       "reading": "Cat D6–D9 and larger dozers: identify sprocket arrangement, track group, suspension and shoe type. Include sprocket segments, frame seals, equalizer bar and pivot or bogie areas when fitted. Excavators: inspect low-mounted sprocket, final-drive housing, guide alignment, idler, rollers and track chain; consider travel duty and side loading. Cat 6030 hydraulic mining shovels: inspect cast track pads, pin retention, pad drive lugs, roller paths, sprocket engagement, crawler frames, rollers, idlers and visible tensioning-system leakage. Applicable 6030 configurations have hydraulic self-adjusting tensioning with accumulators; never apply a dozer grease-adjuster procedure or wear chart. Verify the exact serial number and configuration. Steel-track course only; rubber-track equipment requires separate methods.",
       "exercise": "Explain why a 6030 tensioning inspection cannot be copied from a D8 procedure.",
       "slides": [
@@ -1872,6 +2028,30 @@
           "diagram": ""
         },
         {
+          "id": "a8v5",
+          "kind": "advanced",
+          "title": "Conventional architecture and cast pad",
+          "rows": [
+            [
+              "Conventional chain",
+              "Links, bushings and bolted shoes may form distinct interfaces."
+            ],
+            [
+              "Cast pad",
+              "May integrate rolling path, joint and drive lug; distinct criteria."
+            ]
+          ],
+          "take": "Identify installed arrangement before choosing a reference.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"23\" y=\"154\" width=\"170\" height=\"20\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"54\" cy=\"108\" r=\"19\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"32\" y=\"132\" width=\"44\" height=\"16\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"112\" cy=\"108\" r=\"19\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"90\" y=\"132\" width=\"44\" height=\"16\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"108\" r=\"19\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"148\" y=\"132\" width=\"44\" height=\"16\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"227\" y=\"150\" width=\"168\" height=\"24\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"243\" y=\"108\" width=\"40\" height=\"42\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"341\" y=\"108\" width=\"40\" height=\"42\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"291\" y=\"76\" width=\"39\" height=\"74\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"248\" cy=\"147\" r=\"12\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"374\" cy=\"147\" r=\"12\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"110\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Chain</text><text x=\"310\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Cast pad</text></svg>"
+        },
+        {
+          "id": "a8c1",
+          "kind": "case",
+          "title": "Incompatible machine reference",
+          "body": "A dozer chart is proposed for a mining shovel cast pad.",
+          "answer": "Reject automatic transfer. Identify serial, part, geometry, method and authorized arrangement reference. Record raw dimensions pending confirmation."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "Explain why a 6030 tensioning inspection cannot be copied from a D8 procedure.",
@@ -1893,7 +2073,7 @@
     {
       "id": 6,
       "title": "Wear trending and maintenance planning",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Use the approved manufacturer wear curve or Custom Track Service (CTS) for the installed component, serial-number range and measurement method. New dimensions and service limits vary; some relationships are nonlinear. Never substitute a generic formula for the approved wear chart. Compare comparable measurements at known service hours. Estimate an indicative wear rate in percentage points per 100 hours and forecast a planning threshold only when the trend is stable. Reset the baseline after replacement or a configuration change. Shorten inspection intervals when wear accelerates, application changes, anomalies arise or uncertainty increases. Plan parts, labour, tools, safe work scope, lead time and downtime before the projected intervention. Review matched-component condition before choosing isolated replacement, rebuild or complete track-group renewal. Do not treat any wear percentage as permission to continue operating.",
       "exercise": "Calculate a forecast from 45% at 2,000 h and 60% at 2,600 h. At constant rate, a hypothetical 80% planning threshold occurs at 3,400 h.",
       "slides": [
@@ -2150,6 +2330,39 @@
           "diagram": ""
         },
         {
+          "id": "a8v6",
+          "kind": "advanced",
+          "title": "Recent rate and extrapolation",
+          "rows": [
+            [
+              "History",
+              "35% to 45% over 500 h: 2 pp/100 h. 45% to 70% over 500 h: 5 pp/100 h."
+            ],
+            [
+              "Investigation",
+              "Rate increase calls for review of method, history and duty; not proof of cause."
+            ]
+          ],
+          "take": "Linear extrapolation is conditional and does not clear operation.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><path d=\"M45 32V195H380\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M55 161L185 132L315 59\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"55\" cy=\"161\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"55\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">35%</text><circle cx=\"185\" cy=\"132\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"185\" y=\"119\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">45%</text><circle cx=\"315\" cy=\"59\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"315\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">70%</text><text x=\"120\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">2 pp/100 h</text><text x=\"251\" y=\"83\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">5 pp/100 h</text><text x=\"205\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Operating hours</text></svg>"
+        },
+        {
+          "id": "a8w6",
+          "kind": "advanced",
+          "title": "Forecast sensitivity",
+          "rows": [
+            [
+              "Scenario A",
+              "From 60% to fictional 80% at 2.5 pp/100 h: 800 h."
+            ],
+            [
+              "Scenario B",
+              "At 4 pp/100 h: 500 h. Rate is an assumption; window decreases 300 h."
+            ]
+          ],
+          "take": "Plan with sensitivity, not a guaranteed date."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "Calculate a forecast from 45% at 2,000 h and 60% at 2,600 h. At constant rate, a hypothetical 80% planning threshold occurs at 3,400 h.",
@@ -2171,7 +2384,7 @@
     {
       "id": 7,
       "title": "Disposition and reporting",
-      "minutes": 45,
+      "minutes": 50,
       "reading": "Proposed risk triage: STOP — suspected structural failure, imminent derailment, displaced critical hardware or other immediate hazard: secure the machine and escalate before release. REVIEW — abnormal wear, leakage, recurring tension loss or uncertain condition: obtain qualified technical assessment and set a follow-up deadline; operation only if explicitly authorised under site rules. MONITOR — no immediate hazard and acceptable verified condition: retain measurements and schedule the next inspection. These are teaching categories, not OEM acceptance criteria. In the maintenance notification record asset, exact component/position, measured value and verified limit, evidence, observed effect, suspected cause (not confirmed unless supported), recommended inspection/repair, parts to verify, operational status, owner and due date. Link follow-up to the work order and close only after verifying the outcome.",
       "exercise": "Draft a notification for a suspected cracked left track pad. Secure and escalate; request qualified confirmation rather than declaring a root cause.",
       "slides": [
@@ -2378,6 +2591,23 @@
           "diagram": ""
         },
         {
+          "id": "a8v7",
+          "kind": "advanced",
+          "title": "From observation to disposition",
+          "rows": [
+            [
+              "Fact",
+              "Record location, symptoms and verified conditions without converting hypothesis into fact."
+            ],
+            [
+              "Disposition",
+              "Define required check, owner and assessment priority; do not clear by inference."
+            ]
+          ],
+          "take": "A good maintenance record allows the hypothesis to be refuted.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"45\" y=\"18\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#304052\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"43\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Fact</text><path d=\"M210 59v12m-5 -5 5 5 5 -5\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"45\" y=\"73\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#304052\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"98\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Hypothesis</text><path d=\"M210 114v12m-5 -5 5 5 5 -5\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"45\" y=\"128\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#304052\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"153\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Check</text><path d=\"M210 169v12m-5 -5 5 5 5 -5\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"45\" y=\"183\" width=\"330\" height=\"40\" rx=\"4\" fill=\"#5D4C21\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"210\" y=\"208\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Disposition</text></svg>"
+        },
+        {
           "kind": "exercise",
           "title": "Supervised field exercise",
           "body": "Draft a notification for a suspected cracked left track pad. Secure and escalate; request qualified confirmation rather than declaring a root cause.",
@@ -2399,7 +2629,7 @@
     {
       "id": 8,
       "title": "Track chains, links and rails",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "The chain transmits traction and supports roller reactions. Section loss, pitch geometry and joint integrity require separate assessments. A chain with moderate dimensional wear may have localized structural damage. Compare both rails, replacement history and mating components.",
       "exercise": "Map rails on both sides, identify a mating interface and explain how to verify the hypothesis with traceable measurement.",
       "slides": [
@@ -2500,6 +2730,39 @@
           "id": "l8s5"
         },
         {
+          "id": "a8v8",
+          "kind": "advanced",
+          "title": "Rolling rail and side contact",
+          "rows": [
+            [
+              "Vertical contact",
+              "The roller transfers reaction to the link rail; height loss changes geometry."
+            ],
+            [
+              "Side contact",
+              "Marks on sides and flanges suggest alignment and side-load investigation."
+            ]
+          ],
+          "take": "Measure and interpret the two interfaces separately.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"205\" cy=\"80\" r=\"58\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"110\" y=\"135\" width=\"190\" height=\"40\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"78\" width=\"20\" height=\"86\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"290\" y=\"78\" width=\"20\" height=\"86\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M205 9V42m-8 -8 8 8 8 -8\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M55 122H97m-7 -7 7 7 -7 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"205\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Link rail</text><text x=\"48\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Side</text></svg>"
+        },
+        {
+          "id": "a8w8",
+          "kind": "advanced",
+          "title": "Chain instances after replacement",
+          "rows": [
+            [
+              "Before",
+              "Chain A has 4,000 service hours; retained rollers have independent histories."
+            ],
+            [
+              "After",
+              "Chain B gets a new instance and initial condition. Retained rollers do not reset hours."
+            ]
+          ],
+          "take": "Do not concatenate trends across replacement."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Map rails on both sides, identify a mating interface and explain how to verify the hypothesis with traceable measurement.",
@@ -2510,7 +2773,7 @@
     {
       "id": 9,
       "title": "Pins, bushings, seals and joints",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "Conventional joints permit relative pin/bushing rotation; seals and lubricant, where fitted, reduce internal contaminant exposure. External wear, internal clearance and retention failure differ. Identify sealed lubricated, rotating-bushing or other architecture before selecting a method.",
       "exercise": "Compare three joints, document position and explain evidence distinguishing internal wear, external wear and retention failure.",
       "slides": [
@@ -2611,6 +2874,30 @@
           "id": "l9s5"
         },
         {
+          "id": "a8v9",
+          "kind": "advanced",
+          "title": "Internal and external bushing wear",
+          "rows": [
+            [
+              "Inside",
+              "Pin–bushing contact may generate accumulated clearance and effective pitch change."
+            ],
+            [
+              "Outside",
+              "In conventional architecture, sprocket contact acts on bushing exterior."
+            ]
+          ],
+          "take": "Rotating-bushing geometry may change this interaction.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"205\" cy=\"120\" r=\"84\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"120\" r=\"47\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"120\" r=\"40\" fill=\"#273544\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M150 120H66\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M280 90H358\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"78\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Internal</text><text x=\"347\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">External</text><text x=\"205\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Pin</text></svg>"
+        },
+        {
+          "id": "a8c2",
+          "kind": "case",
+          "title": "Little external bushing wear, changed pitch",
+          "body": "External readings appear stable but pitch span increased in comparable records.",
+          "answer": "Verify method, counting and architecture; investigate accumulated internal clearance and sealing. Do not treat external dimension as proof of internal integrity."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Compare three joints, document position and explain evidence distinguishing internal wear, external wear and retention failure.",
@@ -2621,7 +2908,7 @@
     {
       "id": 10,
       "title": "Shoes, grousers and fasteners",
-      "minutes": 50,
+      "minutes": 60,
       "reading": "Shoes distribute ground reaction and transmit traction to the chain; grousers mobilize ground resistance. Width, profile and application trade off flotation, penetration, manoeuvrability and bending. Cracks, deformation and compromised fasteners are separate from residual grouser height.",
       "exercise": "Identify shoe profile and width, record a grouser measurement at the approved datum and assess visible fasteners.",
       "slides": [
@@ -2722,6 +3009,39 @@
           "id": "l10s5"
         },
         {
+          "id": "a8v10",
+          "kind": "advanced",
+          "title": "Central contact versus edge loading",
+          "rows": [
+            [
+              "Distributed contact",
+              "Greater effective area may lower mean pressure at the same supported weight."
+            ],
+            [
+              "Edge loading",
+              "On uneven rock, edge reaction may increase bending and joint load."
+            ]
+          ],
+          "take": "Mean pressure does not represent local shoe stress.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"30\" y=\"96\" width=\"160\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"96\" width=\"160\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M110 38V90m-8 -9 8 9 8 -9\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M310 38V90m-8 -9 8 9 8 -9\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M90 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M168 170V120m-5 7 5 -7 5 7\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M374 174V120m-7 8 7 -8 7 8\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Distributed</text><text x=\"310\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Edge</text></svg>"
+        },
+        {
+          "id": "a8w10",
+          "kind": "advanced",
+          "title": "Mean pressure: two scenarios",
+          "rows": [
+            [
+              "Area A",
+              "800 kN / 5 m² = 160 kPa."
+            ],
+            [
+              "Area B",
+              "800 kN / 6.4 m² = 125 kPa. Ideal reduction 21.875%, no local stress inference."
+            ]
+          ],
+          "take": "Shoe selection depends on approved duty."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Identify shoe profile and width, record a grouser measurement at the approved datum and assess visible fasteners.",
@@ -2732,7 +3052,7 @@
     {
       "id": 11,
       "title": "Sprockets, segments and engagement",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "The sprocket converts torque into tangential track force. Engagement depends on pitch and contact profile. A mismatch between a new part and worn mating component can shift contact and concentrate loads. Examine teeth, segments, fasteners, bushings or lugs and tension condition as a system.",
       "exercise": "Record sprocket profile and contact marks and identify the mating surface; propose a non-disassembly verification scope.",
       "slides": [
@@ -2833,6 +3153,30 @@
           "id": "l11s5"
         },
         {
+          "id": "a8v11",
+          "kind": "advanced",
+          "title": "Pitch and contact position",
+          "rows": [
+            [
+              "Compatible",
+              "Centre spacing and mating profile govern load transfer."
+            ],
+            [
+              "Wear",
+              "Changed pitch may shift contact and concentrate force elsewhere."
+            ]
+          ],
+          "take": "Conceptual sketch, not a calculated engagement profile.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"60\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"72\" r=\"23\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M20 166V143L64 110L108 143L164 110L208 143L264 110L308 143L364 110L400 143V166Z\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M360 95V110\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"210\" y=\"204\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Illustrative contact, not calculated</text></svg>"
+        },
+        {
+          "id": "a8c3",
+          "kind": "case",
+          "title": "Local wear on a new segment",
+          "body": "A new segment has a shifted contact mark; neighbours and chain were retained.",
+          "answer": "Verify all profile compatibility, pitch, installation and fastener condition. Assess integrity before disposition; do not assume new part fixes engagement."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Record sprocket profile and contact marks and identify the mating surface; propose a non-disassembly verification scope.",
@@ -2843,7 +3187,7 @@
     {
       "id": 12,
       "title": "Rollers, idlers and load distribution",
-      "minutes": 60,
+      "minutes": 70,
       "reading": "Lower rollers transfer reactions between frame and track; carrier rollers support the return run where fitted. The idler guides the track and participates in tensioning. Treads and flanges have distinct functions and criteria. Leakage, irregular rolling and side wear may be related, but the initiating cause requires confirmation.",
       "exercise": "Map lower and carrier rollers, compare treads and flanges, and formulate an asymmetry hypothesis with required confirmation evidence.",
       "slides": [
@@ -2944,6 +3288,39 @@
           "id": "l12s5"
         },
         {
+          "id": "a8v12",
+          "kind": "advanced",
+          "title": "Rolling versus sliding",
+          "rows": [
+            [
+              "Rotation",
+              "In normal operation, roller body moves relative to its support as designed."
+            ],
+            [
+              "Restriction",
+              "If rotation is blocked, the chain may slide across the roller and produce mating wear."
+            ]
+          ],
+          "take": "Verify safely; never touch a moving roller.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><circle cx=\"110\" cy=\"103\" r=\"45\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M260 136A45 45 0 1 1 340 136Z\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><path d=\"M82 73Q111 48 137 72m-13 -1 13 1 -4 -12\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 136H340\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"28\" y=\"148\" width=\"165\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"227\" y=\"148\" width=\"165\" height=\"18\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M246 180H373m-8 -6 8 6 -8 6\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Rolling</text><text x=\"310\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Sliding</text></svg>"
+        },
+        {
+          "id": "a8w12",
+          "kind": "advanced",
+          "title": "Wear map: local concentration",
+          "rows": [
+            [
+              "Hypothetical data",
+              "Six positions: 40, 42, 68, 41, 39 and 40% with comparable references."
+            ],
+            [
+              "Interpretation",
+              "Mean 45% hides position 3. Assess local condition, mating marks and integrity."
+            ]
+          ],
+          "take": "Do not use mean to dismiss local anomaly."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Map lower and carrier rollers, compare treads and flanges, and formulate an asymmetry hypothesis with required confirmation evidence.",
@@ -2954,7 +3331,7 @@
     {
       "id": 13,
       "title": "Track adjusters, recoil and stored energy",
-      "minutes": 55,
+      "minutes": 60,
       "reading": "Idler positioning and shock accommodation are related but distinct functions. In conventional spring-and-grease-adjuster arrangements, the recoil assembly may store energy even with the machine shut down. Not all undercarriages use this architecture. Compare sag, operating conditions and previous records only by the applicable method. Recoil or pressure-system work requires authorized procedures and qualified personnel.",
       "exercise": "In the 3D model, identify spring, adjuster and idler. In supervised fieldwork, document architecture and energy sources without intervention.",
       "slides": [
@@ -3054,6 +3431,23 @@
           "id": "l13s5"
         },
         {
+          "id": "a8v13",
+          "kind": "advanced",
+          "title": "Position adjustment and recoil",
+          "rows": [
+            [
+              "Adjustment",
+              "Establishes reference geometry according to architecture."
+            ],
+            [
+              "Recoil",
+              "Accommodates transient displacement; energy may remain stored."
+            ]
+          ],
+          "take": "Do not infer travel, pressure or procedure from animation.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"36\" y=\"126\" width=\"338\" height=\"52\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"335\" cy=\"90\" r=\"37\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><rect x=\"198\" y=\"73\" width=\"92\" height=\"34\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M53 90H72l12 -30 24 60 24 -60 24 60 24 -30h18\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M335 26V49m-7 -7 7 7 7 -7\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Elastic energy</text><text x=\"244\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Adjustment</text><text x=\"205\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Generic functional sketch</text></svg>"
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "In the 3D model, identify spring, adjuster and idler. In supervised fieldwork, document architecture and energy sources without intervention.",
@@ -3064,7 +3458,7 @@
     {
       "id": 14,
       "title": "Suspension, bogies, equalizer bar and frame",
-      "minutes": 55,
+      "minutes": 65,
       "reading": "On suitably suspended dozers, equalizer bar, pivots and bogies allow relative movement and influence reaction transfer to ground. Do not assume all models share geometry. Actual distribution depends on centre of gravity, duty, ground and support condition. Asymmetry can indicate abnormal loading or geometry but does not prove structural cause.",
       "exercise": "Explore the 3D bogie and identify reaction paths. Build a roller-position wear map and relate it to visible supports.",
       "slides": [
@@ -3164,6 +3558,30 @@
           "id": "l14s5"
         },
         {
+          "id": "a8v14",
+          "kind": "advanced",
+          "title": "Ideal two-support equilibrium",
+          "rows": [
+            [
+              "Example",
+              "240 kN vertical load at 0.75 m from A, 2 m span: A=150 kN, B=90 kN."
+            ],
+            [
+              "Limitation",
+              "Real suspension has geometry, impacts and ground conditions absent from this model."
+            ]
+          ],
+          "take": "Calculated reactions are not load ratings.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"45\" y=\"101\" width=\"330\" height=\"26\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M169 28V95m-8 -9 8 9 8 -9\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"169\" y=\"19\" font-size=\"16\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">240 kN</text><path d=\"M75 189V131m-8 10 8 -10 8 10\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"75\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">A: 150 kN</text><path d=\"M345 189V131m-8 10 8 -10 8 10\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"345\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">B: 90 kN</text><text x=\"210\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">L = 2 m</text><text x=\"119\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">x = 0,75 m</text></svg>"
+        },
+        {
+          "id": "a8c4",
+          "kind": "case",
+          "title": "Asymmetry after terrain change",
+          "body": "Side wear increases on right with guide marks after sloped-ground duty.",
+          "answer": "Relate duty and location, compare geometry and supports, verify mating parts safely. Side load is a hypothesis; do not assign operator blame without evidence."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Explore the 3D bogie and identify reaction paths. Build a roller-position wear map and relate it to visible supports.",
@@ -3174,7 +3592,7 @@
     {
       "id": 15,
       "title": "Hydraulic mining shovels: 6030 undercarriage",
-      "minutes": 60,
+      "minutes": 65,
       "reading": "Public Cat literature describes track pads for 6030–6090 shovels with wear-resistant treated rolling and drive regions. The 6030 has configurations with self-adjusting hydraulic tensioning and an accumulator; architecture may vary by generation. Use serial-specific references. Assess rolling paths, lugs, pins, bushings and retention by their own functions and criteria. This lesson is not a maintenance or pressure-test procedure.",
       "exercise": "In the 3D model, identify paths, body, lug and pin. In supervised inspection, prepare a location-based record without applying virtual model dimensions to the machine.",
       "slides": [
@@ -3274,6 +3692,23 @@
           "id": "l15s5"
         },
         {
+          "id": "a8v15",
+          "kind": "advanced",
+          "title": "Functional regions of a cast pad",
+          "rows": [
+            [
+              "Paths and lug",
+              "Paths receive rolling reactions; lug receives force at applicable drive interface."
+            ],
+            [
+              "Joint",
+              "Retention and integrity are assessed separately from dimensional loss."
+            ]
+          ],
+          "take": "Sketch is not a 6030 dimensional drawing.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"35\" y=\"130\" width=\"350\" height=\"49\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"98\" width=\"95\" height=\"33\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"265\" y=\"98\" width=\"95\" height=\"33\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"175\" y=\"62\" width=\"70\" height=\"68\" rx=\"4\" fill=\"#4E99C4\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"155\" r=\"21\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><circle cx=\"345\" cy=\"155\" r=\"21\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"105\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Path</text><text x=\"210\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Lug</text><text x=\"210\" y=\"207\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Pin and retention</text></svg>"
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "In the 3D model, identify paths, body, lug and pin. In supervised inspection, prepare a location-based record without applying virtual model dimensions to the machine.",
@@ -3284,7 +3719,7 @@
     {
       "id": 16,
       "title": "Undercarriage metallurgy and materials engineering",
-      "minutes": 80,
+      "minutes": 90,
       "reading": "Undercarriage material selection balances resistance to section loss with impact tolerance, repeated contacts and stress concentrations. Heat treatment changes microstructure and properties, but alloy, hardness and hardened depth cannot be inferred from appearance. Diagnosis requires part traceability, history and qualified testing.",
       "exercise": "Prepare an investigation plan for early component damage, separating duty, installation, geometry and material evidence.",
       "slides": [
@@ -3423,6 +3858,39 @@
           "id": "l16s7"
         },
         {
+          "id": "a8v16",
+          "kind": "advanced",
+          "title": "Properties versus depth",
+          "rows": [
+            [
+              "Surface",
+              "In locally hardened parts, hardness may vary with depth."
+            ],
+            [
+              "Core",
+              "Different properties may balance wear and integrity; design dependent."
+            ]
+          ],
+          "take": "Do not estimate hardness or depth from appearance.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"36\" y=\"24\" width=\"348\" height=\"48\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"36\" y=\"24\" width=\"348\" height=\"17\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M45 101V201H380\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 112H113Q146 112 181 160T240 183H370\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"205\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Surface</text><text x=\"205\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Depth (qualitative)</text><text x=\"110\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Relative hardness</text></svg>"
+        },
+        {
+          "id": "a8w16",
+          "kind": "advanced",
+          "title": "Early damage in a part batch",
+          "rows": [
+            [
+              "Sample",
+              "Two parts from one batch are damaged but worked at the same duty location."
+            ],
+            [
+              "Investigation",
+              "Compare other batches and duties; preserve surfaces and request qualified tests."
+            ]
+          ],
+          "take": "Batch correlation does not confirm manufacturing defect."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Prepare an investigation plan for early component damage, separating duty, installation, geometry and material evidence.",
@@ -3433,7 +3901,7 @@
     {
       "id": 17,
       "title": "Advanced tribology and wear mechanisms",
-      "minutes": 85,
+      "minutes": 95,
       "reading": "Tribology studies friction, lubrication and wear. Abrasion, adhesion, surface fatigue, impact and corrosion may coexist in undercarriages. A visual signature supports hypotheses, not proof. Use duty, mating contact, history and comparable readings to separate immediate mechanism and initiating cause.",
       "exercise": "Choose two damage signatures in the diagnosis centre and construct competing hypotheses with confirming or refuting evidence.",
       "slides": [
@@ -3572,6 +4040,39 @@
           "id": "l17s7"
         },
         {
+          "id": "a8v17",
+          "kind": "advanced",
+          "title": "Abrasion: fixed and loose particles",
+          "rows": [
+            [
+              "Two bodies",
+              "Asperities or fixed particles may groove the mating surface."
+            ],
+            [
+              "Three bodies",
+              "Loose particles may roll, slide or become embedded between surfaces."
+            ]
+          ],
+          "take": "Mechanisms may coexist and change in service.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"20\" y=\"40\" width=\"180\" height=\"29\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"142\" width=\"180\" height=\"32\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"40\" width=\"180\" height=\"29\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"142\" width=\"180\" height=\"32\" rx=\"4\" fill=\"#536779\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><path d=\"M38 69l12 74 12 -74Z\" fill=\"#D4AF37\"/><path d=\"M88 69l12 74 12 -74Z\" fill=\"#D4AF37\"/><path d=\"M138 69l12 74 12 -74Z\" fill=\"#D4AF37\"/><path d=\"M240 104l11 -13 13 9 -4 15 -15 1Z\" fill=\"#D4AF37\"/><path d=\"M290 116l11 -13 13 9 -4 15 -15 1Z\" fill=\"#D4AF37\"/><path d=\"M340 104l11 -13 13 9 -4 15 -15 1Z\" fill=\"#D4AF37\"/><text x=\"110\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Two bodies</text><text x=\"310\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Three bodies</text></svg>"
+        },
+        {
+          "id": "a8w17",
+          "kind": "advanced",
+          "title": "Archard model sensitivity",
+          "rows": [
+            [
+              "Assumptions",
+              "K and distance fixed; load doubles and hardness increases 25%."
+            ],
+            [
+              "Result",
+              "V₂/V₁ = 2/1.25 = 1.6 in the ideal model. Do not extrapolate across mechanisms."
+            ]
+          ],
+          "take": "Sensitivity model is not actual life prediction."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Choose two damage signatures in the diagnosis centre and construct competing hypotheses with confirming or refuting evidence.",
@@ -3582,7 +4083,7 @@
     {
       "id": 18,
       "title": "Advanced metrology and dimensional interpretation",
-      "minutes": 90,
+      "minutes": 100,
       "reading": "Measurement depends on measurand definition, method, datums and uncertainty. Repeatability does not eliminate bias. Combined uncertainty may include statistical and other sources, with covariance when relevant. OEM limits and curves must match part and method. Near a limit, decisions require an authorized decision rule, not convenient rounding.",
       "exercise": "Use the uncertainty lab with three fictional readings; explain missing contributions and why the result does not determine discard.",
       "slides": [
@@ -3721,6 +4222,39 @@
           "id": "l18s7"
         },
         {
+          "id": "a8v18",
+          "kind": "advanced",
+          "title": "Result near hypothetical limit",
+          "rows": [
+            [
+              "Interval",
+              "100.1 ± 0.2 mm crosses fictional lower limit of 100.0 mm."
+            ],
+            [
+              "Decision",
+              "Apply authorized decision rule and consider measurand definition and uncertainty."
+            ]
+          ],
+          "take": "Do not round to obtain a convenient result.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"40\" y=\"45\" width=\"170\" height=\"130\" fill=\"#ED5159\" opacity=\".14\"/><path d=\"M40 175H380\" fill=\"none\" stroke=\"#C7D2DD\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 45V175\" fill=\"none\" stroke=\"#ED5159\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M167.5 112H337.5M167.5 101V123M337.5 101V123\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"252.5\" cy=\"112\" r=\"5\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"2\"/><text x=\"210\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">Fictional limit</text><text x=\"252\" y=\"95\" font-size=\"16\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">100,1 ± 0,2 mm</text><text x=\"40\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">99,6</text><text x=\"210\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">100,0</text><text x=\"380\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">100,4</text></svg>"
+        },
+        {
+          "id": "a8w18",
+          "kind": "advanced",
+          "title": "Uncertainty of a difference",
+          "rows": [
+            [
+              "Two readings",
+              "108.0 and 107.9 mm, independent standard uncertainties of 0.1 mm each."
+            ],
+            [
+              "Result",
+              "Difference −0.1 mm; standard uncertainty ≈0.141 mm. Dependencies change calculation."
+            ]
+          ],
+          "take": "Do not overinterpret a small difference."
+        },
+        {
           "kind": "exercise",
           "title": "Supervised exercise",
           "body": "Use the uncertainty lab with three fictional readings; explain missing contributions and why the result does not determine discard.",
@@ -3731,7 +4265,7 @@
     {
       "id": 19,
       "title": "Reliability, economics and intervention strategy",
-      "minutes": 80,
+      "minutes": 90,
       "reading": "Undercarriage management sustains function and integrity while controlling cost and downtime. Wear forecasts are conditional, not guaranteed failure predictions. Mating components require system assessment. Planning needs resources, documentation, lead time, risk and post-work verification. Compare technically admissible alternatives by cost per productive hour and uncertainty exposure.",
       "exercise": "Compare two admissible alternatives in the replacement lab, vary productive hours and downtime cost and document choice sensitivity.",
       "slides": [
@@ -3868,6 +4402,30 @@
           "body": "Fictional forecast indicates 800 h to threshold, utilization 20 h/day and preparation 50 days; integrity still requires assessment.",
           "answer": "Margin is −10 days. Expedite supplies and assessment, revise trend and admissible alternatives; calculated time is not authorization to operate. Obtain qualified disposition.",
           "id": "l19s7"
+        },
+        {
+          "id": "a8v19",
+          "kind": "advanced",
+          "title": "Planning window versus lead time",
+          "rows": [
+            [
+              "Forecast",
+              "800 h at 20 h/day = 40 hypothetical available days."
+            ],
+            [
+              "Preparation",
+              "50-day lead: −10 day margin. Expedite assessment and resources."
+            ]
+          ],
+          "take": "Planning margin does not establish operational safety.",
+          "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\"><rect width=\"420\" height=\"246\" rx=\"8\" fill=\"#111923\"/><rect x=\"40\" y=\"64\" width=\"264\" height=\"34\" rx=\"4\" fill=\"#D4AF37\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"137\" width=\"330\" height=\"34\" rx=\"4\" fill=\"#ED5159\" stroke=\"#C7D2DD\" stroke-width=\"1.5\"/><text x=\"171\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Available</text><text x=\"205\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#C7D2DD\" font-family=\"Arial,sans-serif\">Preparation</text><text x=\"172\" y=\"87\" font-size=\"17\" text-anchor=\"middle\" fill=\"#0B0F14\" font-family=\"Arial,sans-serif\">40 d</text><text x=\"205\" y=\"160\" font-size=\"17\" text-anchor=\"middle\" fill=\"#0B0F14\" font-family=\"Arial,sans-serif\">50 d</text><text x=\"205\" y=\"219\" font-size=\"22\" text-anchor=\"middle\" fill=\"#ED5159\" font-family=\"Arial,sans-serif\">−10 d</text></svg>"
+        },
+        {
+          "id": "a8c5",
+          "kind": "case",
+          "title": "Economics sensitive to service life",
+          "body": "Option A costs 130,000 MU for 5,000 h; B costs 195,000 MU for 9,000 h, including downtime. Both technically admissible.",
+          "answer": "A costs 26 MU/h and B 21.67 MU/h. At 7,500 h B ties A. Test sensitivity and document life uncertainty; comparison does not replace assessment."
         },
         {
           "kind": "exercise",
@@ -4096,6 +4654,42 @@
       "title": "Urgent purchase or planned replacement",
       "observation": "Fictional forecast indicates 800 h to threshold, utilization 20 h/day and preparation 50 days; integrity still requires assessment.",
       "answer": "Margin is −10 days. Expedite supplies and assessment, revise trend and admissible alternatives; calculated time is not authorization to operate. Obtain qualified disposition."
+    },
+    {
+      "id": 18,
+      "title": "Photo without location",
+      "observation": "A photo shows a groove but no side, position or component.",
+      "answer": "Identify record, request location and collection condition. Then compare mating marks and history. Do not assign cause from image."
+    },
+    {
+      "id": 19,
+      "title": "Incompatible machine reference",
+      "observation": "A dozer chart is proposed for a mining shovel cast pad.",
+      "answer": "Reject automatic transfer. Identify serial, part, geometry, method and authorized arrangement reference. Record raw dimensions pending confirmation."
+    },
+    {
+      "id": 20,
+      "title": "Little external bushing wear, changed pitch",
+      "observation": "External readings appear stable but pitch span increased in comparable records.",
+      "answer": "Verify method, counting and architecture; investigate accumulated internal clearance and sealing. Do not treat external dimension as proof of internal integrity."
+    },
+    {
+      "id": 21,
+      "title": "Local wear on a new segment",
+      "observation": "A new segment has a shifted contact mark; neighbours and chain were retained.",
+      "answer": "Verify all profile compatibility, pitch, installation and fastener condition. Assess integrity before disposition; do not assume new part fixes engagement."
+    },
+    {
+      "id": 22,
+      "title": "Asymmetry after terrain change",
+      "observation": "Side wear increases on right with guide marks after sloped-ground duty.",
+      "answer": "Relate duty and location, compare geometry and supports, verify mating parts safely. Side load is a hypothesis; do not assign operator blame without evidence."
+    },
+    {
+      "id": 23,
+      "title": "Economics sensitive to service life",
+      "observation": "Option A costs 130,000 MU for 5,000 h; B costs 195,000 MU for 9,000 h, including downtime. Both technically admissible.",
+      "answer": "A costs 26 MU/h and B 21.67 MU/h. At 7,500 h B ties A. Test sensitivity and document life uncertainty; comparison does not replace assessment."
     }
   ],
   "glossary": [

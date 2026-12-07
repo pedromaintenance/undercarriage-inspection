@@ -48,3 +48,6 @@ Four trilingual lessons (335 min proposed): materials and metallurgy, tribology,
 
 ### Applied practice
 24 trilingual exercises: 12 numeric answers (absolute tolerances, signed input, decimal comma or point, no grouping), six matching sets and six logical ordering sets. Separate from the 176 MCQs; session-only feedback, no effect on exam scores. Total 200 assessment items/sets plus separate cases and visual exercises. No service sequences or authorization. Browser tests exercise each format in every locale. General tribology references: https://www.doitpoms.ac.uk/tlplib/tribology/printall.php and https://pmc.ncbi.nlm.nih.gov/articles/PMC5398515/. Next milestone: increase assessment diversity, develop richer diagrams, reach remaining slide/case targets, and validate release candidate.
+
+## Alpha 8 — visual and applied consolidation
+20 original localized SVG diagrams, 11 worked reasoning/calculation slides and six new worked diagnostic cases embedded in the curriculum. 250 slides, 24 worked cases plus six sequential cases, 20 lessons. All new illustrations are conceptual and not OEM geometry. Reading mode now shows diagrams; duplicate exercise body removed. Public Cat maintenance guidance and NIST TN 1297 remain references. Alpha 7 passed CI; main unchanged.
