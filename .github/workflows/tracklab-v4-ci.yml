@@ -5,7 +5,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
 jobs:
   preview:
     runs-on: ubuntu-24.04
@@ -18,23 +17,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check for tracked lockfile
-        id: lock
-        run: |
-          if test -f package-lock.json; then echo "present=true" >> "$GITHUB_OUTPUT"; else echo "present=false" >> "$GITHUB_OUTPUT"; fi
-      - name: Recover exact approved dependency lock (one-time bootstrap)
-        if: steps.lock.outputs.present == 'false'
-        uses: actions/download-artifact@v4
-        with:
-          name: tracklab-v4-resolved-dependencies
-          run-id: 47764172085
-          github-token: ${{ github.token }}
-          path: v4
-      - name: Verify bootstrap lock and make text available for commit
-        if: steps.lock.outputs.present == 'false'
-        run: |
-          echo '7ac1453fe5a3dbbe0d8df55ab3a6c65e4e9d38181d74cbd58cdebdffd5105ba9  package-lock.json' | sha256sum --check
-          base64 -w 1024 package-lock.json | sed 's/^/TRACKLAB_LOCK_B64:/'
       - run: npm ci --no-audit --no-fund
       - uses: actions/upload-artifact@v4
         with:

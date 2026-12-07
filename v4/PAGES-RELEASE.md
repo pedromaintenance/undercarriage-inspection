@@ -11,3 +11,5 @@ For v4: install via npm ci, validate, build, install Chromium, run complete brow
 Open the actual HTTPS Pages URL on desktop and a physical phone. Verify home, languages, lessons, labs, atlas, practice, field backup/restore with fictional data, legacy, offline after first online load and update prompt. Record exact deployed SHA and run URL. No certification or machine operating authorization.
 ## Rollback
 If blocking regression: manually dispatch same workflow on main with target=legacy, verify root and legacy.html. Existing v4 service workers can continue serving cached files until online update; if needed, back up field JSON and unregister only the service worker for this site via browser DevTools (Application > Service Workers > Unregister), then reload online. Do not clear IndexedDB or localStorage. Legacy rollback does not migrate records. If the workflow itself is defective, revert it via a new commit and use the previous known-good workflow; verify actual publication. 
+
+The approved 4.0.0 package-lock.json is tracked; temporary bootstrap removed. Both workflows use npm ci directly.
