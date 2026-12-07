@@ -1,0 +1,26 @@
+name: Validate slide layout
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'tests/slide-layout.mjs'
+      - '.github/workflows/validate-layout.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test tools
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Check slide geometry
+        run: node tests/slide-layout.mjs
