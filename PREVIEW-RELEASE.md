@@ -1,0 +1,6 @@
+# TrackLab public preview
+The owner requested a testable version while work continues. Public project root remains the legacy portal; the new educational preview is served under /preview/ (not a replacement of the root).
+Source checkpoint: f1d85fea7c05a9a52dffe18dc157f7c1b63f3304; branch checkpoint/tracklab-4.0.0-tested.
+Approved CI: https://github.com/pedromaintenance/undercarriage-inspection/actions/runs/47765476872 (31/31 browser tests, npm ci). Artifact 16036101305.
+The workflow downloads the tested package or rebuilds exactly the pinned source with its tracked lockfile if the artifact expires. The public release.json records the checkpoint. The preview's service worker is scoped to the preview directory, and root index.html is copied unchanged. Browser storage is origin-scoped, so avoid confidential or actual equipment data. No independent technical certification, physical-device approval, or operational authorization is implied.
+To withdraw preview, revert the publication commit on main (new revert commit, not force-push); the previous root deployment workflow will publish the legacy site. Cached preview clients may need an online refresh and site-specific service worker unregister; preserve field JSON.

@@ -3,31 +3,68 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
+  actions: read
 concurrency:
   group: pages
   cancel-in-progress: false
-
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
+      - name: Checkout legacy production
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Prepare static site
+      - name: Retrieve tested preview artifact
+        id: preview
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: tracklab-v4-pages-candidate
+          run-id: 47765476872
+          github-token: ${{ github.token }}
+          path: _preview
+      - name: Checkout pinned source if artifact unavailable
+        if: steps.preview.outcome != 'success'
+        uses: actions/checkout@v4
+        with:
+          ref: 'f1d85fea7c05a9a52dffe18dc157f7c1b63f3304'
+          path: _source
+      - name: Setup Node for pinned-source fallback
+        if: steps.preview.outcome != 'success'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild pinned checkpoint if artifact expired
+        if: steps.preview.outcome != 'success'
+        working-directory: _source/v4
         run: |
-          mkdir -p _site
+          npm ci --no-audit --no-fund
+          npm run validate
+          npm run build
+          npm run prepare:pages
+          rm -rf ../../_preview
+          cp -a pages-candidate ../../_preview
+      - name: Stage unchanged legacy and isolated preview
+        run: |
+          mkdir -p _site/preview
           cp index.html _site/index.html
+          cp -a _preview/. _site/preview/
+          touch _site/.nojekyll
+          test -f _site/preview/index.html
+          test -f _site/preview/sw.js
+          test -f _site/preview/manifest.webmanifest
+          test -f _site/preview/legacy.html
+          cmp index.html _site/index.html
+          printf '%s\n' '{"version":"4.0.0","status":"educational-preview","source":"f1d85fea7c05a9a52dffe18dc157f7c1b63f3304","validationRun":47765476872}' > _site/preview/release.json
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -35,3 +72,15 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify public preview and legacy
+        env:
+          SITE: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          base="${SITE%/}"
+          curl --fail --location --retry 8 --retry-delay 5 --retry-all-errors "$base/preview/release.json" -o /tmp/tracklab-release.json
+          grep -F 'f1d85fea7c05a9a52dffe18dc157f7c1b63f3304' /tmp/tracklab-release.json
+          curl --fail --location --retry 4 --retry-all-errors "$base/preview/" -o /tmp/tracklab-preview.html
+          grep -F 'assets/' /tmp/tracklab-preview.html
+          curl --fail --location --retry 4 --retry-all-errors "$base/" -o /tmp/tracklab-legacy.html
+          cmp index.html /tmp/tracklab-legacy.html
+          echo "Preview: $base/preview/" >> "$GITHUB_STEP_SUMMARY"
