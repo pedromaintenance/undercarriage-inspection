@@ -2395,6 +2395,561 @@
           "diagram": ""
         }
       ]
+    },
+    {
+      "id": 8,
+      "title": "Chaînes, maillons et pistes de roulement",
+      "minutes": 55,
+      "reading": "La chaîne transmet la traction et supporte les réactions des galets. Perte de section, géométrie du pas et intégrité des articulations exigent des évaluations distinctes. Une chaîne modérément usée peut présenter un dommage structurel localisé. Comparer les deux pistes, historique et pièces appariées.",
+      "exercise": "Cartographier les pistes des deux côtés, identifier une interface appariée et expliquer la confirmation par mesure traçable.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Chaînes, maillons et pistes de roulement",
+          "body": "La chaîne transmet la traction et supporte les réactions des galets. Perte de section, géométrie du pas et intégrité des articulations exigent des évaluations distinctes. Une chaîne modérément usée peut présenter un dommage structurel localisé. Comparer les deux pistes, historique et pièces appariées.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"22\" y=\"52\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><rect x=\"22\" y=\"143\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><path d=\"M58 119L70 105L82 122L70 135Z\" fill=\"#ED5159\"/><path d=\"M121 119L133 105L145 122L133 135Z\" fill=\"#D4AF37\"/><path d=\"M183 119L195 105L207 122L195 135Z\" fill=\"#ED5159\"/><path d=\"M258 119L270 105L282 122L270 135Z\" fill=\"#D4AF37\"/><path d=\"M40 32L320 32\" stroke=\"#D4AF37\" stroke-width=\"3\" marker-end=\"url(#arrow-part1)\" fill=\"none\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Mouvement relatif</text><text x=\"180\" y=\"223\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Particules abrasives piégées</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l8s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Traction et réactions des galets",
+          "rows": [
+            [
+              "Traction",
+              "La chaîne entraînée transmet un effort longitudinal; les contacts roulants introduisent des charges locales."
+            ],
+            [
+              "Piste du maillon",
+              "La réaction du galet passe par une surface limitée soumise à des cycles répétés."
+            ],
+            [
+              "Géométrie",
+              "L’usure asymétrique peut modifier la répartition; la corréler aux guides et galets."
+            ]
+          ],
+          "take": "Évaluer l’ensemble, pas seulement la hauteur du maillon.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"22\" y=\"52\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><rect x=\"22\" y=\"143\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><path d=\"M58 119L70 105L82 122L70 135Z\" fill=\"#ED5159\"/><path d=\"M121 119L133 105L145 122L133 135Z\" fill=\"#D4AF37\"/><path d=\"M183 119L195 105L207 122L195 135Z\" fill=\"#ED5159\"/><path d=\"M258 119L270 105L282 122L270 135Z\" fill=\"#D4AF37\"/><path d=\"M40 32L320 32\" stroke=\"#D4AF37\" stroke-width=\"3\" marker-end=\"url(#arrow-part1)\" fill=\"none\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Mouvement relatif</text><text x=\"180\" y=\"223\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Particules abrasives piégées</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l8s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Pistes, faces latérales et logements",
+          "rows": [
+            [
+              "Piste",
+              "Observer perte de hauteur, rainures, marches et profils irréguliers."
+            ],
+            [
+              "Faces latérales",
+              "Un polissage localisé peut indiquer une interférence; rechercher la trace appariée."
+            ],
+            [
+              "Logements",
+              "Indices de fissure ou retenue déplacée exigent une évaluation d’intégrité distincte."
+            ]
+          ],
+          "take": "Ne pas déduire l’intégrité structurelle du pourcentage d’usure.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Axe</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bague</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Contact externe</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Contact interne</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l8s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Pas : mesurer les intervalles, non compter aveuglément les maillons",
+          "rows": [
+            [
+              "Exemple fictif",
+              "Neuf centres délimitent huit intervalles. Une portée de 2 024 mm donne un pas moyen de 253 mm."
+            ],
+            [
+              "Comparaison",
+              "Avec un pas nominal fictif de 250 mm, l’allongement géométrique est de 1,2 %."
+            ],
+            [
+              "Validité",
+              "Position, portée et tension doivent suivre la méthode approuvée."
+            ]
+          ],
+          "take": "L’allongement géométrique n’est pas le pourcentage de vie consommée.",
+          "id": "l8s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Stratégie de remplacement de chaîne",
+          "rows": [
+            [
+              "Compatibilité",
+              "Vérifier groupe, pas, largeur de piste, retenue et interfaces galets/barbotin."
+            ],
+            [
+              "Réparation partielle",
+              "Une pièce neuve peut travailler contre un profil usé; évaluer compatibilité et réutilisation."
+            ],
+            [
+              "Historique",
+              "Noter compteur à la pose et groupe renouvelé; ne pas réinitialiser les pièces conservées."
+            ]
+          ],
+          "take": "Utiliser la configuration réelle, non un tableau de modèle similaire.",
+          "id": "l8s4"
+        },
+        {
+          "kind": "case",
+          "title": "Marches répétées sur les pistes",
+          "body": "Après remplacement isolé de galets, des marches apparaissent sur plusieurs pistes d’un côté. Le pas n’a pas été mesuré.",
+          "answer": "Cartographier les marches et traces appariées. Vérifier configuration des galets, alignement, tension et pas par méthodes applicables. Ne pas condamner la chaîne sur le récit seul; fissure suspectée : arrêt et évaluation.",
+          "id": "l8s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Cartographier les pistes des deux côtés, identifier une interface appariée et expliquer la confirmation par mesure traçable.",
+          "id": "l8s6"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Axes, bagues, joints et articulations",
+      "minutes": 55,
+      "reading": "Les articulations classiques permettent la rotation relative axe-bague; joints et lubrifiant, si présents, réduisent la contamination interne. Usure externe, jeu interne et perte de retenue diffèrent. Identifier l’architecture avant de choisir la méthode.",
+      "exercise": "Comparer trois articulations, documenter position et expliquer les indices distinguant usure interne, externe et perte de retenue.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Axes, bagues, joints et articulations",
+          "body": "Les articulations classiques permettent la rotation relative axe-bague; joints et lubrifiant, si présents, réduisent la contamination interne. Usure externe, jeu interne et perte de retenue diffèrent. Identifier l’architecture avant de choisir la méthode.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Axe</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bague</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Contact externe</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Contact interne</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l9s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Séparer les contacts interne et externe",
+          "rows": [
+            [
+              "Interne",
+              "L’articulation relative crée un contact axe-bague; l’usure peut augmenter le pas effectif en condition prescrite."
+            ],
+            [
+              "Externe",
+              "En montage classique, le barbotin agit sur la surface externe de la bague."
+            ],
+            [
+              "Architecture",
+              "Les bagues rotatives modifient le contact; ne pas transposer les critères sans vérification."
+            ]
+          ],
+          "take": "Mesurer chaque mécanisme selon sa référence.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Axe</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bague</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Contact externe</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Contact interne</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l9s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Défaillance d’étanchéité et perte de lubrification",
+          "rows": [
+            [
+              "Étanchéité",
+              "Un joint endommagé peut laisser sortir le lubrifiant et entrer des particules."
+            ],
+            [
+              "Mécanisme",
+              "Un film réduit peut accroître frottement, température et usure interne."
+            ],
+            [
+              "Preuves",
+              "Comparer articulations, traces, pas et historique; la température seule ne prouve pas la perte d’huile."
+            ]
+          ],
+          "take": "Ne pas ouvrir une articulation sans procédure autorisée.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Axe</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bague</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Contact externe</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Contact interne</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l9s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Retenue axiale et intégrité",
+          "rows": [
+            [
+              "Position",
+              "Repérer les axes semblant décalés; vérifier l’architecture avant conclusion."
+            ],
+            [
+              "Risque",
+              "La perte de retenue peut compromettre la continuité indépendamment de l’usure mesurée."
+            ],
+            [
+              "Décision",
+              "Séparation suspectée : sécuriser et obtenir une évaluation; ne pas corriger par tensionnement."
+            ]
+          ],
+          "take": "Intégrité et retenue sont des critères distincts.",
+          "id": "l9s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Diagnostic par combinaison de mesures",
+          "rows": [
+            [
+              "Pas augmenté",
+              "Peut indiquer un jeu cumulé; vérifier méthode et historique."
+            ],
+            [
+              "Diamètre externe réduit",
+              "Peut indiquer usure externe; ne renseigne pas seul sur l’axe."
+            ],
+            [
+              "Chaleur et trace",
+              "Utiliser indices concordants et conditions comparables; demander évaluation adaptée."
+            ]
+          ],
+          "take": "Ne pas moyenner des pourcentages de mécanismes différents.",
+          "id": "l9s4"
+        },
+        {
+          "kind": "case",
+          "title": "Articulation anormalement chaude",
+          "body": "Une articulation présente une trace d’huile et 18 °C de plus que ses voisines, mesure fictive.",
+          "answer": "Vérifier émissivité, conditions thermiques, origine, retenue et pas. Perte de lubrification plausible, non confirmée. Obtenir une décision qualifiée; l’écart thermique n’est pas une limite universelle.",
+          "id": "l9s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Comparer trois articulations, documenter position et expliquer les indices distinguant usure interne, externe et perte de retenue.",
+          "id": "l9s6"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Patins, crampons et fixations",
+      "minutes": 50,
+      "reading": "Les patins répartissent la réaction du sol et transmettent la traction; les crampons mobilisent la résistance du terrain. Largeur, profil et application arbitrent portance, pénétration, manœuvrabilité et flexion. Fissures, déformations et fixations compromises sont distinctes de la hauteur résiduelle.",
+      "exercise": "Identifier profil et largeur, consigner une mesure de crampon au repère approuvé et évaluer les fixations visibles.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Patins, crampons et fixations",
+          "body": "Les patins répartissent la réaction du sol et transmettent la traction; les crampons mobilisent la résistance du terrain. Largeur, profil et application arbitrent portance, pénétration, manœuvrabilité et flexion. Fissures, déformations et fixations compromises sont distinctes de la hauteur résiduelle.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l10s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Largeur du patin : compromis mécanique",
+          "rows": [
+            [
+              "Portance",
+              "Une surface effective supérieure réduit la pression moyenne idéale à poids constant."
+            ],
+            [
+              "Flexion",
+              "Sur sol ferme irrégulier, un contact en bord augmente potentiellement le moment de flexion."
+            ],
+            [
+              "Choix",
+              "Vérifier application, profil et options approuvées; ne pas choisir sur la seule largeur."
+            ]
+          ],
+          "take": "Pression moyenne moindre ne garantit pas une usure moindre.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l10s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Crampons : hauteur, forme et traction",
+          "rows": [
+            [
+              "Fonction",
+              "Les crampons interagissent avec le sol; les profils conviennent à des usages distincts."
+            ],
+            [
+              "Mesure",
+              "Utiliser le repère de hauteur prescrit et des positions équivalentes; distinguer plaque et crampon."
+            ],
+            [
+              "Dommage",
+              "Usure irrégulière et déformation peuvent coexister; rechercher chocs et usage."
+            ]
+          ],
+          "take": "Un profil inadapté peut modifier le comportement.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l10s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Fixations : perte de précharge et mouvement relatif",
+          "rows": [
+            [
+              "Assemblage",
+              "Une précharge correcte maintient les surfaces assemblées."
+            ],
+            [
+              "Indices",
+              "Chercher boulons absents, traces de mouvement, matière déplacée et trous endommagés visibles."
+            ],
+            [
+              "Action",
+              "Ne pas prescrire un resserrage générique : vérifier fixations, état et procédure de couple."
+            ]
+          ],
+          "take": "Le couple dépend de la configuration et de la procédure.",
+          "id": "l10s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Distinguer patins boulonnés et moulés",
+          "rows": [
+            [
+              "Classique",
+              "Un patin boulonné à la chaîne a ses interfaces de fixation et crampon."
+            ],
+            [
+              "Pelle minière",
+              "Les patins moulés peuvent intégrer pistes, articulations et tenons."
+            ],
+            [
+              "Inspection",
+              "Vérifier géométrie, retenue et critères du montage réel."
+            ]
+          ],
+          "take": "Ne pas appliquer les critères de crampon classique à un patin moulé sans vérification.",
+          "id": "l10s4"
+        },
+        {
+          "kind": "case",
+          "title": "Patin déformé et fixation absente",
+          "body": "Un patin de bouteur présente un bord tordu, un boulon absent et des traces brillantes près de la fixation.",
+          "answer": "Noter position et état; rechercher dommages voisins. Évaluer intégrité et risque de détachement avant remise en service. Vérifier pièce, fixation et procédure OEM; ne pas déduire le couple.",
+          "id": "l10s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Identifier profil et largeur, consigner une mesure de crampon au repère approuvé et évaluer les fixations visibles.",
+          "id": "l10s6"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Barbotins, segments et engrènement",
+      "minutes": 55,
+      "reading": "Le barbotin convertit le couple en effort tangentiel. L’engrènement dépend du pas et du profil de contact. Une incompatibilité neuf-usé peut déplacer le contact et concentrer les efforts. Examiner dents, segments, fixations, bagues ou tenons et tension comme système.",
+      "exercise": "Noter profil et traces du barbotin, identifier la surface appariée et proposer une vérification sans démontage.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Barbotins, segments et engrènement",
+          "body": "Le barbotin convertit le couple en effort tangentiel. L’engrènement dépend du pas et du profil de contact. Une incompatibilité neuf-usé peut déplacer le contact et concentrer les efforts. Examiner dents, segments, fixations, bagues ou tenons et tension comme système.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l11s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Couple, rayon et force tangentielle",
+          "rows": [
+            [
+              "Couple",
+              "Le réducteur fournit le couple au barbotin; la force idéale dépend du rayon effectif."
+            ],
+            [
+              "Exemple",
+              "60 kN·m divisés par 0,75 m donnent 80 kN de force tangentielle idéale."
+            ],
+            [
+              "Réalité",
+              "Pertes, glissement et répartition entre dents limitent le modèle."
+            ]
+          ],
+          "take": "La force idéale ne garantit pas la traction.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l11s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Profil de dent et contact apparié",
+          "rows": [
+            [
+              "Profil",
+              "Chercher crochets, bavures, déformation et fissures; distinguer profil de conception et dommage."
+            ],
+            [
+              "Contact",
+              "Un changement de pas peut déplacer le contact dent-bague ou tenon."
+            ],
+            [
+              "Vérification",
+              "Utiliser gabarit et référence applicables et examiner traces appariées."
+            ]
+          ],
+          "take": "Ne pas diagnostiquer selon l’apparence seule.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l11s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Segments et fixations",
+          "rows": [
+            [
+              "Configuration",
+              "Identifier barbotin monobloc ou segmenté; vérifier groupe installé."
+            ],
+            [
+              "Dommage",
+              "Fissures, jeu apparent et fixation absente peuvent compromettre la transmission."
+            ],
+            [
+              "Décision",
+              "Évaluer risque avant exploitation et appliquer procédure autorisée de démontage ou serrage."
+            ]
+          ],
+          "take": "Ne pas fixer couple ou séquence par analogie visuelle.",
+          "id": "l11s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Remplacement isolé ou ensemble apparié",
+          "rows": [
+            [
+              "État",
+              "Comparer profil des dents, pas et usure des surfaces appariées."
+            ],
+            [
+              "Compatibilité",
+              "Une pièce neuve ne corrige pas automatiquement le pas de la chaîne usée."
+            ],
+            [
+              "Planification",
+              "Considérer critères de réutilisation, coûts, arrêt et pièces après évaluation."
+            ]
+          ],
+          "take": "Ne pas autoriser la réutilisation sans critères spécifiques.",
+          "id": "l11s4"
+        },
+        {
+          "kind": "case",
+          "title": "Dents en crochet après remplacement de segments",
+          "body": "Des segments récemment remplacés présentent usure de profil et traces décalées; l’ancienne chaîne a été conservée.",
+          "answer": "Investiguer compatibilité, pas, usure des bagues, tension et historique. Incompatibilité : hypothèse, non conclusion. Obtenir une décision sur les pièces appariées avant de proposer d’autres segments.",
+          "id": "l11s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Noter profil et traces du barbotin, identifier la surface appariée et proposer une vérification sans démontage.",
+          "id": "l11s6"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Galets, roues folles et répartition des charges",
+      "minutes": 60,
+      "reading": "Les galets inférieurs transmettent les réactions entre châssis et chenille; les supérieurs soutiennent le retour si présents. La roue folle guide et participe au tensionnement. Pistes et rebords ont des fonctions et critères distincts. Fuite, roulement irrégulier et usure latérale peuvent être liés; confirmer la cause initiale.",
+      "exercise": "Cartographier galets inférieurs et supérieurs, comparer pistes et rebords, formuler une hypothèse d’asymétrie et les preuves nécessaires.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Galets, roues folles et répartition des charges",
+          "body": "Les galets inférieurs transmettent les réactions entre châssis et chenille; les supérieurs soutiennent le retour si présents. La roue folle guide et participe au tensionnement. Pistes et rebords ont des fonctions et critères distincts. Fuite, roulement irrégulier et usure latérale peuvent être liés; confirmer la cause initiale.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l12s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Réactions verticales et répartition non uniforme",
+          "rows": [
+            [
+              "Moyenne idéale",
+              "Une réaction fictive de 240 kN sur six galets donne 40 kN par galet."
+            ],
+            [
+              "Charge réelle",
+              "Centre de gravité, terrain, suspension et dynamique modifient la répartition locale."
+            ],
+            [
+              "Diagnostic",
+              "Corréler usure concentrée avec position et châssis; la moyenne ne remplace pas l’analyse locale."
+            ]
+          ],
+          "take": "La charge moyenne n’est pas une capacité nominale.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l12s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Piste de roulement et rebord",
+          "rows": [
+            [
+              "Piste",
+              "Reçoit le contact roulant; examiner rainures, méplats et perte dimensionnelle selon méthode approuvée."
+            ],
+            [
+              "Rebord",
+              "Le contact latéral peut causer usure asymétrique; comparer traces sur maillons et guides."
+            ],
+            [
+              "Géométrie",
+              "Mesures de piste et rebord distinctes; utiliser leurs références."
+            ]
+          ],
+          "take": "Investiguer les profils de contact des deux côtés.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Schéma de principe — non à l’échelle. Pas une spécification.\"><defs><marker id=\"arrow-part4\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Zone d’inspection repérée</text></svg><div class=\"visual-caption\">Schéma de principe — non à l’échelle. Pas une spécification.</div></div>",
+          "id": "l12s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Méplat de galet : perte de rotation possible",
+          "rows": [
+            [
+              "Symptôme",
+              "Un méplat et des rainures appariées peuvent résulter du glissement sur la piste."
+            ],
+            [
+              "Hypothèses",
+              "Investiguer état interne, étanchéité, contamination externe et obstruction."
+            ],
+            [
+              "Confirmation",
+              "Évaluer par méthode qualifiée sûre; ne jamais toucher un galet en déplacement."
+            ]
+          ],
+          "take": "La perte de rotation reste une hypothèse jusqu’à confirmation.",
+          "id": "l12s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Roue folle et géométrie de guidage",
+          "rows": [
+            [
+              "Roue folle",
+              "Guide la chenille et transmet les réactions au support/tendeur selon conception."
+            ],
+            [
+              "Indices",
+              "Usure unilatérale, crêtes, fuites et interférences justifient une enquête conjointe."
+            ],
+            [
+              "Vérification",
+              "Vérifier guides, géométrie et tension selon procédure; intervention sur recul exige contrôles spécifiques."
+            ]
+          ],
+          "take": "Ne pas corriger un désalignement par tensionnement sans diagnostic.",
+          "id": "l12s4"
+        },
+        {
+          "kind": "case",
+          "title": "Galet à méplat et piste rainurée",
+          "body": "Le galet inférieur 04 présente méplat, trace d’huile et rainures de piste. L’état des voisins n’a pas été noté.",
+          "answer": "Cartographier voisins et traces appariées, localiser fuite et demander vérification sûre de rotation et intégrité. Perte de rotation plausible; joint comme cause initiale non prouvé. Évaluer chaîne avant remplacement isolé.",
+          "id": "l12s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Exercice supervisé",
+          "body": "Cartographier galets inférieurs et supérieurs, comparer pistes et rebords, formuler une hypothèse d’asymétrie et les preuves nécessaires.",
+          "id": "l12s6"
+        }
+      ]
     }
   ],
   "atlas": [
@@ -2543,6 +3098,36 @@
       "title": "Désaccord de mesure",
       "observation": "Deux inspecteurs mesurent la même piste à 108,2 et 110,1 mm. La limite de service réelle n’a pas été retrouvée.",
       "answer": "Ne pas calculer une moyenne et déclarer l’acceptation. Vérifier pièce, étalonnage, référence, surface et méthode. Répéter ensemble; consigner les lectures brutes, retrouver la limite valide et transmettre si l’état demeure incertain."
+    },
+    {
+      "id": 6,
+      "title": "Marches répétées sur les pistes",
+      "observation": "Après remplacement isolé de galets, des marches apparaissent sur plusieurs pistes d’un côté. Le pas n’a pas été mesuré.",
+      "answer": "Cartographier les marches et traces appariées. Vérifier configuration des galets, alignement, tension et pas par méthodes applicables. Ne pas condamner la chaîne sur le récit seul; fissure suspectée : arrêt et évaluation."
+    },
+    {
+      "id": 7,
+      "title": "Articulation anormalement chaude",
+      "observation": "Une articulation présente une trace d’huile et 18 °C de plus que ses voisines, mesure fictive.",
+      "answer": "Vérifier émissivité, conditions thermiques, origine, retenue et pas. Perte de lubrification plausible, non confirmée. Obtenir une décision qualifiée; l’écart thermique n’est pas une limite universelle."
+    },
+    {
+      "id": 8,
+      "title": "Patin déformé et fixation absente",
+      "observation": "Un patin de bouteur présente un bord tordu, un boulon absent et des traces brillantes près de la fixation.",
+      "answer": "Noter position et état; rechercher dommages voisins. Évaluer intégrité et risque de détachement avant remise en service. Vérifier pièce, fixation et procédure OEM; ne pas déduire le couple."
+    },
+    {
+      "id": 9,
+      "title": "Dents en crochet après remplacement de segments",
+      "observation": "Des segments récemment remplacés présentent usure de profil et traces décalées; l’ancienne chaîne a été conservée.",
+      "answer": "Investiguer compatibilité, pas, usure des bagues, tension et historique. Incompatibilité : hypothèse, non conclusion. Obtenir une décision sur les pièces appariées avant de proposer d’autres segments."
+    },
+    {
+      "id": 10,
+      "title": "Galet à méplat et piste rainurée",
+      "observation": "Le galet inférieur 04 présente méplat, trace d’huile et rainures de piste. L’état des voisins n’a pas été noté.",
+      "answer": "Cartographier voisins et traces appariées, localiser fuite et demander vérification sûre de rotation et intégrité. Perte de rotation plausible; joint comme cause initiale non prouvé. Évaluer chaîne avant remplacement isolé."
     }
   ],
   "glossary": [
@@ -4205,6 +4790,426 @@
       "feedback": "La géométrie de mesure et le tableau doivent correspondre.",
       "critical": false,
       "level": 0
+    },
+    {
+      "id": "c8-0",
+      "topic": 8,
+      "prompt": "Combien d’intervalles pour neuf centres?",
+      "options": [
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 0,
+      "feedback": "Intervalles = centres − 1.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c8-1",
+      "topic": 8,
+      "prompt": "2 024 mm sur huit intervalles : pas moyen?",
+      "options": [
+        "250 mm",
+        "253 mm",
+        "256 mm"
+      ],
+      "answer": 1,
+      "feedback": "2 024/8 = 253 mm.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c8-2",
+      "topic": 8,
+      "prompt": "253 mm contre 250 mm fictifs : allongement?",
+      "options": [
+        "3 %",
+        "0,12 %",
+        "1,2 %"
+      ],
+      "answer": 2,
+      "feedback": "3/250 × 100 = 1,2 %.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c8-3",
+      "topic": 8,
+      "prompt": "Traces latérales répétées après remplacement des galets : priorité?",
+      "options": [
+        "Compatibilité et géométrie appariée",
+        "Dureté présumée du maillon",
+        "Hauteur du crampon seule"
+      ],
+      "answer": 0,
+      "feedback": "Les traces appariées orientent l’enquête système.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c8-4",
+      "topic": 8,
+      "prompt": "Fissure de maillon suspectée avec usure modérée. Décision?",
+      "options": [
+        "Libérer selon dimension",
+        "Sécuriser et évaluer l’intégrité",
+        "Attendre la tendance suivante"
+      ],
+      "answer": 1,
+      "feedback": "Le dommage structurel prime sur l’usure dimensionnelle.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c8-5",
+      "topic": 8,
+      "prompt": "Seule la chaîne est remplacée. Quel historique réinitialiser?",
+      "options": [
+        "Tous les galets",
+        "Compteur machine",
+        "Seulement les pièces renouvelées"
+      ],
+      "answer": 2,
+      "feedback": "Conserver les historiques indépendants.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c9-0",
+      "topic": 9,
+      "prompt": "Pas augmenté et diamètre externe peu changé suggèrent quoi?",
+      "options": [
+        "Usure interne possible",
+        "Défaillance de crampon confirmée",
+        "Usure externe nécessairement forte"
+      ],
+      "answer": 0,
+      "feedback": "Pas et diamètre évaluent des phénomènes distincts.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c9-1",
+      "topic": 9,
+      "prompt": "Quel indice ne suffit pas à confirmer une perte de lubrifiant?",
+      "options": [
+        "Historique et inspection combinés",
+        "Température seule",
+        "Évaluation qualifiée de l’ensemble"
+      ],
+      "answer": 1,
+      "feedback": "Conditions thermiques et émissivité influencent la lecture.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c9-2",
+      "topic": 9,
+      "prompt": "Quelle précaution pour une bague rotative?",
+      "options": [
+        "Utiliser tout tableau SALT",
+        "Ignorer le profil du barbotin",
+        "Identifier architecture et méthode correspondante"
+      ],
+      "answer": 2,
+      "feedback": "La géométrie dépend de la conception.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c9-3",
+      "topic": 9,
+      "prompt": "Axe migrant avec risque de séparation : action?",
+      "options": [
+        "Arrêter, sécuriser et évaluer",
+        "Tendre pour corriger",
+        "Libérer selon pas moyen"
+      ],
+      "answer": 0,
+      "feedback": "La retenue critique ne se résout pas par tension.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c9-4",
+      "topic": 9,
+      "prompt": "Pourquoi ne pas combiner usure externe et allongement?",
+      "options": [
+        "Ils sont égaux",
+        "Mécanismes et échelles différents",
+        "Parce que le pas ne se mesure pas"
+      ],
+      "answer": 1,
+      "feedback": "Chaque dimension exige sa propre interprétation.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c9-5",
+      "topic": 9,
+      "prompt": "Quel dossier aide le diagnostic d’articulation sèche?",
+      "options": [
+        "Couleur seule",
+        "Température sans contexte",
+        "Position, traces, comparaison thermique et méthode du pas"
+      ],
+      "answer": 2,
+      "feedback": "Les preuves traçables permettent de tester l’hypothèse.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c10-0",
+      "topic": 10,
+      "prompt": "800 kN fictifs et 6,4 m² : pression moyenne?",
+      "options": [
+        "125 kPa",
+        "160 kPa",
+        "512 kPa"
+      ],
+      "answer": 0,
+      "feedback": "800/6,4 = 125 kPa.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c10-1",
+      "topic": 10,
+      "prompt": "Pourquoi les patins larges peuvent-ils être défavorables sur roche irrégulière?",
+      "options": [
+        "Ils éliminent toute traction",
+        "Le contact en bord peut accroître la flexion",
+        "Ils augmentent toujours la pression moyenne"
+      ],
+      "answer": 1,
+      "feedback": "Surface moyenne et charge locale diffèrent.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c10-2",
+      "topic": 10,
+      "prompt": "Boulon absent et traces de mouvement : portée?",
+      "options": [
+        "Mesurer seulement crampon",
+        "Appliquer un couple générique",
+        "Évaluer assemblage, fixation et intégrité"
+      ],
+      "answer": 2,
+      "feedback": "La perte de fixation peut endommager l’assemblage.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c10-3",
+      "topic": 10,
+      "prompt": "Détachement de patin suspecté : action?",
+      "options": [
+        "Sécuriser et évaluer avant remise en service",
+        "Libérer si crampon haut",
+        "Attendre usure totale"
+      ],
+      "answer": 0,
+      "feedback": "Le risque de détachement prime sur la dimension.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c10-4",
+      "topic": 10,
+      "prompt": "Quelle référence définit la hauteur valide du crampon?",
+      "options": [
+        "Toute face plane",
+        "Le repère prescrit pour la pièce",
+        "Le sol seul"
+      ],
+      "answer": 1,
+      "feedback": "Des repères incompatibles invalident la tendance.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c10-5",
+      "topic": 10,
+      "prompt": "Quelles interfaces un patin moulé de pelle peut-il intégrer?",
+      "options": [
+        "Crampon boulonné seul",
+        "Filtre à huile",
+        "Piste, articulation et tenon"
+      ],
+      "answer": 2,
+      "feedback": "Identifier la configuration avant mesure.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c11-0",
+      "topic": 11,
+      "prompt": "60 kN·m et rayon 0,75 m : force idéale?",
+      "options": [
+        "80 kN",
+        "45 kN",
+        "60 kN"
+      ],
+      "answer": 0,
+      "feedback": "F≈T/r = 80 kN.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c11-1",
+      "topic": 11,
+      "prompt": "Dents neuves avec chaîne au pas allongé : risque?",
+      "options": [
+        "Correction automatique du pas",
+        "Contact incompatible et charges concentrées",
+        "Usure nulle"
+      ],
+      "answer": 1,
+      "feedback": "Les profils appariés doivent bien engrener.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c11-2",
+      "topic": 11,
+      "prompt": "Quelle référence évalue le profil de dent?",
+      "options": [
+        "Pied à coulisse sans repère",
+        "Hauteur du crampon",
+        "Gabarit et méthode applicables"
+      ],
+      "answer": 2,
+      "feedback": "La géométrie exige une référence correspondante.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c11-3",
+      "topic": 11,
+      "prompt": "Fissure suspectée d’un segment : décision?",
+      "options": [
+        "Sécuriser et obtenir une évaluation",
+        "Libérer selon compteur",
+        "Augmenter le couple des boulons"
+      ],
+      "answer": 0,
+      "feedback": "L’intégrité structurelle doit être évaluée.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c11-4",
+      "topic": 11,
+      "prompt": "La force tangentielle idéale garantit-elle la traction au sol?",
+      "options": [
+        "Oui, toujours",
+        "Non; adhérence, pertes et glissement comptent",
+        "Oui si chaîne neuve"
+      ],
+      "answer": 1,
+      "feedback": "Le modèle omet des effets réels.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c11-5",
+      "topic": 11,
+      "prompt": "Usure précoce de segment neuf : première portée?",
+      "options": [
+        "Acheter un autre segment immédiatement",
+        "Mesurer seulement patin",
+        "Investiguer pas, profil, tension et compatibilité"
+      ],
+      "answer": 2,
+      "feedback": "L’analyse doit couvrir les interfaces appariées.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c12-0",
+      "topic": 12,
+      "prompt": "240 kN idéalement répartis sur six galets : moyenne?",
+      "options": [
+        "40 kN",
+        "60 kN",
+        "240 kN"
+      ],
+      "answer": 0,
+      "feedback": "240/6 = 40 kN; pas la répartition réelle.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c12-1",
+      "topic": 12,
+      "prompt": "Rebord unilatéral et traces de maillons : investiguer?",
+      "options": [
+        "Lubrifiant moteur seul",
+        "Guidage, géométrie et charge latérale",
+        "Hauteur du crampon seule"
+      ],
+      "answer": 1,
+      "feedback": "Traces appariées appuient l’hypothèse de contact latéral.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c12-2",
+      "topic": 12,
+      "prompt": "Galet à méplat et huile : conclusion défendable?",
+      "options": [
+        "Joint confirmé comme cause racine",
+        "État normal",
+        "Perte de rotation possible, confirmer en sécurité"
+      ],
+      "answer": 2,
+      "feedback": "Les symptômes appuient une hypothèse, non la cause initiale.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c12-3",
+      "topic": 12,
+      "prompt": "Peut-on toucher un galet en déplacement lent pour confirmer rotation?",
+      "options": [
+        "Non; utiliser une méthode sûre autorisée",
+        "Oui, avec gants",
+        "Oui si l’opérateur avertit"
+      ],
+      "answer": 0,
+      "feedback": "Les points de pincement restent dangereux.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c12-4",
+      "topic": 12,
+      "prompt": "Les mesures de rebord et piste peuvent-elles partager tout tableau?",
+      "options": [
+        "Oui si en mm",
+        "Non; chaque géométrie exige sa référence",
+        "Oui avec lecture maximale"
+      ],
+      "answer": 1,
+      "feedback": "Dimension et méthode déterminent la référence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c12-5",
+      "topic": 12,
+      "prompt": "Roue folle usée d’un côté et traces d’interférence : suite?",
+      "options": [
+        "Augmenter la tension sans diagnostic",
+        "Remplacer toute la chenille sans évaluation",
+        "Investiguer guides, alignement et tension selon méthode"
+      ],
+      "answer": 2,
+      "feedback": "La roue folle fait partie du système de guidage.",
+      "critical": false,
+      "level": 1
     }
   ]
 }

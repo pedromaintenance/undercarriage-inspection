@@ -2395,6 +2395,561 @@
           "diagram": ""
         }
       ]
+    },
+    {
+      "id": 8,
+      "title": "Track chains, links and rails",
+      "minutes": 55,
+      "reading": "The chain transmits traction and supports roller reactions. Section loss, pitch geometry and joint integrity require separate assessments. A chain with moderate dimensional wear may have localized structural damage. Compare both rails, replacement history and mating components.",
+      "exercise": "Map rails on both sides, identify a mating interface and explain how to verify the hypothesis with traceable measurement.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Track chains, links and rails",
+          "body": "The chain transmits traction and supports roller reactions. Section loss, pitch geometry and joint integrity require separate assessments. A chain with moderate dimensional wear may have localized structural damage. Compare both rails, replacement history and mating components.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"22\" y=\"52\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><rect x=\"22\" y=\"143\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><path d=\"M58 119L70 105L82 122L70 135Z\" fill=\"#ED5159\"/><path d=\"M121 119L133 105L145 122L133 135Z\" fill=\"#D4AF37\"/><path d=\"M183 119L195 105L207 122L195 135Z\" fill=\"#ED5159\"/><path d=\"M258 119L270 105L282 122L270 135Z\" fill=\"#D4AF37\"/><path d=\"M40 32L320 32\" stroke=\"#D4AF37\" stroke-width=\"3\" marker-end=\"url(#arrow-part1)\" fill=\"none\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Relative movement</text><text x=\"180\" y=\"223\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Trapped abrasive particles</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l8s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Traction and roller reactions",
+          "rows": [
+            [
+              "Traction",
+              "The driven chain carries longitudinal force; rolling contacts introduce local loads."
+            ],
+            [
+              "Link rail",
+              "Roller reaction passes through a limited contact area under repeated loading."
+            ],
+            [
+              "Geometry",
+              "Asymmetric wear can change load distribution; correlate it with guides and rollers."
+            ]
+          ],
+          "take": "Assess the assembly, not just link height.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"22\" y=\"52\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><rect x=\"22\" y=\"143\" width=\"316\" height=\"45\" rx=\"5\" fill=\"#5d6e80\" stroke=\"#AAB4C0\"/><path d=\"M58 119L70 105L82 122L70 135Z\" fill=\"#ED5159\"/><path d=\"M121 119L133 105L145 122L133 135Z\" fill=\"#D4AF37\"/><path d=\"M183 119L195 105L207 122L195 135Z\" fill=\"#ED5159\"/><path d=\"M258 119L270 105L282 122L270 135Z\" fill=\"#D4AF37\"/><path d=\"M40 32L320 32\" stroke=\"#D4AF37\" stroke-width=\"3\" marker-end=\"url(#arrow-part1)\" fill=\"none\"/><text x=\"180\" y=\"20\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Relative movement</text><text x=\"180\" y=\"223\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Trapped abrasive particles</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l8s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Rails, side faces and joint bores",
+          "rows": [
+            [
+              "Rail",
+              "Observe height loss, grooves, steps and uneven profiles along links."
+            ],
+            [
+              "Side faces",
+              "Localized polish may indicate flange or guide interference; look for the mating mark."
+            ],
+            [
+              "Joint bores",
+              "Crack indications or shifted retention require integrity assessment separate from wear measurement."
+            ]
+          ],
+          "take": "Do not infer structural integrity from wear percentage.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Pin</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bushing</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Outer contact</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Internal contact</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l8s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Pitch: measure intervals, not blindly count links",
+          "rows": [
+            [
+              "Hypothetical example",
+              "Nine consecutive centres define eight intervals. A 2,024 mm span gives a mean pitch of 253 mm."
+            ],
+            [
+              "Comparison",
+              "With fictional nominal pitch of 250 mm, geometric elongation is 1.2%."
+            ],
+            [
+              "Validity",
+              "Position, span and tension condition must follow the approved method."
+            ]
+          ],
+          "take": "Geometric elongation is not consumed-life percentage.",
+          "id": "l8s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Chain replacement strategy",
+          "rows": [
+            [
+              "Compatibility",
+              "Verify chain group, pitch, rail width, retention and roller/sprocket interfaces."
+            ],
+            [
+              "Partial repair",
+              "A new part may run against a worn mating profile; assess compatibility and reuse criteria."
+            ],
+            [
+              "History",
+              "Record installation meter and actual renewed group; do not reset retained components."
+            ]
+          ],
+          "take": "Use the actual arrangement, not a similar model’s chart.",
+          "id": "l8s4"
+        },
+        {
+          "kind": "case",
+          "title": "Repeated steps on link rails",
+          "body": "After isolated roller replacement, steps appeared on several rails on one side. Pitch has not been measured.",
+          "answer": "Map step distribution and mating marks. Check roller arrangement, alignment, tension and pitch by applicable methods. Do not condemn the chain from the report alone; suspected cracking requires stopping and escalation.",
+          "id": "l8s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Map rails on both sides, identify a mating interface and explain how to verify the hypothesis with traceable measurement.",
+          "id": "l8s6"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Pins, bushings, seals and joints",
+      "minutes": 55,
+      "reading": "Conventional joints permit relative pin/bushing rotation; seals and lubricant, where fitted, reduce internal contaminant exposure. External wear, internal clearance and retention failure differ. Identify sealed lubricated, rotating-bushing or other architecture before selecting a method.",
+      "exercise": "Compare three joints, document position and explain evidence distinguishing internal wear, external wear and retention failure.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Pins, bushings, seals and joints",
+          "body": "Conventional joints permit relative pin/bushing rotation; seals and lubricant, where fitted, reduce internal contaminant exposure. External wear, internal clearance and retention failure differ. Identify sealed lubricated, rotating-bushing or other architecture before selecting a method.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Pin</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bushing</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Outer contact</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Internal contact</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l9s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Separate internal and external contacts",
+          "rows": [
+            [
+              "Internal",
+              "Relative articulation produces pin–bushing contact; wear may increase effective pitch under specified conditions."
+            ],
+            [
+              "External",
+              "In a conventional arrangement, the sprocket acts on the outer bushing surface."
+            ],
+            [
+              "Architecture",
+              "Rotating bushings change contact; do not transfer criteria without verification."
+            ]
+          ],
+          "take": "Measure each mechanism using its matching reference.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Pin</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bushing</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Outer contact</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Internal contact</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l9s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Seal failure and lubricant loss",
+          "rows": [
+            [
+              "Sealing",
+              "Seal damage may permit lubricant loss and particle entry."
+            ],
+            [
+              "Mechanism",
+              "Reduced lubricant film may increase friction, temperature and internal wear."
+            ],
+            [
+              "Evidence",
+              "Compare joints, traces, pitch and history; temperature alone does not prove oil loss."
+            ]
+          ],
+          "take": "Do not open a joint without an authorized procedure.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><circle cx=\"180\" cy=\"115\" r=\"76\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"52\" fill=\"#634d1c\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"115\" r=\"33\" fill=\"#718397\" stroke=\"#D7DFE9\" stroke-width=\"2\"/><path d=\"M180 82L280 36\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"281\" y=\"28\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Pin</text><path d=\"M220 115L310 115\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"308\" y=\"105\" fill=\"#D7DFE9\" font-size=\"12\" text-anchor=\"middle\">Bushing</text><path d=\"M126 158L53 205\" stroke=\"#D4AF37\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"224\" fill=\"#D4AF37\" font-size=\"11\" text-anchor=\"middle\">Outer contact</text><path d=\"M147 107L50 57\" stroke=\"#ED5159\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"77\" y=\"44\" fill=\"#ED5159\" font-size=\"11\" text-anchor=\"middle\">Internal contact</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l9s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Axial retention and integrity",
+          "rows": [
+            [
+              "Position",
+              "Map pins appearing offset relative to neighbours; verify architecture before concluding."
+            ],
+            [
+              "Risk",
+              "Loss of retention can compromise track continuity regardless of measured wear."
+            ],
+            [
+              "Decision",
+              "Suspected separation requires securing and qualified assessment; do not attempt correction by tensioning."
+            ]
+          ],
+          "take": "Integrity and retention are separate criteria.",
+          "id": "l9s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Diagnosis by combining measurements",
+          "rows": [
+            [
+              "Increased pitch",
+              "May suggest accumulated joint clearance; verify method and history."
+            ],
+            [
+              "Reduced outside diameter",
+              "May indicate external contact wear; alone it does not establish pin condition."
+            ],
+            [
+              "Heat and trace",
+              "Use corroborating evidence and comparable conditions; request appropriate assessment."
+            ]
+          ],
+          "take": "Do not average percentages representing different mechanisms.",
+          "id": "l9s4"
+        },
+        {
+          "kind": "case",
+          "title": "Unusually warm joint",
+          "body": "One joint has an oil trace and is 18°C warmer than neighbours in a hypothetical field reading.",
+          "answer": "Verify emissivity, thermal conditions, trace origin, retention and pitch. Lubrication loss is plausible, not confirmed. Obtain qualified disposition; do not use the temperature difference as a universal limit.",
+          "id": "l9s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Compare three joints, document position and explain evidence distinguishing internal wear, external wear and retention failure.",
+          "id": "l9s6"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Shoes, grousers and fasteners",
+      "minutes": 50,
+      "reading": "Shoes distribute ground reaction and transmit traction to the chain; grousers mobilize ground resistance. Width, profile and application trade off flotation, penetration, manoeuvrability and bending. Cracks, deformation and compromised fasteners are separate from residual grouser height.",
+      "exercise": "Identify shoe profile and width, record a grouser measurement at the approved datum and assess visible fasteners.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Shoes, grousers and fasteners",
+          "body": "Shoes distribute ground reaction and transmit traction to the chain; grousers mobilize ground resistance. Width, profile and application trade off flotation, penetration, manoeuvrability and bending. Cracks, deformation and compromised fasteners are separate from residual grouser height.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l10s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Shoe width: mechanical trade-off",
+          "rows": [
+            [
+              "Flotation",
+              "Greater effective area lowers ideal mean pressure at constant weight."
+            ],
+            [
+              "Bending",
+              "On firm uneven ground, edge contact may increase bending on shoe and chain."
+            ],
+            [
+              "Selection",
+              "Verify application, profile and approved options; do not select on width alone."
+            ]
+          ],
+          "take": "Lower mean pressure does not guarantee lower wear.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l10s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Grousers: height, shape and traction",
+          "rows": [
+            [
+              "Function",
+              "Grousers engage the ground; different profiles suit different applications."
+            ],
+            [
+              "Measurement",
+              "Use the specified height datum and equivalent locations; distinguish base plate from grouser."
+            ],
+            [
+              "Damage",
+              "Uneven wear and deformation can coexist; look for impact and duty evidence."
+            ]
+          ],
+          "take": "An unsuitable profile may alter machine behaviour.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l10s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Fasteners: preload loss and relative motion",
+          "rows": [
+            [
+              "Joint",
+              "Proper preload holds mating surfaces together as designed."
+            ],
+            [
+              "Signs",
+              "Look for missing bolts, motion marks, displaced material and visible damaged holes."
+            ],
+            [
+              "Action",
+              "Do not prescribe generic retightening: verify hardware, joint condition and applicable torque procedure."
+            ]
+          ],
+          "take": "Assembly torque depends on arrangement and procedure.",
+          "id": "l10s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Separate bolted shoes and cast pads",
+          "rows": [
+            [
+              "Conventional",
+              "A shoe bolted to a chain has distinct fastening and grouser interfaces."
+            ],
+            [
+              "Mining shovel",
+              "Cast pads can integrate rolling paths, joints and drive lugs."
+            ],
+            [
+              "Inspection",
+              "Verify geometry, retention and criteria for the actual arrangement."
+            ]
+          ],
+          "take": "Do not apply conventional grouser criteria to a cast pad without verification.",
+          "id": "l10s4"
+        },
+        {
+          "kind": "case",
+          "title": "Bent shoe and missing fastener",
+          "body": "A dozer shoe has a bent edge, one missing bolt and bright marks near the fastening.",
+          "answer": "Record position and condition; check adjacent surfaces and holes for damage. Assess integrity and detachment risk before release. Verify part, hardware and OEM procedure for repair; do not infer torque.",
+          "id": "l10s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Identify shoe profile and width, record a grouser measurement at the approved datum and assess visible fasteners.",
+          "id": "l10s6"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Sprockets, segments and engagement",
+      "minutes": 55,
+      "reading": "The sprocket converts torque into tangential track force. Engagement depends on pitch and contact profile. A mismatch between a new part and worn mating component can shift contact and concentrate loads. Examine teeth, segments, fasteners, bushings or lugs and tension condition as a system.",
+      "exercise": "Record sprocket profile and contact marks and identify the mating surface; propose a non-disassembly verification scope.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Sprockets, segments and engagement",
+          "body": "The sprocket converts torque into tangential track force. Engagement depends on pitch and contact profile. A mismatch between a new part and worn mating component can shift contact and concentrate loads. Examine teeth, segments, fasteners, bushings or lugs and tension condition as a system.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l11s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Torque, radius and tangential force",
+          "rows": [
+            [
+              "Torque",
+              "The final drive delivers torque to the sprocket; ideal force depends on effective radius."
+            ],
+            [
+              "Example",
+              "60 kN·m divided by 0.75 m gives 80 kN ideal tangential force."
+            ],
+            [
+              "Reality",
+              "Losses, slip and load distribution among teeth limit the model."
+            ]
+          ],
+          "take": "Ideal drive force is not guaranteed traction.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l11s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tooth profile and mating contact",
+          "rows": [
+            [
+              "Profile",
+              "Look for hooking, burrs, deformation and cracks; distinguish design profile from damage."
+            ],
+            [
+              "Contact",
+              "Pitch change can shift contact between tooth and bushing or lug."
+            ],
+            [
+              "Verification",
+              "Use applicable gauge and reference and inspect mating marks."
+            ]
+          ],
+          "take": "Do not use tooth appearance as a standalone diagnosis.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l11s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Segments and fasteners",
+          "rows": [
+            [
+              "Arrangement",
+              "Identify integral or segmented sprocket; verify installed group."
+            ],
+            [
+              "Damage",
+              "Cracks, apparent looseness and missing fasteners can compromise load transfer."
+            ],
+            [
+              "Decision",
+              "Assess risk before operation and use authorized removal or tightening procedure."
+            ]
+          ],
+          "take": "Do not set torque or sequence by visual analogy.",
+          "id": "l11s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Isolated replacement versus matched assembly",
+          "rows": [
+            [
+              "Condition",
+              "Compare tooth profile with pitch and mating-surface wear."
+            ],
+            [
+              "Compatibility",
+              "A new component does not automatically correct used chain pitch."
+            ],
+            [
+              "Planning",
+              "Consider reuse criteria, cost, downtime and parts after technical assessment."
+            ]
+          ],
+          "take": "Do not authorize reuse without specific criteria.",
+          "id": "l11s4"
+        },
+        {
+          "kind": "case",
+          "title": "Hooked teeth after segment replacement",
+          "body": "Recently replaced segments show profile wear and shifted contact marks; the old chain was retained.",
+          "answer": "Investigate group compatibility, pitch, bushing wear, tension and history. Mismatch is a hypothesis, not a conclusion. Obtain mating-component disposition before proposing another segment set.",
+          "id": "l11s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Record sprocket profile and contact marks and identify the mating surface; propose a non-disassembly verification scope.",
+          "id": "l11s6"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Rollers, idlers and load distribution",
+      "minutes": 60,
+      "reading": "Lower rollers transfer reactions between frame and track; carrier rollers support the return run where fitted. The idler guides the track and participates in tensioning. Treads and flanges have distinct functions and criteria. Leakage, irregular rolling and side wear may be related, but the initiating cause requires confirmation.",
+      "exercise": "Map lower and carrier rollers, compare treads and flanges, and formulate an asymmetry hypothesis with required confirmation evidence.",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Rollers, idlers and load distribution",
+          "body": "Lower rollers transfer reactions between frame and track; carrier rollers support the return run where fitted. The idler guides the track and participates in tensioning. Treads and flanges have distinct functions and criteria. Leakage, irregular rolling and side wear may be related, but the initiating cause requires confirmation.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l12s0"
+        },
+        {
+          "kind": "advanced",
+          "title": "Vertical reactions and uneven load sharing",
+          "rows": [
+            [
+              "Ideal mean",
+              "A fictional 240 kN reaction over six rollers averages 40 kN per roller."
+            ],
+            [
+              "Actual load",
+              "Centre of gravity, terrain, suspension and dynamics change local distribution."
+            ],
+            [
+              "Diagnosis",
+              "Concentrated wear must be correlated with position and frame; averages do not replace local analysis."
+            ]
+          ],
+          "take": "Mean load is not a roller capacity specification.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l12s1"
+        },
+        {
+          "kind": "advanced",
+          "title": "Tread versus flange",
+          "rows": [
+            [
+              "Tread",
+              "Receives rolling contact; examine grooves, flats and dimensional loss by approved method."
+            ],
+            [
+              "Flange",
+              "Lateral contact may cause asymmetric wear; compare link and guide marks."
+            ],
+            [
+              "Geometry",
+              "Tread and flange measurements are separate; use their own references."
+            ]
+          ],
+          "take": "Investigate contact patterns on both sides.",
+          "diagram": "<div><svg class=\"tech-visual\" viewBox=\"0 0 360 245\" role=\"img\" aria-label=\"Conceptual schematic — not to scale. Not a service specification.\"><defs><marker id=\"arrow-part4\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#D4AF37\"/></marker></defs><rect x=\"35\" y=\"62\" width=\"290\" height=\"126\" rx=\"63\" fill=\"none\" stroke=\"#AAB4C0\" stroke-width=\"11\" stroke-dasharray=\"13 4\"/><rect x=\"91\" y=\"92\" width=\"178\" height=\"60\" rx=\"5\" fill=\"#1B2734\" stroke=\"#AAB4C0\"/><circle cx=\"98\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#D4AF37\" stroke-width=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"47\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"5\"/><circle cx=\"117\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"165\" r=\"19\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"69\" r=\"15\" fill=\"#1B2734\" stroke=\"#AAB4C0\" stroke-width=\"3\"/><text x=\"180\" y=\"225\" fill=\"#D4AF37\" font-size=\"12\" text-anchor=\"middle\">Highlighted inspection area</text></svg><div class=\"visual-caption\">Conceptual schematic — not to scale. Not a service specification.</div></div>",
+          "id": "l12s2"
+        },
+        {
+          "kind": "advanced",
+          "title": "Flat roller tread: possible rotation loss",
+          "rows": [
+            [
+              "Symptom",
+              "A flat spot and mating grooves may result from sliding along the link rail."
+            ],
+            [
+              "Hypotheses",
+              "Investigate internal condition, sealing, external contamination and material obstruction."
+            ],
+            [
+              "Confirmation",
+              "Assess by a safe qualified method; never touch a roller during travel."
+            ]
+          ],
+          "take": "Rotation loss remains a hypothesis until confirmed.",
+          "id": "l12s3"
+        },
+        {
+          "kind": "advanced",
+          "title": "Idler and guiding geometry",
+          "rows": [
+            [
+              "Idler",
+              "Guides the track and transfers reactions to support/adjuster according to design."
+            ],
+            [
+              "Signs",
+              "One-sided wear, ridges, leakage and interference marks warrant joint investigation."
+            ],
+            [
+              "Verification",
+              "Verify guides, geometry and tension by applicable procedure; recoil work needs specific controls."
+            ]
+          ],
+          "take": "Do not attempt to correct misalignment by tensioning without diagnosis.",
+          "id": "l12s4"
+        },
+        {
+          "kind": "case",
+          "title": "Flat roller and rail grooves",
+          "body": "Lower roller 04 has a flat spot, oil trace and mating rail grooves. Neighbour condition has not been recorded.",
+          "answer": "Map neighbours and mating marks, localize leakage and request safe verification of rotation and integrity. Rotation loss is plausible; seal failure as initiating cause is unproven. Assess chain damage before isolated roller replacement.",
+          "id": "l12s5"
+        },
+        {
+          "kind": "exercise",
+          "title": "Supervised exercise",
+          "body": "Map lower and carrier rollers, compare treads and flanges, and formulate an asymmetry hypothesis with required confirmation evidence.",
+          "id": "l12s6"
+        }
+      ]
     }
   ],
   "atlas": [
@@ -2543,6 +3098,36 @@
       "title": "Measurement disagreement",
       "observation": "Two inspectors measure the same rail as 108.2 and 110.1 mm. The actual service limit has not been retrieved.",
       "answer": "Do not average and declare acceptance. Verify part identity, tool calibration, measurement datum, surface and method. Repeat jointly; document raw readings, retrieve the valid limit and escalate if the condition remains uncertain."
+    },
+    {
+      "id": 6,
+      "title": "Repeated steps on link rails",
+      "observation": "After isolated roller replacement, steps appeared on several rails on one side. Pitch has not been measured.",
+      "answer": "Map step distribution and mating marks. Check roller arrangement, alignment, tension and pitch by applicable methods. Do not condemn the chain from the report alone; suspected cracking requires stopping and escalation."
+    },
+    {
+      "id": 7,
+      "title": "Unusually warm joint",
+      "observation": "One joint has an oil trace and is 18°C warmer than neighbours in a hypothetical field reading.",
+      "answer": "Verify emissivity, thermal conditions, trace origin, retention and pitch. Lubrication loss is plausible, not confirmed. Obtain qualified disposition; do not use the temperature difference as a universal limit."
+    },
+    {
+      "id": 8,
+      "title": "Bent shoe and missing fastener",
+      "observation": "A dozer shoe has a bent edge, one missing bolt and bright marks near the fastening.",
+      "answer": "Record position and condition; check adjacent surfaces and holes for damage. Assess integrity and detachment risk before release. Verify part, hardware and OEM procedure for repair; do not infer torque."
+    },
+    {
+      "id": 9,
+      "title": "Hooked teeth after segment replacement",
+      "observation": "Recently replaced segments show profile wear and shifted contact marks; the old chain was retained.",
+      "answer": "Investigate group compatibility, pitch, bushing wear, tension and history. Mismatch is a hypothesis, not a conclusion. Obtain mating-component disposition before proposing another segment set."
+    },
+    {
+      "id": 10,
+      "title": "Flat roller and rail grooves",
+      "observation": "Lower roller 04 has a flat spot, oil trace and mating rail grooves. Neighbour condition has not been recorded.",
+      "answer": "Map neighbours and mating marks, localize leakage and request safe verification of rotation and integrity. Rotation loss is plausible; seal failure as initiating cause is unproven. Assess chain damage before isolated roller replacement."
     }
   ],
   "glossary": [
@@ -4205,6 +4790,426 @@
       "feedback": "The measurement geometry and chart must match.",
       "critical": false,
       "level": 0
+    },
+    {
+      "id": "c8-0",
+      "topic": 8,
+      "prompt": "How many intervals do nine centres define?",
+      "options": [
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 0,
+      "feedback": "Intervals = centres − 1.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c8-1",
+      "topic": 8,
+      "prompt": "2,024 mm over eight intervals: mean pitch?",
+      "options": [
+        "250 mm",
+        "253 mm",
+        "256 mm"
+      ],
+      "answer": 1,
+      "feedback": "2,024/8 = 253 mm.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c8-2",
+      "topic": 8,
+      "prompt": "253 mm versus fictional 250 mm: elongation?",
+      "options": [
+        "3%",
+        "0.12%",
+        "1.2%"
+      ],
+      "answer": 2,
+      "feedback": "3/250 × 100 = 1.2%.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c8-3",
+      "topic": 8,
+      "prompt": "Repeated lateral link marks after roller replacement: investigate first?",
+      "options": [
+        "Compatibility and mating geometry",
+        "Assumed link hardness",
+        "Grouser height only"
+      ],
+      "answer": 0,
+      "feedback": "Mating marks guide a system investigation.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c8-4",
+      "topic": 8,
+      "prompt": "Suspected link crack with moderate wear. Decision?",
+      "options": [
+        "Release by dimension",
+        "Secure and assess integrity",
+        "Wait for next trend"
+      ],
+      "answer": 1,
+      "feedback": "Structural damage overrides dimensional wear.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c8-5",
+      "topic": 8,
+      "prompt": "Only the chain was replaced. Which history resets?",
+      "options": [
+        "All rollers",
+        "Machine meter",
+        "Only renewed components"
+      ],
+      "answer": 2,
+      "feedback": "Preserve independent histories.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c9-0",
+      "topic": 9,
+      "prompt": "Increased pitch with little external diameter change suggests what?",
+      "options": [
+        "Possible internal wear",
+        "Confirmed grouser failure",
+        "Necessarily high external wear"
+      ],
+      "answer": 0,
+      "feedback": "Pitch and diameter assess different phenomena.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c9-1",
+      "topic": 9,
+      "prompt": "Which indication is insufficient to confirm lubricant loss?",
+      "options": [
+        "Combined history and inspection",
+        "Temperature alone",
+        "Qualified assembly assessment"
+      ],
+      "answer": 1,
+      "feedback": "Thermal conditions and emissivity affect readings.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c9-2",
+      "topic": 9,
+      "prompt": "What care does a rotating bushing require?",
+      "options": [
+        "Use any SALT chart",
+        "Ignore sprocket profile",
+        "Identify architecture and matching method"
+      ],
+      "answer": 2,
+      "feedback": "Contact geometry depends on design.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c9-3",
+      "topic": 9,
+      "prompt": "Apparently migrating pin with separation risk: action?",
+      "options": [
+        "Stop, secure and assess",
+        "Tension to correct",
+        "Release by mean pitch"
+      ],
+      "answer": 0,
+      "feedback": "Critical retention is not resolved by tension adjustment.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c9-4",
+      "topic": 9,
+      "prompt": "Why not combine external wear percentage and elongation?",
+      "options": [
+        "They are equal",
+        "They represent different mechanisms and scales",
+        "Because pitch is not measured"
+      ],
+      "answer": 1,
+      "feedback": "Each dimension needs its own interpretation.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c9-5",
+      "topic": 9,
+      "prompt": "Which record best supports dry-joint diagnosis?",
+      "options": [
+        "Part colour only",
+        "Temperature without context",
+        "Position, traces, thermal comparison and pitch method"
+      ],
+      "answer": 2,
+      "feedback": "Traceable evidence tests the hypothesis.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c10-0",
+      "topic": 10,
+      "prompt": "Fictional 800 kN and 6.4 m²: mean pressure?",
+      "options": [
+        "125 kPa",
+        "160 kPa",
+        "512 kPa"
+      ],
+      "answer": 0,
+      "feedback": "800/6.4 = 125 kPa.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c10-1",
+      "topic": 10,
+      "prompt": "Why can wide shoes be unfavourable on uneven rock?",
+      "options": [
+        "They eliminate all traction",
+        "Edge contact may increase bending",
+        "They always raise mean pressure"
+      ],
+      "answer": 1,
+      "feedback": "Mean area and local loading differ.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c10-2",
+      "topic": 10,
+      "prompt": "Missing bolt and movement marks: scope?",
+      "options": [
+        "Measure grouser only",
+        "Apply generic torque",
+        "Assess joint, hardware and integrity"
+      ],
+      "answer": 2,
+      "feedback": "Fastener loss may damage the joint.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c10-3",
+      "topic": 10,
+      "prompt": "Suspected shoe detachment: action?",
+      "options": [
+        "Secure and assess before release",
+        "Release if grouser is tall",
+        "Wait for full wear"
+      ],
+      "answer": 0,
+      "feedback": "Detachment risk overrides dimension.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c10-4",
+      "topic": 10,
+      "prompt": "What defines valid grouser height?",
+      "options": [
+        "Any flat face",
+        "The prescribed datum for the part",
+        "Ground only"
+      ],
+      "answer": 1,
+      "feedback": "Incompatible datums invalidate trends.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c10-5",
+      "topic": 10,
+      "prompt": "A mining shovel cast pad may integrate what?",
+      "options": [
+        "Bolted grouser only",
+        "Oil filter",
+        "Rolling path, joint and drive lug"
+      ],
+      "answer": 2,
+      "feedback": "Identify arrangement before measuring.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c11-0",
+      "topic": 11,
+      "prompt": "60 kN·m and 0.75 m effective radius: ideal force?",
+      "options": [
+        "80 kN",
+        "45 kN",
+        "60 kN"
+      ],
+      "answer": 0,
+      "feedback": "F≈T/r = 80 kN.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c11-1",
+      "topic": 11,
+      "prompt": "New teeth with elongated-pitch chain: risk?",
+      "options": [
+        "Automatic pitch correction",
+        "Mismatched contact and concentrated loads",
+        "Zero wear"
+      ],
+      "answer": 1,
+      "feedback": "Mating profiles must mesh properly.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c11-2",
+      "topic": 11,
+      "prompt": "Which reference evaluates tooth profile?",
+      "options": [
+        "Caliper without datum",
+        "Grouser height",
+        "Applicable gauge and method"
+      ],
+      "answer": 2,
+      "feedback": "Geometry requires a matching reference.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c11-3",
+      "topic": 11,
+      "prompt": "Suspected drive segment crack: decision?",
+      "options": [
+        "Secure and obtain integrity assessment",
+        "Release by meter",
+        "Apply more bolt torque"
+      ],
+      "answer": 0,
+      "feedback": "Structural integrity must be assessed.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c11-4",
+      "topic": 11,
+      "prompt": "Does ideal tangential force guarantee ground traction?",
+      "options": [
+        "Yes, always",
+        "No; adhesion, losses and slip matter",
+        "Yes if chain is new"
+      ],
+      "answer": 1,
+      "feedback": "The model omits real effects.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c11-5",
+      "topic": 11,
+      "prompt": "Early wear of new segment: first scope?",
+      "options": [
+        "Buy another segment immediately",
+        "Measure only shoe",
+        "Investigate pitch, profile, tension and compatibility"
+      ],
+      "answer": 2,
+      "feedback": "Analysis must cover mating interfaces.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c12-0",
+      "topic": 12,
+      "prompt": "240 kN ideally distributed over six rollers: mean?",
+      "options": [
+        "40 kN",
+        "60 kN",
+        "240 kN"
+      ],
+      "answer": 0,
+      "feedback": "240/6 = 40 kN; not actual distribution.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c12-1",
+      "topic": 12,
+      "prompt": "One-sided flange and link marks: investigate?",
+      "options": [
+        "Engine lubricant only",
+        "Guiding, geometry and lateral loading",
+        "Grouser height only"
+      ],
+      "answer": 1,
+      "feedback": "Mating marks support a side-contact hypothesis.",
+      "critical": false,
+      "level": 0
+    },
+    {
+      "id": "c12-2",
+      "topic": 12,
+      "prompt": "Flat roller with oil: defensible conclusion?",
+      "options": [
+        "Seal failure confirmed as root cause",
+        "Normal condition",
+        "Possible rotation loss, verify safely"
+      ],
+      "answer": 2,
+      "feedback": "Symptoms support a hypothesis, not initiating cause.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c12-3",
+      "topic": 12,
+      "prompt": "May a roller be touched during slow travel to confirm rotation?",
+      "options": [
+        "No; use authorized safe method",
+        "Yes, with gloves",
+        "Yes if operator warns"
+      ],
+      "answer": 0,
+      "feedback": "Nip points remain hazardous.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "c12-4",
+      "topic": 12,
+      "prompt": "Can flange and tread readings share any chart?",
+      "options": [
+        "Yes if both in mm",
+        "No; each geometry requires matching reference",
+        "Yes using largest reading"
+      ],
+      "answer": 1,
+      "feedback": "Dimension and method determine the reference.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "c12-5",
+      "topic": 12,
+      "prompt": "Idler with one-sided wear and interference marks: next step?",
+      "options": [
+        "Increase tension without diagnosis",
+        "Replace entire track without assessment",
+        "Investigate guides, alignment and tension by applicable method"
+      ],
+      "answer": 2,
+      "feedback": "The idler is part of geometry and guiding system.",
+      "critical": false,
+      "level": 1
     }
   ]
 }

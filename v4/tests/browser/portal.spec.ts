@@ -4,7 +4,7 @@ test('deck layout '+lang,async({page})=>{
  await page.setViewportSize({width:1536,height:960})
  await page.goto('/?lang='+lang+'#/lessons')
  await expect(page.locator('.deck-reveal .slides section.present')).toBeVisible()
- for(let lesson=0;lesson<8;lesson++){
+ for(let lesson=0;lesson<13;lesson++){
   await page.getByTestId('lesson-'+lesson).click()
   const select=page.locator('.deck-toolbar select')
   await expect(select).toBeVisible()
@@ -48,6 +48,8 @@ for(const lang of ['pt-BR','en-CA','fr-CA']) {
   await page.getByTestId('input-area').fill('5')
   await expect(page.getByTestId('metric-0')).toContainText(/160[,.]00/)
   await page.setViewportSize({width:390,height:844})
-  await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+  await expect.poll(()=>page.evaluate(()=>({overflow:document.documentElement.scrollWidth-window.innerWidth,offenders:[...document.querySelectorAll('main,aside,.shell,.lab-workbench,.lab-nav,.lab-layout,.math-formula')].filter(e=>e.getBoundingClientRect().right>window.innerWidth+2).map(e=>e.className)}))).toEqual({overflow:0,offenders:[]})
  })
 }
+
+test('component curriculum and full mock exam',async({page})=>{await page.goto('/?lang=pt-BR#/lessons?lesson=12');await expect(page.getByTestId('lesson-12')).toHaveClass(/active/);await expect(page.locator('.deck-toolbar select option')).toHaveCount(7);await page.goto('/?lang=pt-BR#/tests?topic=12');await expect(page.locator('.question-nav button')).toHaveCount(6);await page.locator('main select').first().selectOption('100');await expect(page.locator('.question-nav button')).toHaveCount(24);await page.locator('main select').first().selectOption('101');await expect(page.locator('.question-nav button')).toHaveCount(24)})

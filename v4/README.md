@@ -1,4 +1,4 @@
-# TrackLab 4.0 — alpha 2
+# TrackLab 4.0 — alpha 3
 Exclusively steel-track undercarriage engineering. Branch v4-next; no production deployment.
  
 ## Run
@@ -9,7 +9,7 @@ npm run validate
 npm run dev
 npm run build
 ```
-Vue 3 + TypeScript + Vite + Vue Router + Reveal.js + Lucide. Relative build base supports GitHub Pages. The original portal is preserved as public/legacy.html and remains available in main. JSON files contain the existing 121 slides, 104 questions, 12 component profiles, 6 cases and 34 glossary entries in each of three languages. Slides use Reveal's fixed 1280 × 720 stage with a measured body-fit region; mobile reading is separate. New local progress uses separate keys and does not import prior scores yet. Eight interactive engineering laboratories with ECharts and KaTeX are included; ten existing slides have structured mathematical notation. The original field worksheet, practical sign-off, consultation links and previous results remain accessible in the legacy portal. The browser CI must pass before a production switch; an artifact is uploaded after build, not deployed.
+Vue 3 + TypeScript + Vite + Vue Router + Reveal.js + Lucide. Relative build base supports GitHub Pages. The original portal is preserved as public/legacy.html and remains available in main. JSON files contain the existing 156 slides, 134 questions, 12 component profiles, 11 cases and 34 glossary entries in each of three languages. Slides use Reveal's fixed 1280 × 720 stage with a measured body-fit region; mobile reading is separate. New local progress uses separate keys and does not import prior scores yet. Eight interactive engineering laboratories with ECharts and KaTeX are included; ten existing slides have structured mathematical notation. The original field worksheet, practical sign-off, consultation links and previous results remain accessible in the legacy portal. The browser CI must pass before a production switch; an artifact is uploaded after build, not deployed.
 
 ## Next milestones
 - Verify build and browser layout in CI; capture visual references and expanded diagnosis/fullscreen tests.
@@ -20,3 +20,6 @@ Vue 3 + TypeScript + Vite + Vue Router + Reveal.js + Lucide. Relative build base
 
 ## Alpha 2 engineering scope
 Eight didactic labs: ground pressure, tangential force, pitch, wear forecast, change in wear rate, dimensional interval, planning margin and direct cost/hour. All use hypothetical inputs, not OEM limits. Pure calculation functions have unit tests and lab browser tests cover all three locales, invalid input and mobile width. The public main branch is unchanged. See official library docs: https://echarts.apache.org/handbook/en/concepts/chart-size/ and https://katex.org/docs/browser.
+
+## Alpha 3 — Component engineering
+Five additional trilingual lessons (35 slides, 30 questions and five fictional cases): chains and rails; pins, bushings and seals; shoes and fasteners; sprockets and engagement; rollers and idlers. Existing slides and questions retained; reused conceptual diagrams are illustrative, not OEM drawings. Original 24-question final kept; integrated exam samples 24 questions with at least one from each of 13 topics. New topic tests require 5/6 plus critical items. Previous v4 exam scores migrate from keys 8/9 to 100/101. Source guidance is public Caterpillar material linked in the technical library; exact limits and procedures remain serial-specific. Alpha 2 browser tests identified horizontal overflow at 390px; alpha 3 addresses intrinsic grid sizing and retains the mobile regression assertion. CI required before production deployment.
