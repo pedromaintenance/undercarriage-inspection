@@ -125,3 +125,17 @@ test('qualitative motion studio controls and mobile layout',async({page})=>{
  await page.getByTestId('motion-abrasion').click();await expect(page.getByTestId('motion-lab')).toContainText('três corpos')
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
 })
+
+for(const lang of ['pt-BR','en-CA','fr-CA'])test('beta fullscreen and keyboard '+lang,async({page})=>{
+ await page.setViewportSize({width:1366,height:768});await page.goto('/?lang='+lang+'#/lessons?lesson=18')
+ await page.keyboard.press('Tab');await expect(page.locator('.skip-link')).toBeFocused();await page.keyboard.press('Enter');await expect(page.locator('main')).toBeFocused()
+ await page.locator('.deck-toolbar select').selectOption('1')
+ const stage=page.locator('.deck-reveal');await stage.focus();await page.keyboard.press('ArrowRight');await expect(page.getByTestId('slide-index')).toContainText('3 /')
+ await page.getByTestId('deck-fullscreen').click();await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement)).toBeTruthy()
+ const active=page.locator('.deck-reveal .slides section.present');await expect(active).toBeVisible()
+ const select=page.locator('.deck-toolbar select');const n=await select.locator('option').count()
+ for(let i=0;i<n;i++){await select.selectOption(String(i));await expect.poll(()=>active.locator('.deck-inner').getAttribute('data-fit')).not.toBeNull();await expect.poll(()=>active.evaluate(e=>{const box=(s:string)=>e.querySelector(s)!.getBoundingClientRect();const h=box('.deck-heading'),r=box('.deck-body'),c=box('.deck-inner'),f=box('.deck-bottom');return h.bottom<=r.top+2&&c.bottom<=r.bottom+2&&c.right<=r.right+2&&r.bottom<=f.top+2})).toBeTruthy()}
+ await page.locator('.deck-reveal').screenshot({path:'test-results/fullscreen-'+lang+'.png'})
+ await page.evaluate(()=>document.exitFullscreen());await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement)).toBeFalsy()
+ await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
+})

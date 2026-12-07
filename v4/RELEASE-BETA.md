@@ -1,0 +1,20 @@
+# TrackLab 4.0 Beta 1 — release checklist
+
+Status: development candidate on v4-next, not yet deployed to main.
+Scope: independent undercarriage training (steel tracks) in PT-BR, EN-CA, FR-CA.
+- 20 lessons, 250 slides, 300 assessment items (236 MCQ, 52 numerical, 6 matching, 6 ordering).
+- 24 worked + 6 sequential cases, 12 labs, 6 3D models, 3 motion illustrations, 12 qualitative FMEA rows.
+- Original schematic geometry and hypothetical examples; no OEM thresholds or repair instructions.
+- Confirm serial and arrangement-specific procedures in authorized documentation. Public references: https://www.cat.com/en_US/articles/for-owners/dozer-undercarriage-maintenance.html ; https://www.cat.com/en_US/articles/for-owners/how-to-check-dozer-track-tension.html ; https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty ; https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-6-expanded-uncertainty .
+- This cycle checks motion geometry, uncertainty examples, accessibility names, keyboard navigation, fullscreen containment and lazy loading. Not an independent audit of all content.
+
+## Preview and deployment
+1. Check latest v4-next CI and download tracklab-v4-preview and browser evidence artifacts.
+2. Serve built dist from HTTP localhost (do not open index.html via file://); offline service worker requires localhost or HTTPS.
+3. Review screenshots and manually sample all 20 lessons, all 6 models, French accents, contrast and mobile layout. Review technical content with qualified personnel.
+4. Back up existing field records as JSON; older portal progress is not automatically migrated to v4.
+5. Obtain owner approval before changing Pages production. Keep previous main commit and published files for rollback. Use a separate deployment commit; never force-push main.
+6. Test actual Pages subpath, language URLs, offline update, and storage separation in deployed environment.
+
+## Known limitations
+Local records only, no accounts or server synchronization; browser storage may be erased. Student history is not certification. No calibrated RPN, machine-specific wear limits, or physical validation of models. Full-screen/keyboard tests are automated samples, not a complete manual visual/accessibility audit. Release gate: successful latest CI, manual technical and visual acceptance, owner approval.
