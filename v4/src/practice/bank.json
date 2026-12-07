@@ -1438,5 +1438,373 @@
       "100×(45−42)/750=0,4. Teaching model; not a service limit.",
       "100×(45−42)/750=0,4. Modèle didactique; non limite de service."
     ]
+  },
+  {
+    "id": "b1n0",
+    "type": "numeric",
+    "topic": 13,
+    "title": [
+      "Energia elástica ideal",
+      "Ideal elastic energy",
+      "Énergie élastique idéale"
+    ],
+    "prompt": [
+      "Mola fictícia linear sem pré-carga, rigidez 300 kN/m e deslocamento 200 mm. Calcule energia.",
+      "Fictional linear spring without preload, stiffness 300 kN/m and displacement 200 mm. Find energy.",
+      "Ressort fictif linéaire sans précharge, raideur 300 kN/m, déplacement 200 mm. Calculer énergie."
+    ],
+    "answer": 6,
+    "tolerance": 0.01,
+    "unit": "kJ",
+    "feedback": [
+      "300×0,2²/2=6 kJ. Exemplo idealizado; não autoriza intervenção.",
+      "300×0.2²/2=6 kJ. Idealized example; not authorization for service.",
+      "300×0,2²/2=6 kJ. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n1",
+    "type": "numeric",
+    "topic": 13,
+    "title": [
+      "Razão entre energias",
+      "Energy ratio",
+      "Rapport d’énergies"
+    ],
+    "prompt": [
+      "Na mesma mola ideal sem pré-carga, deslocamento triplica. Calcule E₂/E₁.",
+      "For the same ideal spring without preload, displacement triples. Find E₂/E₁.",
+      "Même ressort idéal sans précharge, déplacement triple. Calculer E₂/E₁."
+    ],
+    "answer": 9,
+    "tolerance": 0.01,
+    "unit": "×",
+    "feedback": [
+      "3²=9. Exemplo idealizado; não autoriza intervenção.",
+      "3²=9. Idealized example; not authorization for service.",
+      "3²=9. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n2",
+    "type": "numeric",
+    "topic": 14,
+    "title": [
+      "Equilíbrio: reação complementar",
+      "Equilibrium: complementary reaction",
+      "Équilibre : réaction complémentaire"
+    ],
+    "prompt": [
+      "Carga vertical ideal de 480 kN, reação A de 300 kN. Determine reação B.",
+      "Ideal vertical load 480 kN, A reaction 300 kN. Find B reaction.",
+      "Charge verticale idéale 480 kN, réaction A 300 kN. Calculer B."
+    ],
+    "answer": 180,
+    "tolerance": 0.1,
+    "unit": "kN",
+    "feedback": [
+      "480−300=180 kN. Exemplo idealizado; não autoriza intervenção.",
+      "480−300=180 kN. Idealized example; not authorization for service.",
+      "480−300=180 kN. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n3",
+    "type": "numeric",
+    "topic": 18,
+    "title": [
+      "Incerteza com correlação positiva",
+      "Uncertainty with positive correlation",
+      "Incertitude avec corrélation positive"
+    ],
+    "prompt": [
+      "Soma de duas grandezas com u₁=u₂=0,10 mm e correlação +0,5. Calcule incerteza-padrão da soma.",
+      "Sum of two quantities with u₁=u₂=0.10 mm and correlation +0.5. Find standard uncertainty of the sum.",
+      "Somme de deux grandeurs u₁=u₂=0,10 mm et corrélation +0,5. Calculer incertitude-type de somme."
+    ],
+    "answer": 0.17320508075688773,
+    "tolerance": 0.001,
+    "unit": "mm",
+    "feedback": [
+      "√(0,01+0,01+2×0,5×0,01)≈0,1732 mm. Exemplo idealizado; não autoriza intervenção.",
+      "√(0.01+0.01+2×0.5×0.01)≈0.1732 mm. Idealized example; not authorization for service.",
+      "√(0,01+0,01+2×0,5×0,01)≈0,1732 mm. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n4",
+    "type": "numeric",
+    "topic": 18,
+    "title": [
+      "Incerteza da diferença correlacionada",
+      "Correlated difference uncertainty",
+      "Incertitude de différence corrélée"
+    ],
+    "prompt": [
+      "Diferença de duas grandezas, u₁=u₂=0,10 mm, correlação +0,5. Calcule incerteza-padrão.",
+      "Difference of two quantities, u₁=u₂=0.10 mm, correlation +0.5. Find standard uncertainty.",
+      "Différence de deux grandeurs, u₁=u₂=0,10 mm, corrélation +0,5. Calculer incertitude-type."
+    ],
+    "answer": 0.1,
+    "tolerance": 0.001,
+    "unit": "mm",
+    "feedback": [
+      "√(0,01+0,01−2×0,5×0,01)=0,1 mm. Exemplo idealizado; não autoriza intervenção.",
+      "√(0.01+0.01−2×0.5×0.01)=0.1 mm. Idealized example; not authorization for service.",
+      "√(0,01+0,01−2×0,5×0,01)=0,1 mm. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n5",
+    "type": "numeric",
+    "topic": 18,
+    "title": [
+      "Desvio-padrão da média",
+      "Standard deviation of mean",
+      "Écart-type de la moyenne"
+    ],
+    "prompt": [
+      "Quatro leituras independentes, desvio-padrão amostral 0,12 mm. Determine contribuição de repetibilidade da média.",
+      "Four independent readings, sample standard deviation 0.12 mm. Find repeatability contribution of the mean.",
+      "Quatre lectures indépendantes, écart-type échantillon 0,12 mm. Calculer contribution de répétabilité de moyenne."
+    ],
+    "answer": 0.06,
+    "tolerance": 0.001,
+    "unit": "mm",
+    "feedback": [
+      "0,12/√4=0,06 mm. Exemplo idealizado; não autoriza intervenção.",
+      "0.12/√4=0.06 mm. Idealized example; not authorization for service.",
+      "0,12/√4=0,06 mm. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n6",
+    "type": "numeric",
+    "topic": 17,
+    "title": [
+      "Archard: alterações simultâneas",
+      "Archard: simultaneous changes",
+      "Archard : variations simultanées"
+    ],
+    "prompt": [
+      "Carga ×1,5, distância ×2, dureza ×1,25; K constante. Determine V₂/V₁ ideal.",
+      "Load ×1.5, distance ×2, hardness ×1.25; constant K. Find ideal V₂/V₁.",
+      "Charge ×1,5, distance ×2, dureté ×1,25; K constant. Calculer V₂/V₁ idéal."
+    ],
+    "answer": 2.4,
+    "tolerance": 0.01,
+    "unit": "×",
+    "feedback": [
+      "1,5×2/1,25=2,4. Exemplo idealizado; não autoriza intervenção.",
+      "1.5×2/1.25=2.4. Idealized example; not authorization for service.",
+      "1,5×2/1,25=2,4. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n7",
+    "type": "numeric",
+    "topic": 19,
+    "title": [
+      "Sensibilidade ao custo de parada",
+      "Downtime cost sensitivity",
+      "Sensibilité au coût d’arrêt"
+    ],
+    "prompt": [
+      "Uma opção admissível tem 40 h de parada e 8.000 h produtivas. O custo marginal de parada aumenta 600 UM/h. Calcule aumento do custo por hora produtiva.",
+      "Admissible option has 40 downtime hours and 8,000 productive hours. Marginal downtime cost rises 600 MU/h. Find increase per productive hour.",
+      "Option admissible : 40 h arrêt, 8 000 h productives. Coût marginal d’arrêt augmente de 600 UM/h. Calculer hausse par heure productive."
+    ],
+    "answer": 3,
+    "tolerance": 0.01,
+    "unit": "UM/h",
+    "feedback": [
+      "40×600/8000=3. Exemplo idealizado; não autoriza intervenção.",
+      "40×600/8000=3. Idealized example; not authorization for service.",
+      "40×600/8000=3. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n8",
+    "type": "numeric",
+    "topic": 6,
+    "title": [
+      "Taxa de intervalo ponderada",
+      "Interval-weighted rate",
+      "Taux pondéré par intervalle"
+    ],
+    "prompt": [
+      "Desgaste comparável cresce 4 pp em 200 h e 9 pp em 600 h. Determine taxa total por 100 h.",
+      "Comparable wear rises 4 points in 200 h and 9 in 600 h. Find overall rate per 100 h.",
+      "Usure comparable augmente 4 points en 200 h et 9 en 600 h. Calculer taux global par 100 h."
+    ],
+    "answer": 1.625,
+    "tolerance": 0.005,
+    "unit": "pp/100 h",
+    "feedback": [
+      "100×(4+9)/(200+600)=1,625. Exemplo idealizado; não autoriza intervenção.",
+      "100×(4+9)/(200+600)=1.625. Idealized example; not authorization for service.",
+      "100×(4+9)/(200+600)=1,625. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n9",
+    "type": "numeric",
+    "topic": 6,
+    "title": [
+      "Horímetro projetado",
+      "Projected meter",
+      "Compteur prévu"
+    ],
+    "prompt": [
+      "Horímetro atual 12.400 h; janela linear hipotética de 350 h. Determine horímetro projetado.",
+      "Current meter 12,400 h; hypothetical linear window 350 h. Find projected meter.",
+      "Compteur actuel 12 400 h; fenêtre linéaire fictive 350 h. Calculer compteur prévu."
+    ],
+    "answer": 12750,
+    "tolerance": 0.1,
+    "unit": "h",
+    "feedback": [
+      "12400+350=12750 h. Exemplo idealizado; não autoriza intervenção.",
+      "12400+350=12750 h. Idealized example; not authorization for service.",
+      "12400+350=12750 h. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n10",
+    "type": "numeric",
+    "topic": 3,
+    "title": [
+      "Passo em polegadas",
+      "Pitch in inches",
+      "Pas en pouces"
+    ],
+    "prompt": [
+      "Passo médio fictício 254 mm. Usando 1 in = 25,4 mm, converta para polegadas.",
+      "Fictional mean pitch 254 mm. Using 1 in=25.4 mm, convert to inches.",
+      "Pas moyen fictif 254 mm. Avec 1 in=25,4 mm, convertir en pouces."
+    ],
+    "answer": 10,
+    "tolerance": 0.01,
+    "unit": "in",
+    "feedback": [
+      "254/25,4=10 in. Exemplo idealizado; não autoriza intervenção.",
+      "254/25.4=10 in. Idealized example; not authorization for service.",
+      "254/25,4=10 in. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n11",
+    "type": "numeric",
+    "topic": 10,
+    "title": [
+      "Momento de flexão ideal",
+      "Ideal bending moment",
+      "Moment fléchissant idéal"
+    ],
+    "prompt": [
+      "Força de borda fictícia 80 kN, braço perpendicular de 0,25 m. Calcule momento ideal.",
+      "Fictional edge force 80 kN, perpendicular lever arm 0.25 m. Find ideal moment.",
+      "Force fictive au bord 80 kN, bras perpendiculaire 0,25 m. Calculer moment idéal."
+    ],
+    "answer": 20,
+    "tolerance": 0.1,
+    "unit": "kN·m",
+    "feedback": [
+      "80×0,25=20 kN·m. Exemplo idealizado; não autoriza intervenção.",
+      "80×0.25=20 kN·m. Idealized example; not authorization for service.",
+      "80×0,25=20 kN·m. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n12",
+    "type": "numeric",
+    "topic": 2,
+    "title": [
+      "Cobertura de inspeção",
+      "Inspection coverage",
+      "Couverture d’inspection"
+    ],
+    "prompt": [
+      "De 18 posições previstas, 15 foram inspecionadas. Calcule cobertura em % (não condição aceitável).",
+      "Of 18 planned positions, 15 were inspected. Find coverage %, not acceptable condition.",
+      "Sur 18 positions prévues, 15 inspectées. Calculer couverture %, non état acceptable."
+    ],
+    "answer": 83.33333333333333,
+    "tolerance": 0.1,
+    "unit": "%",
+    "feedback": [
+      "100×15/18≈83,33%. Exemplo idealizado; não autoriza intervenção.",
+      "100×15/18≈83.33%. Idealized example; not authorization for service.",
+      "100×15/18≈83,33%. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n13",
+    "type": "numeric",
+    "topic": 12,
+    "title": [
+      "Média e concentração local",
+      "Mean and local concentration",
+      "Moyenne et concentration locale"
+    ],
+    "prompt": [
+      "Desgastes fictícios comparáveis: 35%, 40%, 45%, 80%. Calcule média aritmética, sem inferir integridade.",
+      "Fictional comparable wear: 35%, 40%, 45%, 80%. Find arithmetic mean without inferring integrity.",
+      "Usures fictives comparables : 35 %, 40 %, 45 %, 80 %. Calculer moyenne sans déduire intégrité."
+    ],
+    "answer": 50,
+    "tolerance": 0.1,
+    "unit": "%",
+    "feedback": [
+      "(35+40+45+80)/4=50%. Exemplo idealizado; não autoriza intervenção.",
+      "(35+40+45+80)/4=50%. Idealized example; not authorization for service.",
+      "(35+40+45+80)/4=50%. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n14",
+    "type": "numeric",
+    "topic": 1,
+    "title": [
+      "Pressão e área efetiva parcial",
+      "Pressure and partial effective area",
+      "Pression et surface effective partielle"
+    ],
+    "prompt": [
+      "Peso sustentado ideal 600 kN, área nominal 5 m², apenas 60% efetivos. Calcule pressão média efetiva.",
+      "Ideal supported weight 600 kN, nominal area 5 m², only 60% effective. Find effective mean pressure.",
+      "Poids idéal 600 kN, surface nominale 5 m², 60 % effectifs. Calculer pression moyenne effective."
+    ],
+    "answer": 200,
+    "tolerance": 0.1,
+    "unit": "kPa",
+    "feedback": [
+      "600/(5×0,6)=200 kPa. Exemplo idealizado; não autoriza intervenção.",
+      "600/(5×0.6)=200 kPa. Idealized example; not authorization for service.",
+      "600/(5×0,6)=200 kPa. Exemple idéalisé; n’autorise pas intervention."
+    ]
+  },
+  {
+    "id": "b1n15",
+    "type": "numeric",
+    "topic": 19,
+    "title": [
+      "Horas produtivas mínimas",
+      "Minimum productive hours",
+      "Heures productives minimales"
+    ],
+    "prompt": [
+      "Custo total comparável de 168.000 UM; meta econômica 28 UM/h. Determine horas necessárias para atingir a meta.",
+      "Comparable total cost 168,000 MU; economic target 28 MU/h. Find hours needed to meet target.",
+      "Coût comparable 168 000 UM; cible économique 28 UM/h. Calculer heures nécessaires."
+    ],
+    "answer": 6000,
+    "tolerance": 0.1,
+    "unit": "h",
+    "feedback": [
+      "168000/28=6000 h. Exemplo idealizado; não autoriza intervenção.",
+      "168000/28=6000 h. Idealized example; not authorization for service.",
+      "168000/28=6000 h. Exemple idéalisé; n’autorise pas intervention."
+    ]
   }
 ]

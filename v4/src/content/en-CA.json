@@ -7920,6 +7920,286 @@
       "feedback": "Planning does not replace technical disposition.",
       "critical": true,
       "level": 1
+    },
+    {
+      "id": "b1q0",
+      "topic": 0,
+      "prompt": "External inspection requires no contact, but unexpected movement is possible. What defines access conditions?",
+      "options": [
+        "Risk assessment and verified site controls",
+        "Only the inspector’s usual distance",
+        "Only verbal confirmation of stopped engine"
+      ],
+      "answer": 0,
+      "feedback": "Scope and energy sources determine controls.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q1",
+      "topic": 1,
+      "prompt": "Nominal contact area is constant but only part of the track rests on rock. What inference is defensible?",
+      "options": [
+        "Vertical reaction necessarily falls proportionally",
+        "Mean pressure over effective area may increase",
+        "Local pressure remains equal to nominal mean"
+      ],
+      "answer": 1,
+      "feedback": "Effective area and reaction distribution matter; area alone does not determine local stress.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q2",
+      "topic": 2,
+      "prompt": "Two photos show different marks on the same roller, with no scale and different angles. Appropriate use?",
+      "options": [
+        "Calculate dimensional loss from pixel width",
+        "Conclude rate increase from colour change",
+        "Document indications and request comparable records"
+      ],
+      "answer": 2,
+      "feedback": "Perspective and scale prevent direct quantification.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q3",
+      "topic": 3,
+      "prompt": "Two instruments have valid certificates but measure different measurands. Same series?",
+      "options": [
+        "No, without demonstrated equivalence",
+        "Yes, because both are calibrated",
+        "Yes if units are identical"
+      ],
+      "answer": 0,
+      "feedback": "Calibration does not establish measurand equivalence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q4",
+      "topic": 4,
+      "prompt": "Surface has pits and grooves after a documented impact. Initial diagnosis?",
+      "options": [
+        "Impact necessarily explains all dimensional loss",
+        "Possible combined damage; investigate sequence and contacts",
+        "Isolated contact fatigue confirmed"
+      ],
+      "answer": 1,
+      "feedback": "Documented event guides hypotheses without excluding competing mechanisms.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q5",
+      "topic": 5,
+      "prompt": "A CTS chart is identified by part group. Machine received an alternative group. Action?",
+      "options": [
+        "Use original chart by serial alone",
+        "Convert dimension by mass ratio",
+        "Verify chart applicability to installed group"
+      ],
+      "answer": 2,
+      "feedback": "Actual arrangement must match the reference.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q6",
+      "topic": 6,
+      "prompt": "Apparent wear decreases between inspections without replacement. First analysis?",
+      "options": [
+        "Review method, reference, position and scatter",
+        "Treat as spontaneous section recovery",
+        "Automatically delete previous point"
+      ],
+      "answer": 0,
+      "feedback": "Trend reversal may reflect error or measurement condition.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q7",
+      "topic": 7,
+      "prompt": "Notification says 'replace chain' without condition evidence. Which revision adds value?",
+      "options": [
+        "Change priority without basis",
+        "Add symptom, reference, location and required assessment",
+        "Add cost centre only"
+      ],
+      "answer": 1,
+      "feedback": "Scope and priority should be supported by evidence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q8",
+      "topic": 8,
+      "prompt": "Link rails lose dimension in different regions. Which record helps comparison?",
+      "options": [
+        "Mean of all links without position",
+        "Machine hours only",
+        "Map by side, link and applicable datum"
+      ],
+      "answer": 2,
+      "feedback": "Location and measurand retain spatial pattern.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q9",
+      "topic": 9,
+      "prompt": "A joint appears stiff. Which hypothesis needs confirmation?",
+      "options": [
+        "Internal movement restriction or mating condition",
+        "Proven high hardness",
+        "Necessarily correct nominal pitch"
+      ],
+      "answer": 0,
+      "feedback": "Appearance does not determine cause; qualified assessment may be needed.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q10",
+      "topic": 10,
+      "prompt": "Shoe deformation near fasteners. What information is priority?",
+      "options": [
+        "Nominal width only",
+        "Joint integrity and assembly compatibility",
+        "Mean grouser height only"
+      ],
+      "answer": 1,
+      "feedback": "Structural damage and retention are independent of wear.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q11",
+      "topic": 11,
+      "prompt": "Segment wears only in one contact region. What comparison precedes conclusion?",
+      "options": [
+        "Idler outside diameter only",
+        "Segment age only",
+        "Tooth profile, bushings, pitch and position"
+      ],
+      "answer": 2,
+      "feedback": "Engagement depends on mating interfaces.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q12",
+      "topic": 12,
+      "prompt": "Roller has fluid trace, no confirmed rotation loss. Appropriate conclusion?",
+      "options": [
+        "Record trace and investigate source and condition",
+        "Confirm internal failure and root cause",
+        "Clear because no flat spot"
+      ],
+      "answer": 0,
+      "feedback": "Absence of one symptom does not exclude other damage.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q13",
+      "topic": 13,
+      "prompt": "Machine has hydraulic tensioning, available procedure is for grease adjustment. Decision?",
+      "options": [
+        "Use another model’s sequence",
+        "Obtain specific procedure before intervention",
+        "Adapt procedure by estimated pressure"
+      ],
+      "answer": 1,
+      "feedback": "Architectures and energy sources are not interchangeable.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q14",
+      "topic": 14,
+      "prompt": "In an ideal static model, load moves toward support A. What occurs?",
+      "options": [
+        "Both reactions increase at constant load",
+        "B reaction necessarily increases",
+        "A reaction increases and B decreases"
+      ],
+      "answer": 2,
+      "feedback": "Sum remains equal to assumed vertical load.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q15",
+      "topic": 15,
+      "prompt": "Same pad shows path wear and apparent pin offset. How to treat?",
+      "options": [
+        "Separate dimensional wear from suspected retention",
+        "Average both indicators",
+        "Wait for rolling-path dimensional limit"
+      ],
+      "answer": 0,
+      "feedback": "Suspected separation requires securing and assessment before release.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q16",
+      "topic": 16,
+      "prompt": "Hardness report uses method and region unlike specified requirement. Action?",
+      "options": [
+        "Conclude nonconformity without method verification",
+        "Request equivalence assessment or applicable test",
+        "Directly compare numbers from different scales"
+      ],
+      "answer": 1,
+      "feedback": "Scale, method and region are essential to interpretation.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q17",
+      "topic": 17,
+      "prompt": "In Archard model, K may change after soil change. Consequence?",
+      "options": [
+        "Hardness must necessarily double",
+        "Predicted volume is independent of K",
+        "Previous prediction may become invalid even at same load"
+      ],
+      "answer": 2,
+      "feedback": "K represents system conditions, not a universal constant.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q18",
+      "topic": 18,
+      "prompt": "Two uncertainty contributions are correlated. Is simple root-sum-square always valid?",
+      "options": [
+        "No; consider covariances and sensitivities in the model",
+        "Yes if both in mm",
+        "Yes if k=2"
+      ],
+      "answer": 0,
+      "feedback": "Combination depends on model and dependencies.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q19",
+      "topic": 19,
+      "prompt": "Two admissible options have similar hourly costs but uncertain lives. What analysis adds value?",
+      "options": [
+        "Ignore uncertainty because both admissible",
+        "Life and downtime-cost scenarios with break-even",
+        "Choose by largest point forecast"
+      ],
+      "answer": 1,
+      "feedback": "Sensitivity shows when the decision changes.",
+      "critical": false,
+      "level": 1
     }
   ]
 }

@@ -110,8 +110,8 @@ for(const lang of ['pt-BR','en-CA','fr-CA'])test('applied exercises '+lang,async
 test('practice history persists and dashboard shows coverage',async({page})=>{
  await page.goto('/?lang=pt-BR#/practice')
  await page.getByTestId('practice-number').fill('150');await page.getByTestId('practice-grade').click();await expect(page.getByTestId('practice-result')).toHaveAttribute('data-correct','true')
- await page.reload();await expect(page.locator('main')).toContainText('1 / 48')
- await page.goto('/?lang=pt-BR#/');await expect(page.getByTestId('learning-attempted')).toHaveText('1 / 264')
+ await page.reload();await expect(page.locator('main')).toContainText('1 / 64')
+ await page.goto('/?lang=pt-BR#/');await expect(page.getByTestId('learning-attempted')).toHaveText('1 / 300')
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
 })
 

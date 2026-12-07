@@ -7920,6 +7920,286 @@
       "feedback": "Planejamento não substitui disposição técnica.",
       "critical": true,
       "level": 1
+    },
+    {
+      "id": "b1q0",
+      "topic": 0,
+      "prompt": "Uma inspeção externa não exige tocar componentes, mas há risco de movimento inesperado. O que define a condição de acesso?",
+      "options": [
+        "Avaliação de risco e controles locais verificados",
+        "Apenas distância habitual do inspetor",
+        "Apenas confirmação verbal de motor parado"
+      ],
+      "answer": 0,
+      "feedback": "O escopo e as fontes de energia determinam os controles.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q1",
+      "topic": 1,
+      "prompt": "A área nominal de contato é constante, mas apenas parte da esteira apoia em rocha. Qual inferência é defensável?",
+      "options": [
+        "A reação vertical necessariamente diminui na mesma proporção",
+        "A pressão média sobre a área efetiva pode aumentar",
+        "A pressão local permanece igual à média nominal"
+      ],
+      "answer": 1,
+      "feedback": "A área efetiva e a distribuição de reações importam; não se calcula tensão local apenas pela área.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q2",
+      "topic": 2,
+      "prompt": "Duas fotografias mostram marcas diferentes no mesmo rolete, mas sem escala e em ângulos distintos. Qual uso é adequado?",
+      "options": [
+        "Calcular perda dimensional pela largura em pixels",
+        "Concluir aumento de taxa pela mudança de cor",
+        "Documentar indícios e solicitar registros comparáveis"
+      ],
+      "answer": 2,
+      "feedback": "Perspectiva e escala impedem quantificação direta.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q3",
+      "topic": 3,
+      "prompt": "Dois instrumentos têm certificados válidos, mas medem grandezas diferentes. Podem compor a mesma série?",
+      "options": [
+        "Não, sem demonstração de equivalência",
+        "Sim, porque ambos estão calibrados",
+        "Sim, se as unidades forem iguais"
+      ],
+      "answer": 0,
+      "feedback": "Calibração não estabelece equivalência da grandeza.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q4",
+      "topic": 4,
+      "prompt": "A superfície mostra cavidades e sulcos após uma ocorrência de impacto registrada. Qual diagnóstico inicial?",
+      "options": [
+        "Impacto explica necessariamente toda perda dimensional",
+        "Dano combinado possível; investigar sequência e contatos",
+        "Fadiga de contato isolada confirmada"
+      ],
+      "answer": 1,
+      "feedback": "O evento documentado orienta hipóteses, sem excluir mecanismos concorrentes.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q5",
+      "topic": 5,
+      "prompt": "Uma tabela CTS é identificada pelo grupo de peça. A máquina recebeu um grupo alternativo. Qual ação?",
+      "options": [
+        "Usar tabela original pelo número de série apenas",
+        "Converter a dimensão por proporção de massa",
+        "Confirmar aplicabilidade da tabela ao grupo instalado"
+      ],
+      "answer": 2,
+      "feedback": "A configuração efetiva deve acompanhar a referência.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q6",
+      "topic": 6,
+      "prompt": "O desgaste aparente diminui entre inspeções sem troca de peça. Qual primeira análise?",
+      "options": [
+        "Rever método, referência, posição e dispersão",
+        "Tratar como recuperação espontânea da seção",
+        "Excluir automaticamente o ponto anterior"
+      ],
+      "answer": 0,
+      "feedback": "Uma inversão de tendência pode refletir erro ou condição de medida.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q7",
+      "topic": 7,
+      "prompt": "Uma nota informa 'trocar corrente' sem evidência de condição. Qual revisão agrega valor?",
+      "options": [
+        "Alterar prioridade sem fundamento",
+        "Adicionar sintoma, referência, posição e avaliação necessária",
+        "Adicionar apenas centro de custo"
+      ],
+      "answer": 1,
+      "feedback": "Escopo e prioridade devem ser sustentados por evidência.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q8",
+      "topic": 8,
+      "prompt": "Pistas dos elos têm perda dimensional em regiões distintas. Qual registro ajuda a comparar?",
+      "options": [
+        "Média sem posição de todos os elos",
+        "Somente horas da máquina",
+        "Mapa por lado, elo e datum aplicável"
+      ],
+      "answer": 2,
+      "feedback": "Posição e grandeza preservam o padrão espacial.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q9",
+      "topic": 9,
+      "prompt": "Uma articulação apresenta rigidez aparente. Qual é uma hipótese que exige confirmação?",
+      "options": [
+        "Restrição interna de movimento ou condição conjugada",
+        "Dureza elevada comprovada",
+        "Passo nominal necessariamente correto"
+      ],
+      "answer": 0,
+      "feedback": "A aparência não determina causa; avaliação qualificada pode ser necessária.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q10",
+      "topic": 10,
+      "prompt": "Uma sapata apresenta deformação junto a fixações. Qual informação é prioritária?",
+      "options": [
+        "Somente largura nominal",
+        "Integridade da junta e compatibilidade do conjunto",
+        "Somente altura média das garras"
+      ],
+      "answer": 1,
+      "feedback": "Dano estrutural e retenção são critérios independentes de desgaste.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q11",
+      "topic": 11,
+      "prompt": "O segmento apresenta desgaste em apenas uma região de contato. Qual comparação deve preceder uma conclusão?",
+      "options": [
+        "Somente diâmetro externo da roda-guia",
+        "Somente idade do segmento",
+        "Perfil dos dentes, buchas, passo e posição"
+      ],
+      "answer": 2,
+      "feedback": "O engrenamento depende de interfaces conjugadas.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q12",
+      "topic": 12,
+      "prompt": "Um rolete tem vestígio de fluido, sem perda de rotação confirmada. Qual conclusão é adequada?",
+      "options": [
+        "Registrar vestígio e investigar origem e condição",
+        "Confirmar falha interna e causa raiz",
+        "Liberar por não haver região plana"
+      ],
+      "answer": 0,
+      "feedback": "Ausência de um sintoma não exclui outros danos.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q13",
+      "topic": 13,
+      "prompt": "A máquina tem tensionamento hidráulico, mas o procedimento disponível é de ajuste por graxa. Qual decisão?",
+      "options": [
+        "Utilizar sequência de outro modelo",
+        "Obter procedimento específico antes de intervir",
+        "Adaptar o procedimento pela pressão estimada"
+      ],
+      "answer": 1,
+      "feedback": "Arquiteturas e fontes de energia não são intercambiáveis.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q14",
+      "topic": 14,
+      "prompt": "Em um modelo estático ideal, a carga se aproxima do apoio A. O que ocorre?",
+      "options": [
+        "As duas reações aumentam com carga constante",
+        "A reação B aumenta necessariamente",
+        "Reação A aumenta e B diminui"
+      ],
+      "answer": 2,
+      "feedback": "A soma permanece igual à carga vertical assumida.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q15",
+      "topic": 15,
+      "prompt": "A mesma sapata apresenta desgaste na pista e deslocamento aparente de pino. Como tratar?",
+      "options": [
+        "Separar desgaste dimensional da suspeita de retenção",
+        "Calcular média dos dois indicadores",
+        "Aguardar limite dimensional da pista"
+      ],
+      "answer": 0,
+      "feedback": "Suspeita de separação exige assegurar e avaliar antes de liberação.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q16",
+      "topic": 16,
+      "prompt": "Um relatório de dureza usa método e região diferentes do requisito especificado. Qual ação?",
+      "options": [
+        "Concluir não conformidade sem verificar método",
+        "Solicitar avaliação de equivalência ou ensaio aplicável",
+        "Comparar diretamente números de escalas diferentes"
+      ],
+      "answer": 1,
+      "feedback": "Escala, método e região são essenciais à interpretação.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q17",
+      "topic": 17,
+      "prompt": "No modelo de Archard, K pode mudar após mudança de solo. Qual consequência?",
+      "options": [
+        "A dureza precisa necessariamente dobrar",
+        "O volume previsto é independente de K",
+        "A previsão anterior pode perder validade mesmo com mesma carga"
+      ],
+      "answer": 2,
+      "feedback": "K representa condições do sistema, não uma constante universal.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q18",
+      "topic": 18,
+      "prompt": "Duas contribuições de incerteza são correlacionadas. A soma quadrática simples é sempre válida?",
+      "options": [
+        "Não; considerar covariâncias e sensibilidades no modelo",
+        "Sim, se ambas têm unidade mm",
+        "Sim, se fator k=2"
+      ],
+      "answer": 0,
+      "feedback": "A combinação depende do modelo e das dependências.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q19",
+      "topic": 19,
+      "prompt": "Duas opções admissíveis têm custo por hora parecido, mas vidas estimadas incertas. Qual análise agrega valor?",
+      "options": [
+        "Ignorar incerteza porque ambas são admissíveis",
+        "Cenários de vida e custo de parada, com ponto de empate",
+        "Escolher pela maior previsão pontual"
+      ],
+      "answer": 1,
+      "feedback": "A sensibilidade mostra quando a decisão muda.",
+      "critical": false,
+      "level": 1
     }
   ]
 }

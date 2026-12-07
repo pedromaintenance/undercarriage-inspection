@@ -7920,6 +7920,286 @@
       "feedback": "Planification ne remplace pas décision technique.",
       "critical": true,
       "level": 1
+    },
+    {
+      "id": "b1q0",
+      "topic": 0,
+      "prompt": "Inspection externe sans contact, mais mouvement inattendu possible. Qu’est-ce qui définit l’accès?",
+      "options": [
+        "Évaluation des risques et contrôles locaux vérifiés",
+        "Seulement distance habituelle de l’inspecteur",
+        "Seulement confirmation verbale d’arrêt moteur"
+      ],
+      "answer": 0,
+      "feedback": "La portée et les sources d’énergie déterminent les contrôles.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q1",
+      "topic": 1,
+      "prompt": "Surface nominale constante mais appui partiel sur roche. Quelle inférence est défendable?",
+      "options": [
+        "La réaction verticale diminue nécessairement proportionnellement",
+        "La pression moyenne sur surface effective peut augmenter",
+        "La pression locale reste égale à la moyenne nominale"
+      ],
+      "answer": 1,
+      "feedback": "Surface effective et répartition importent; la surface seule ne donne pas la contrainte locale.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q2",
+      "topic": 2,
+      "prompt": "Deux photos de traces différentes sur un galet, sans échelle et angles différents. Usage adapté?",
+      "options": [
+        "Calculer perte dimensionnelle par largeur en pixels",
+        "Conclure hausse du taux par couleur",
+        "Documenter indices et demander relevés comparables"
+      ],
+      "answer": 2,
+      "feedback": "Perspective et échelle empêchent quantification directe.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q3",
+      "topic": 3,
+      "prompt": "Deux instruments étalonnés mesurent des mesurandes différents. Même série?",
+      "options": [
+        "Non, sans équivalence démontrée",
+        "Oui, car étalonnés",
+        "Oui si unités identiques"
+      ],
+      "answer": 0,
+      "feedback": "Étalonnage ne démontre pas équivalence du mesurande.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q4",
+      "topic": 4,
+      "prompt": "Cavités et rainures après choc documenté. Diagnostic initial?",
+      "options": [
+        "Le choc explique nécessairement toute perte dimensionnelle",
+        "Dommages combinés possibles; examiner séquence et contacts",
+        "Fatigue de contact isolée confirmée"
+      ],
+      "answer": 1,
+      "feedback": "Événement documenté oriente hypothèses sans exclure mécanismes concurrents.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q5",
+      "topic": 5,
+      "prompt": "Tableau CTS identifié par groupe; machine équipée d’un groupe alternatif. Action?",
+      "options": [
+        "Utiliser tableau d’origine selon série seule",
+        "Convertir dimension par rapport de masse",
+        "Vérifier applicabilité au groupe installé"
+      ],
+      "answer": 2,
+      "feedback": "Montage réel doit correspondre à la référence.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q6",
+      "topic": 6,
+      "prompt": "Usure apparente diminue sans remplacement. Première analyse?",
+      "options": [
+        "Revoir méthode, référence, position et dispersion",
+        "Traiter comme récupération spontanée de section",
+        "Supprimer automatiquement le point précédent"
+      ],
+      "answer": 0,
+      "feedback": "Inversion peut refléter erreur ou condition de mesure.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q7",
+      "topic": 7,
+      "prompt": "Notification « remplacer chaîne » sans preuve d’état. Quelle révision apporte de la valeur?",
+      "options": [
+        "Modifier priorité sans fondement",
+        "Ajouter symptôme, référence, position et évaluation nécessaire",
+        "Ajouter centre de coûts seul"
+      ],
+      "answer": 1,
+      "feedback": "Portée et priorité doivent être étayées.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q8",
+      "topic": 8,
+      "prompt": "Pistes de maillons perdent dimension en zones distinctes. Quel relevé aide?",
+      "options": [
+        "Moyenne sans position de tous les maillons",
+        "Heures machine seules",
+        "Carte par côté, maillon et repère applicable"
+      ],
+      "answer": 2,
+      "feedback": "Position et mesurande conservent profil spatial.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q9",
+      "topic": 9,
+      "prompt": "Articulation paraît rigide. Quelle hypothèse à confirmer?",
+      "options": [
+        "Restriction interne ou état apparié",
+        "Dureté élevée prouvée",
+        "Pas nominal nécessairement correct"
+      ],
+      "answer": 0,
+      "feedback": "Aspect ne détermine pas cause; évaluation qualifiée possible.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q10",
+      "topic": 10,
+      "prompt": "Déformation de patin près des fixations. Information prioritaire?",
+      "options": [
+        "Largeur nominale seule",
+        "Intégrité de liaison et compatibilité d’ensemble",
+        "Hauteur moyenne des crampons seule"
+      ],
+      "answer": 1,
+      "feedback": "Dommage structurel et retenue indépendants de l’usure.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q11",
+      "topic": 11,
+      "prompt": "Segment usé dans une seule zone. Quelle comparaison précède conclusion?",
+      "options": [
+        "Diamètre externe roue folle seul",
+        "Âge du segment seul",
+        "Profil dents, bagues, pas et position"
+      ],
+      "answer": 2,
+      "feedback": "Engrènement dépend des interfaces appariées.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q12",
+      "topic": 12,
+      "prompt": "Galet avec trace de fluide, perte de rotation non confirmée. Conclusion adaptée?",
+      "options": [
+        "Noter trace et examiner origine et état",
+        "Confirmer panne interne et cause racine",
+        "Autoriser car aucun méplat"
+      ],
+      "answer": 0,
+      "feedback": "Absence d’un symptôme n’exclut pas autres dommages.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q13",
+      "topic": 13,
+      "prompt": "Tensionnement hydraulique, procédure disponible à graisse. Décision?",
+      "options": [
+        "Utiliser séquence d’un autre modèle",
+        "Obtenir procédure spécifique avant intervention",
+        "Adapter procédure selon pression estimée"
+      ],
+      "answer": 1,
+      "feedback": "Architectures et sources d’énergie non interchangeables.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q14",
+      "topic": 14,
+      "prompt": "En statique idéale, charge se rapproche de A. Que se passe-t-il?",
+      "options": [
+        "Les deux augmentent à charge constante",
+        "Réaction B augmente nécessairement",
+        "Réaction A augmente et B diminue"
+      ],
+      "answer": 2,
+      "feedback": "Somme reste égale à charge verticale supposée.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q15",
+      "topic": 15,
+      "prompt": "Même patin : usure de piste et axe apparemment décalé. Comment traiter?",
+      "options": [
+        "Séparer usure dimensionnelle et suspicion de retenue",
+        "Moyenner les deux indicateurs",
+        "Attendre limite dimensionnelle de piste"
+      ],
+      "answer": 0,
+      "feedback": "Séparation suspectée exige sécurisation et évaluation avant remise en service.",
+      "critical": true,
+      "level": 1
+    },
+    {
+      "id": "b1q16",
+      "topic": 16,
+      "prompt": "Rapport de dureté utilise méthode et zone différentes du critère. Action?",
+      "options": [
+        "Conclure non-conformité sans vérifier méthode",
+        "Demander évaluation d’équivalence ou essai applicable",
+        "Comparer directement nombres d’échelles différentes"
+      ],
+      "answer": 1,
+      "feedback": "Échelle, méthode et zone essentielles à interprétation.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q17",
+      "topic": 17,
+      "prompt": "Dans Archard, K peut changer après changement de sol. Conséquence?",
+      "options": [
+        "Dureté doit nécessairement doubler",
+        "Volume prévu indépendant de K",
+        "Prévision antérieure peut perdre validité à charge égale"
+      ],
+      "answer": 2,
+      "feedback": "K représente conditions du système, non constante universelle.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q18",
+      "topic": 18,
+      "prompt": "Deux contributions d’incertitude corrélées. Somme quadratique simple toujours valide?",
+      "options": [
+        "Non; considérer covariances et sensibilités dans le modèle",
+        "Oui si toutes deux en mm",
+        "Oui si k=2"
+      ],
+      "answer": 0,
+      "feedback": "Combinaison selon modèle et dépendances.",
+      "critical": false,
+      "level": 1
+    },
+    {
+      "id": "b1q19",
+      "topic": 19,
+      "prompt": "Deux options admissibles à coûts horaires proches et durées incertaines. Quelle analyse utile?",
+      "options": [
+        "Ignorer incertitude car admissibles",
+        "Scénarios de durée et coût d’arrêt avec seuil d’équivalence",
+        "Choisir selon prévision ponctuelle maximale"
+      ],
+      "answer": 1,
+      "feedback": "Sensibilité indique quand la décision change.",
+      "critical": false,
+      "level": 1
     }
   ]
 }
