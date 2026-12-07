@@ -14,6 +14,12 @@ Révision 2 : huit modules approfondis (8 heures 45 minutes de théorie et d’e
 
 **Português brasileiro:** [Acessar o treinamento em PT-BR](https://pedromaintenance.github.io/undercarriage-inspection/?lang=pt-BR). A revisão 2 inclui oito módulos (8 h 45 min de teoria e exercícios), três horas propostas de avaliação prática, 11 lições avançadas, atlas de 12 componentes, seis casos fictícios, 34 termos em três idiomas, diagramas, calculadora de desgaste, ficha de inspeção com exportação CSV e avaliação de 24 questões. A versão é integral, não resumida. A formação não substitui documentação OEM nem procedimentos locais. Exporte a ficha antes de mudar de idioma ou sair; as respostas e os dados da ficha não são persistidos.
 
+## Interactive lessons and tests / Leçons et tests / Aulas e testes
+
+- **Lessons / Leçons / Aulas:** eight HTML slide decks, six slides per lesson (48 slides), keyboard navigation, optional full-screen presentation and links to complete reading modules.
+- **Tests / Tests / Testes:** eight six-question topic tests (48 new questions), plus the original 24-question final assessment (72 distinct questions in total). Feedback, retry, best score and attempt count are local. Topic pass criterion: 5/6 plus any critical items; safety topic requires all six. Final: 20/24 plus critical items. These are training criteria, not certification.
+- **PT-BR:** todo o conteúdo está disponível em português brasileiro, inglês canadense e francês canadense. Aulas e testes integram a leitura técnica, o atlas e as ferramentas de campo. O progresso dos módulos e melhores resultados são armazenados no navegador; respostas de uma tentativa permanecem em memória durante a sessão.
+
 ## Publish / Publier / Publicar
 
 The repository uses **GitHub Actions** as its Pages deployment source. The workflow at `.github/workflows/deploy-pages.yml` publishes `index.html` automatically on pushes to `main`; it can also be run manually from the Actions tab. In Settings → Pages, keep the source set to GitHub Actions. Once deployed, open https://pedromaintenance.github.io/undercarriage-inspection/.
