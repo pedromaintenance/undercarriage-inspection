@@ -86,3 +86,6 @@ Technical search: 340 entries per locale (20 lessons, 250 slides, 12 atlas cards
 
 ## 4.0.1-dev.4
 Mobile-first usability: expandable navigation, compact lesson picker, automatic portrait reading, full-width text and compact landscape fullscreen. User feedback from physical Android device motivated this change. Desktop layout remains available; see CHANGELOG-4.0.1.md. No new dependencies or production deployment.
+
+## 4.0.1-dev.5
+Immersive slide presentation: no toolbars, three overlay buttons, landscape lock request on supported browsers, manual rotation fallback, previous reading mode restored on exit. See CHANGELOG-4.0.1.md. Production unchanged.

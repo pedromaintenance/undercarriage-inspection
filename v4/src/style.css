@@ -95,3 +95,17 @@
  .deck-host:fullscreen .deck-toolbar select{min-height:36px;padding:5px;font-size:.8rem}
  .deck-host:fullscreen .deck-reveal{flex:1;min-height:0;width:100%;height:0;aspect-ratio:auto}
 }
+
+/* Dev.5: true presentation fullscreen. Overlay buttons consume no slide area. */
+.deck-host.immersive,.deck-host.immersive:fullscreen{
+ position:fixed;inset:0;z-index:10000;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;overflow:hidden;background:#0B0F14!important
+}
+.deck-host.immersive>.deck-toolbar,.deck-host.immersive>.reading-slide{display:none!important}
+.deck-host.immersive>.deck-reveal{position:absolute;inset:0;display:block;width:100%;height:100%;min-height:0;max-height:none;aspect-ratio:auto;margin:0}
+.immersive-controls{position:absolute;inset:0;z-index:20;pointer-events:none}
+.immersive-controls button{position:absolute;pointer-events:auto;width:44px;height:44px;min-width:44px;min-height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:rgba(11,15,20,.48);color:#F5F3EE;touch-action:manipulation}
+.immersive-controls button:hover:not(:disabled),.immersive-controls button:focus-visible{background:rgba(11,15,20,.88);color:#F6D365}
+.immersive-controls button:disabled{opacity:.23}
+.immersive-prev{left:max(2px,env(safe-area-inset-left));top:50%;transform:translateY(-50%)}
+.immersive-next{right:max(2px,env(safe-area-inset-right));top:50%;transform:translateY(-50%)}
+.immersive-exit{right:max(2px,env(safe-area-inset-right));top:max(2px,env(safe-area-inset-top))}

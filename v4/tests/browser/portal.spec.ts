@@ -135,11 +135,15 @@ for(const lang of ['pt-BR','en-CA','fr-CA'])test('beta fullscreen and keyboard '
  await page.getByTestId('deck-fullscreen').click();await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement)).toBeTruthy()
  const active=page.locator('.deck-reveal .slides section.present');await expect(active).toBeVisible()
  const select=page.locator('.deck-toolbar select');const n=await select.locator('option').count()
- for(let i=0;i<n;i++){await select.selectOption(String(i));await expect.poll(()=>active.locator('.deck-inner').getAttribute('data-fit')).not.toBeNull();await expect.poll(()=>active.evaluate(e=>{const box=(s:string)=>e.querySelector(s)!.getBoundingClientRect();const h=box('.deck-heading'),r=box('.deck-body'),c=box('.deck-inner'),f=box('.deck-bottom');return h.bottom<=r.top+2&&c.bottom<=r.bottom+2&&c.right<=r.right+2&&r.bottom<=f.top+2})).toBeTruthy()}
+ await expect(page.locator('.deck-toolbar').first()).toBeHidden()
+ await expect(select).toBeHidden()
+ const prev=page.getByTestId('fullscreen-prev'),next=page.getByTestId('fullscreen-next')
+ while(await prev.isEnabled())await prev.click()
+ for(let i=0;i<n;i++){if(i>0)await next.click();await expect.poll(()=>active.locator('.deck-inner').getAttribute('data-fit')).not.toBeNull();await expect.poll(()=>active.evaluate(e=>{const box=(s:string)=>e.querySelector(s)!.getBoundingClientRect();const h=box('.deck-heading'),r=box('.deck-body'),c=box('.deck-inner'),f=box('.deck-bottom');return h.bottom<=r.top+2&&c.bottom<=r.bottom+2&&c.right<=r.right+2&&r.bottom<=f.top+2})).toBeTruthy()}
  await expect(page.locator('.deck-reveal')).toHaveCSS('background-color','rgb(11, 15, 20)')
- await select.selectOption('4');await expect.poll(()=>active.locator('.deck-inner').getAttribute('data-fit')).not.toBeNull()
+ await expect(next).toBeDisabled();for(let i=n-1;i>4;i--)await prev.click();await expect.poll(()=>active.locator('.deck-inner').getAttribute('data-fit')).not.toBeNull()
  await page.locator('.deck-reveal').screenshot({path:'test-results/fullscreen-'+lang+'.png'})
- await page.evaluate(()=>document.exitFullscreen());await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement)).toBeFalsy()
+ await page.getByTestId('fullscreen-exit').click();await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement)).toBeFalsy()
  await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy()
 })
 
